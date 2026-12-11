@@ -147,7 +147,13 @@ export default function Header({ data }: { data: HeaderData }) {
                         <AnimatePresence initial={false}>
                           {expanded && (
                             <motion.div className="mobile-sub" initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.28, ease }}>
-                              {item.subLinks.map((link) => <Link key={link.id} href={link.url} aria-current={pathname === link.url ? "page" : undefined} onClick={closeAll}>{link.label}</Link>)}
+                              {item.subLinks.map((link) =>
+                                <Link
+                                  key={link.id}
+                                  href={link.url}
+                                  aria-current={pathname === link.url ? "page" : undefined}
+                                  onClick={closeAll}>{link.label}</Link>
+                              )}
                             </motion.div>
                           )}
                         </AnimatePresence>

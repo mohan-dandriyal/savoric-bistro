@@ -673,6 +673,7 @@ export interface ContactData {
   formButtonText: string;
   mapBox: {
     mapEmbedUrl?: string;
+    directionsUrl?: string;
     bgImage: string;
     title: string;
     address: string;

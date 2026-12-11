@@ -4475,6 +4475,7 @@
               "formButtonText": "Prepare enquiry",
               "mapBox": {
                 "mapEmbedUrl": "https://maps.google.com/maps",
+                "directionsUrl": "https://www.google.com/maps/dir/",
                 "bgImage": "/photos/room.jpg",
                 "title": "Savoric Bistro",
                 "address": "",
