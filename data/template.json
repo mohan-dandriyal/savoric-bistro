@@ -1,0 +1,4406 @@
+{
+  "common": {
+    "globalUI": {
+      "loading": "Loading...",
+      "notFound": "Page not found"
+    },
+    "breadcrumbs": {
+      "AboutBreadcrumb": {
+        "title": "About Us",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "About Us"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "WhyChooseUsBreadcrumb": {
+        "title": "Awards & Press",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Awards & Press"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "TeamBreadcrumb": {
+        "title": "Our Chefs",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Our Chefs"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "TeamDetailBreadcrumb": {
+        "title": "Our Chefs",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Our Chefs",
+            "url": "/chef"
+          },
+          {
+            "label": "Our Chefs"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "ServicesBreadcrumb": {
+        "title": "Our Menu",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Our Menu"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "ServiceDetailBreadcrumb": {
+        "title": "Signature Dishes",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Signature Dishes",
+            "url": "/signature-dishes"
+          },
+          {
+            "label": "Signature Dishes"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "BookRepairBreadcrumb": {
+        "title": "Table Reservation",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Table Reservation"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "PricingBreadcrumb": {
+        "title": "Set Menus",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Set Menus"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "TestimonialsBreadcrumb": {
+        "title": "Testimonials",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Testimonials"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "GalleryBreadcrumb": {
+        "title": "Gallery",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Gallery"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "FaqBreadcrumb": {
+        "title": "FAQ",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "FAQ"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "WarrantyPolicyBreadcrumb": {
+        "title": "Cookie Policy",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Cookie Policy"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "CancellationPolicyBreadcrumb": {
+        "title": "Special Offers",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Special Offers"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "PrivacyPolicyBreadcrumb": {
+        "title": "Privacy Policy",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Privacy Policy"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "TermsConditionsBreadcrumb": {
+        "title": "Terms & Conditions",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Terms & Conditions"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "ContactBreadcrumb": {
+        "title": "Contact Us",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Contact Us"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "BlogBreadcrumb": {
+        "title": "Blog",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Blog"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "CareersBreadcrumb": {
+        "title": "Catering",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Catering"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      },
+      "SitemapBreadcrumb": {
+        "title": "Seasonal Menu",
+        "paths": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Seasonal Menu"
+          }
+        ],
+        "bgImage": "/photos/room.jpg"
+      }
+    },
+    "Footer": {
+      "topSection": {
+        "callTitle": "Call Us 24/7",
+        "phone": "+1 (123) 456-7890",
+        "callSubtext": "We are always here to help you!",
+        "subscribeTitle": "Subscribe Us",
+        "subscribeSubtext": "Get latest updates and offers straight to your inbox.",
+        "emailPlaceholder": "Enter your email"
+      },
+      "middleSection": {
+        "logo": "/logo.png",
+        "description": "Seasonal plates, a good glass of wine and the pleasure of taking your time.",
+        "socialLinks": [
+          {
+            "id": "fb",
+            "icon": "FaFacebookF",
+            "url": ""
+          },
+          {
+            "id": "ig",
+            "icon": "FaInstagram",
+            "url": ""
+          },
+          {
+            "id": "yt",
+            "icon": "FaYoutube",
+            "url": ""
+          },
+          {
+            "id": "in",
+            "icon": "FaLinkedinIn",
+            "url": ""
+          }
+        ],
+        "exploreTitle": "Explore",
+        "exploreLinks": [
+          {
+            "id": "about",
+            "label": "About Us",
+            "url": "/about"
+          },
+          {
+            "id": "menu",
+            "label": "Our Menu",
+            "url": "/menu"
+          },
+          {
+            "id": "drinks-wine",
+            "label": "Drinks & Wine",
+            "url": "/drinks-wine"
+          },
+          {
+            "id": "set-menus",
+            "label": "Set Menus",
+            "url": "/set-menus"
+          },
+          {
+            "id": "signature-dishes",
+            "label": "Signature Dishes",
+            "url": "/signature-dishes"
+          },
+          {
+            "id": "seasonal-menu",
+            "label": "Seasonal Menu",
+            "url": "/seasonal-menu"
+          },
+          {
+            "id": "catering",
+            "label": "Catering",
+            "url": "/catering"
+          },
+          {
+            "id": "celebrations",
+            "label": "Celebrations",
+            "url": "/celebrations"
+          },
+          {
+            "id": "private-dining",
+            "label": "Private Dining",
+            "url": "/private-dining"
+          },
+          {
+            "id": "offers",
+            "label": "Special Offers",
+            "url": "/offers"
+          },
+          {
+            "id": "chef",
+            "label": "Our Chefs",
+            "url": "/chef"
+          },
+          {
+            "id": "gallery",
+            "label": "Gallery",
+            "url": "/gallery"
+          },
+          {
+            "id": "awards-press",
+            "label": "Awards & Press",
+            "url": "/awards-press"
+          },
+          {
+            "id": "testimonials",
+            "label": "Testimonials",
+            "url": "/testimonials"
+          },
+          {
+            "id": "reservation",
+            "label": "Table Reservation",
+            "url": "/reservation"
+          },
+          {
+            "id": "blog",
+            "label": "Blog",
+            "url": "/blog"
+          },
+          {
+            "id": "faq",
+            "label": "FAQ",
+            "url": "/faq"
+          },
+          {
+            "id": "contact",
+            "label": "Contact Us",
+            "url": "/contact"
+          }
+        ],
+        "contactTitle": "Contact Us",
+        "address": "",
+        "phoneLines": [
+          "",
+          ""
+        ],
+        "email": "",
+        "workingHours": [
+          "Lunch · 12–3 pm",
+          "Dinner · 5–10 pm"
+        ],
+        "recentPostsTitle": "Recent Posts",
+        "recentPosts": [
+          {
+            "id": "rp-1",
+            "title": "Cooking with the season",
+            "date": "20 May, 2024",
+            "image": "/photos/salad.jpg",
+            "url": "/blog/cooking-with-the-season"
+          },
+          {
+            "id": "rp-2",
+            "title": "A slower kind of lunch",
+            "date": "15 May, 2024",
+            "image": "/photos/table.jpg",
+            "url": "/blog/a-slower-kind-of-lunch"
+          },
+          {
+            "id": "rp-3",
+            "title": "Inside the bistro kitchen",
+            "date": "10 May, 2024",
+            "image": "/photos/kitchen.jpg",
+            "url": "/blog/inside-the-bistro-kitchen"
+          }
+        ]
+      },
+      "bottomSection": {
+        "copyright": "© Savoric Bistro Restaurant & Café",
+        "bottomLinks": [
+          {
+            "id": "privacy-policy",
+            "label": "Privacy Policy",
+            "url": "/privacy-policy"
+          },
+          {
+            "id": "terms",
+            "label": "Terms & Conditions",
+            "url": "/terms"
+          },
+          {
+            "id": "cookie-policy",
+            "label": "Cookie Policy",
+            "url": "/cookie-policy"
+          }
+        ],
+        "paymentImage": ""
+      }
+    }
+  },
+  "categories": {
+    "Fixaro": {
+      "templateComponents": {
+        "Fixaro": {
+          "shared": {
+            "Topbar": "FixaroTopBar1",
+            "Header": "FixaroHeader1",
+            "Footer": "Footer"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "TopBar",
+                  "component": "FixaroTopBar1"
+                },
+                {
+                  "key": "Header",
+                  "component": "FixaroHeader1"
+                },
+                {
+                  "key": "HeroSlider",
+                  "component": "FixaroHeroSlider1"
+                },
+                {
+                  "key": "AboutUs",
+                  "component": "FixaroAboutUs1"
+                },
+                {
+                  "key": "ServiceSlider",
+                  "component": "FixaroServiceSlider1"
+                },
+                {
+                  "key": "WhyChooseUs",
+                  "component": "FixaroWhyChooseUs1"
+                },
+                {
+                  "key": "PartnerSlider",
+                  "component": "FixaroPartnerSlider1"
+                },
+                {
+                  "key": "CallToAction",
+                  "component": "FixaroCallToAction1"
+                },
+                {
+                  "key": "Counter",
+                  "component": "FixaroCounter1"
+                },
+                {
+                  "key": "TeamSlider",
+                  "component": "FixaroTeamSlider1"
+                },
+                {
+                  "key": "Blogs",
+                  "component": "FixaroBlogs1"
+                },
+                {
+                  "key": "Footer",
+                  "component": "Footer"
+                }
+              ]
+            },
+            "about": {
+              "components": [
+                {
+                  "key": "TopBar",
+                  "component": "FixaroTopBar1"
+                },
+                {
+                  "key": "Header",
+                  "component": "FixaroHeader1"
+                },
+                {
+                  "key": "Breadcrumb",
+                  "component": "AboutBreadcrumb"
+                },
+                {
+                  "key": "AboutUs",
+                  "component": "FixaroAboutUs1"
+                },
+                {
+                  "key": "CallToAction",
+                  "component": "FixaroCallToAction1"
+                },
+                {
+                  "key": "Counter",
+                  "component": "FixaroCounter1"
+                },
+                {
+                  "key": "TeamSlider",
+                  "component": "FixaroTeamSlider1"
+                },
+                {
+                  "key": "Footer",
+                  "component": "Footer"
+                }
+              ]
+            },
+            "why-choose-us": {
+              "components": [
+                {
+                  "key": "TopBar",
+                  "component": "FixaroTopBar1"
+                },
+                {
+                  "key": "Header",
+                  "component": "FixaroHeader1"
+                },
+                {
+                  "key": "Breadcrumb",
+                  "component": "WhyChooseUsBreadcrumb"
+                },
+                {
+                  "key": "WhyChooseUs",
+                  "component": "FixaroWhyChooseUs1"
+                },
+                {
+                  "key": "RepairProcess",
+                  "component": "FixaroRepairProcess1"
+                },
+                {
+                  "key": "OurExpertise",
+                  "component": "FixaroOurExpertise1"
+                },
+                {
+                  "key": "Footer",
+                  "component": "Footer"
+                }
+              ]
+            },
+            "team": {
+              "components": [
+                {
+                  "key": "TopBar",
+                  "component": "FixaroTopBar1"
+                },
+                {
+                  "key": "Header",
+                  "component": "FixaroHeader1"
+                },
+                {
+                  "key": "Breadcrumb",
+                  "component": "TeamBreadcrumb"
+                },
+                {
+                  "key": "TeamGridSection",
+                  "component": "FixaroTeamSlider1"
+                },
+                {
+                  "key": "Footer",
+                  "component": "Footer"
+                }
+              ]
+            },
+            "services": {
+              "components": [
+                {
+                  "key": "ServicesGridSection",
+                  "component": "FixaroServicesGridSection1"
+                }
+              ]
+            },
+            "serviceDetail": {
+              "components": [
+                {
+                  "key": "ServiceDetailContent",
+                  "component": "FixaroServiceDetailContent1"
+                }
+              ]
+            },
+            "book-repair": {
+              "components": [
+                {
+                  "key": "BookRepair",
+                  "component": "FixaroBookRepair1"
+                },
+                {
+                  "key": "RepairProcess",
+                  "component": "FixaroRepairProcess1"
+                }
+              ]
+            },
+            "pricing": {
+              "components": [
+                {
+                  "key": "Pricing",
+                  "component": "FixaroPricing1"
+                },
+                {
+                  "key": "CallToAction",
+                  "component": "FixaroCallToAction1"
+                },
+                {
+                  "key": "Counter",
+                  "component": "FixaroCounter1"
+                }
+              ]
+            },
+            "testimonials": {
+              "components": [
+                {
+                  "key": "TestimonialsGrid",
+                  "component": "FixaroTestimonialsGrid1"
+                }
+              ]
+            },
+            "gallery": {
+              "components": [
+                {
+                  "key": "PhotoGallery",
+                  "component": "FixaroPhotoGallery1"
+                },
+                {
+                  "key": "VideoGallery",
+                  "component": "FixaroVideoGallery1"
+                }
+              ]
+            },
+            "faq": {
+              "components": [
+                {
+                  "key": "FaqSection",
+                  "component": "FixaroFaqSection1"
+                }
+              ]
+            },
+            "warranty-policy": {
+              "components": [
+                {
+                  "key": "LegalContent",
+                  "component": "FixaroWarrantyPolicy"
+                }
+              ]
+            },
+            "cancellation-refund-policy": {
+              "components": [
+                {
+                  "key": "LegalContent",
+                  "component": "FixaroCancellationPolicy"
+                }
+              ]
+            },
+            "privacy-policy": {
+              "components": [
+                {
+                  "key": "LegalContent",
+                  "component": "FixaroPrivacyPolicy"
+                }
+              ]
+            },
+            "terms-conditions": {
+              "components": [
+                {
+                  "key": "LegalContent",
+                  "component": "FixaroTermsConditions"
+                }
+              ]
+            },
+            "contact": {
+              "components": [
+                {
+                  "key": "ContactSection",
+                  "component": "FixaroContact1"
+                }
+              ]
+            },
+            "blog": {
+              "components": [
+                {
+                  "key": "Blogs",
+                  "component": "FixaroBlogs1"
+                }
+              ]
+            },
+            "careers": {
+              "components": [
+                {
+                  "key": "CareersSection",
+                  "component": "FixaroCareers1"
+                }
+              ]
+            },
+            "sitemap": {
+              "components": [
+                {
+                  "key": "SitemapSection",
+                  "component": "FixaroSitemap1"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "sections": {
+        "TopBar": {
+          "variants": {
+            "FixaroTopBar1": {
+              "phone": "+2 123 654 7898",
+              "phoneIcon": "FaPhoneAlt",
+              "email": "info@example.com",
+              "emailIcon": "FaEnvelope",
+              "workingHours": "Sun - Fri (08AM - 10PM)",
+              "workingHoursIcon": "FaRegClock",
+              "socialTitle": "Follow Us:",
+              "socialLinks": [
+                {
+                  "id": "social-facebook",
+                  "icon": "FaFacebookF",
+                  "url": "#"
+                },
+                {
+                  "id": "social-x",
+                  "icon": "FaXTwitter",
+                  "url": "#"
+                },
+                {
+                  "id": "social-instagram",
+                  "icon": "FaInstagram",
+                  "url": "#"
+                },
+                {
+                  "id": "social-linkedin",
+                  "icon": "FaLinkedinIn",
+                  "url": "#"
+                }
+              ]
+            }
+          }
+        },
+        "Header": {
+          "variants": {
+            "FixaroHeader1": {
+              "image": "/logo.png",
+              "imageAlt": "Savoric Bistro Restaurant & Café",
+              "navLinks": [
+                {
+                  "id": "home",
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "id": "about",
+                  "label": "About",
+                  "subLinks": [
+                    {
+                      "id": "about",
+                      "label": "About Us",
+                      "url": "/about"
+                    },
+                    {
+                      "id": "awards-press",
+                      "label": "Awards & Press",
+                      "url": "/awards-press"
+                    },
+                    {
+                      "id": "testimonials",
+                      "label": "Testimonials",
+                      "url": "/testimonials"
+                    }
+                  ]
+                },
+                {
+                  "id": "menu",
+                  "label": "Menu",
+                  "subLinks": [
+                    {
+                      "id": "menu",
+                      "label": "Our Menu",
+                      "url": "/menu"
+                    },
+                    {
+                      "id": "drinks-wine",
+                      "label": "Drinks & Wine",
+                      "url": "/drinks-wine"
+                    },
+                    {
+                      "id": "set-menus",
+                      "label": "Set Menus",
+                      "url": "/set-menus"
+                    },
+                    {
+                      "id": "signature-dishes",
+                      "label": "Signature Dishes",
+                      "url": "/signature-dishes"
+                    },
+                    {
+                      "id": "seasonal-menu",
+                      "label": "Seasonal Menu",
+                      "url": "/seasonal-menu"
+                    }
+                  ]
+                },
+                {
+                  "id": "experiences",
+                  "label": "Experiences",
+                  "subLinks": [
+                    {
+                      "id": "catering",
+                      "label": "Catering",
+                      "url": "/catering"
+                    },
+                    {
+                      "id": "celebrations",
+                      "label": "Celebrations",
+                      "url": "/celebrations"
+                    },
+                    {
+                      "id": "private-dining",
+                      "label": "Private Dining",
+                      "url": "/private-dining"
+                    },
+                    {
+                      "id": "offers",
+                      "label": "Special Offers",
+                      "url": "/offers"
+                    }
+                  ]
+                },
+                {
+                  "id": "gallery",
+                  "label": "Gallery",
+                  "url": "/gallery"
+                },
+                {
+                  "id": "chef",
+                  "label": "Our Chefs",
+                  "url": "/chef"
+                },
+                {
+                  "id": "blog",
+                  "label": "Blog",
+                  "url": "/blog"
+                },
+                {
+                  "id": "contact",
+                  "label": "Contact",
+                  "subLinks": [
+                    {
+                      "id": "contact",
+                      "label": "Contact Us",
+                      "url": "/contact"
+                    },
+                    {
+                      "id": "faq",
+                      "label": "FAQ",
+                      "url": "/faq"
+                    }
+                  ]
+                }
+              ],
+              "contactBox": {
+                "title": "Dining enquiries",
+                "phone": "",
+                "icon": "FaPhoneAlt"
+              },
+              "contactButton": {
+                "text": "Book a Table",
+                "url": "/reservation",
+                "icon": "FaRegCalendarAlt"
+              }
+            }
+          }
+        },
+        "HeroSlider": {
+          "variants": {
+            "FixaroHeroSlider1": {
+              "slides": [
+                {
+                  "id": "hero-slide-1",
+                  "bgImage": "/photos/room.jpg",
+                  "subtitleText": "Restaurant & Café",
+                  "subtitleSuffix": "",
+                  "titleLine1": "A place at",
+                  "titleLine2Highlight": "our table.",
+                  "titleLine2Text": "",
+                  "description": "Seasonal cooking, thoughtful pours and evenings worth lingering over."
+                },
+                {
+                  "id": "hero-slide-2",
+                  "bgImage": "/photos/steak.jpg",
+                  "subtitleText": "Restaurant & Café",
+                  "subtitleSuffix": "",
+                  "titleLine1": "From the fire,",
+                  "titleLine2Highlight": "with care.",
+                  "titleLine2Text": "",
+                  "description": "Discover the dishes we return to, season after season."
+                },
+                {
+                  "id": "hero-slide-3",
+                  "bgImage": "/photos/drinks.jpg",
+                  "subtitleText": "Restaurant & Café",
+                  "subtitleSuffix": "",
+                  "titleLine1": "Something",
+                  "titleLine2Highlight": "to toast.",
+                  "titleLine2Text": "",
+                  "description": "Settle in with a cocktail, a glass of wine or a little something sweet."
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "FixaroAboutUs1": {
+              "image1": "/photos/kitchen.jpg",
+              "image2": "/photos/pasta.jpg",
+              "experienceYears": "",
+              "experienceText1": "Seasonal cooking",
+              "experienceText2": "All-day hospitality",
+              "subtitle": "Our story",
+              "title": "Good food. Good company.",
+              "description": "Savoric Bistro brings the ease of a neighbourhood café to the warmth of a dining room. Come for a slow lunch, a drink with friends or a dinner worth making time for.",
+              "features": [
+                {
+                  "id": "feature-1",
+                  "icon": "FaMoneyBillWave",
+                  "title": "From the market",
+                  "description": "Our kitchen takes its cues from the produce in season."
+                },
+                {
+                  "id": "feature-2",
+                  "icon": "FaUserShield",
+                  "title": "Made in house",
+                  "description": "Stocks, sauces and finishing touches come from our kitchen."
+                }
+              ],
+              "listItems": [
+                {
+                  "id": "list-1",
+                  "text": "Seasonal produce"
+                },
+                {
+                  "id": "list-2",
+                  "text": "Slow lunches"
+                },
+                {
+                  "id": "list-3",
+                  "text": "Handmade desserts"
+                }
+              ],
+              "button": {
+                "text": "Discover our story",
+                "url": "/about"
+              }
+            }
+          }
+        },
+        "ServiceSlider": {
+          "variants": {
+            "FixaroServiceSlider1": {
+              "subtitle": "From the kitchen",
+              "titlePart1": "A taste of",
+              "titleHighlight": "Savoric",
+              "titlePart2": "",
+              "description": "Find your favourites among our seasonal plates, drinks and desserts.",
+              "services": [
+                {
+                  "id": "charred-steak",
+                  "title": "Charred ribeye",
+                  "image": "/photos/steak.jpg",
+                  "icon": "Mains",
+                  "linkText": "$38",
+                  "linkUrl": "/menu/charred-steak",
+                  "detailContent": {
+                    "image": "/photos/steak.jpg",
+                    "title": "Charred ribeye",
+                    "titleHighlight": "",
+                    "description1": "Grilled ribeye, black pepper jus and roasted seasonal vegetables.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "Grilled ribeye, black pepper jus and roasted seasonal vegetables."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "garden-pesto-pasta",
+                  "title": "Garden pesto pasta",
+                  "image": "/photos/pasta.jpg",
+                  "icon": "Mains",
+                  "linkText": "$22",
+                  "linkUrl": "/menu/garden-pesto-pasta",
+                  "detailContent": {
+                    "image": "/photos/pasta.jpg",
+                    "title": "Garden pesto pasta",
+                    "titleHighlight": "",
+                    "description1": "Pasta tossed with basil pesto, shaved Parmesan and toasted pine nuts.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "Pasta tossed with basil pesto, shaved Parmesan and toasted pine nuts."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "market-salad",
+                  "title": "Market garden salad",
+                  "image": "/photos/salad.jpg",
+                  "icon": "Starters",
+                  "linkText": "$14",
+                  "linkUrl": "/menu/market-salad",
+                  "detailContent": {
+                    "image": "/photos/salad.jpg",
+                    "title": "Market garden salad",
+                    "titleHighlight": "",
+                    "description1": "Seasonal greens, crisp vegetables and a lemon dressing.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "Seasonal greens, crisp vegetables and a lemon dressing."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "berry-cake",
+                  "title": "Seasonal berry cake",
+                  "image": "/photos/dessert.jpg",
+                  "icon": "Desserts",
+                  "linkText": "$12",
+                  "linkUrl": "/menu/berry-cake",
+                  "detailContent": {
+                    "image": "/photos/dessert.jpg",
+                    "title": "Seasonal berry cake",
+                    "titleHighlight": "",
+                    "description1": "Soft vanilla sponge, fresh berries and cultured cream.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "Soft vanilla sponge, fresh berries and cultured cream."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "citrus-spritz",
+                  "title": "Citrus spritz",
+                  "image": "/photos/drinks.jpg",
+                  "icon": "Drinks",
+                  "linkText": "$11",
+                  "linkUrl": "/menu/citrus-spritz",
+                  "detailContent": {
+                    "image": "/photos/drinks.jpg",
+                    "title": "Citrus spritz",
+                    "titleHighlight": "",
+                    "description1": "A bright mix of citrus, bitters and sparkling wine.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "A bright mix of citrus, bitters and sparkling wine."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "flat-white",
+                  "title": "Flat white",
+                  "image": "/photos/coffee.jpg",
+                  "icon": "Drinks",
+                  "linkText": "$5",
+                  "linkUrl": "/menu/flat-white",
+                  "detailContent": {
+                    "image": "/photos/coffee.jpg",
+                    "title": "Flat white",
+                    "titleHighlight": "",
+                    "description1": "A double espresso finished with silky steamed milk.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "A double espresso finished with silky steamed milk."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "house-red",
+                  "title": "House red wine",
+                  "image": "/photos/drinks.jpg",
+                  "icon": "Drinks",
+                  "linkText": "$12",
+                  "linkUrl": "/menu/house-red",
+                  "detailContent": {
+                    "image": "/photos/drinks.jpg",
+                    "title": "House red wine",
+                    "titleHighlight": "",
+                    "description1": "A rotating by-the-glass red selected to complement dishes from the grill.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "A rotating by-the-glass red selected to complement dishes from the grill."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "herb-salad",
+                  "title": "Herb and garden greens",
+                  "image": "/photos/salad.jpg",
+                  "icon": "Starters",
+                  "linkText": "$13",
+                  "linkUrl": "/menu/herb-salad",
+                  "detailContent": {
+                    "image": "/photos/salad.jpg",
+                    "title": "Herb and garden greens",
+                    "titleHighlight": "",
+                    "description1": "Herbs and seasonal leaves with a light vinaigrette.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "Herbs and seasonal leaves with a light vinaigrette."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "FixaroWhyChooseUs1": {
+              "subtitle": "Dining experiences",
+              "titlePart1": "Make it",
+              "titleHighlight": "an occasion.",
+              "titlePart2": "",
+              "description": "From a quiet dinner to a room full of friends.",
+              "features": [
+                {
+                  "id": "private-dining",
+                  "icon": "/photos/table.jpg",
+                  "title": "Private Dining",
+                  "description": "An intimate table for a dinner with your favourite people."
+                },
+                {
+                  "id": "catering",
+                  "icon": "/photos/salad.jpg",
+                  "title": "Catering",
+                  "description": "Seasonal food and flexible menus for gatherings away from the bistro."
+                },
+                {
+                  "id": "celebrations",
+                  "icon": "/photos/dining.jpg",
+                  "title": "Celebrations",
+                  "description": "Gather for a birthday, anniversary or a long-overdue reunion."
+                }
+              ],
+              "buttonText": "Plan your visit",
+              "buttonLink": "/reservation",
+              "images": {
+                "main": "/photos/table.jpg",
+                "gridTop": "/photos/salad.jpg",
+                "gridBottomLeft": "/photos/dining.jpg",
+                "gridBottomRight": "/photos/drinks.jpg"
+              }
+            }
+          }
+        },
+        "PartnerSlider": {
+          "variants": {
+            "FixaroPartnerSlider1": {
+              "subtitle": "In the press",
+              "titlePart1": "Awards",
+              "titleHighlight": "& Press",
+              "description": "For press enquiries, use our contact page.",
+              "bgImage": "/photos/room.jpg",
+              "brands": [
+                {
+                  "id": "brand-0-0",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-0-1",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-0-2",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-0-3",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-0-4",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-0-5",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-0-6",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-0-7",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-0-8",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-0-9",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-0-10",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-0-11",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-1-0",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-1-1",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-1-2",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-1-3",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-1-4",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-1-5",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-1-6",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-1-7",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-1-8",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-1-9",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-1-10",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-1-11",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-2-0",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-2-1",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-2-2",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-2-3",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-2-4",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-2-5",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-2-6",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-2-7",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-2-8",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-2-9",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-2-10",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-2-11",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-3-0",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-3-1",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-3-2",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-3-3",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-3-4",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-3-5",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-3-6",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-3-7",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-3-8",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-3-9",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-3-10",
+                  "name": "",
+                  "image": ""
+                },
+                {
+                  "id": "brand-3-11",
+                  "name": "",
+                  "image": ""
+                }
+              ]
+            }
+          }
+        },
+        "CallToAction": {
+          "variants": {
+            "FixaroCallToAction1": {
+              "titlePart1": "Your table",
+              "titleHighlight": "is waiting.",
+              "titlePart2": "",
+              "description": "Make a little time for good food and people you enjoy.",
+              "bgImage": "/photos/dining.jpg",
+              "phone": "",
+              "phoneIcon": "FaHeadset",
+              "buttonText": "Book a Table",
+              "buttonLink": "/reservation"
+            }
+          }
+        },
+        "Counter": {
+          "variants": {
+            "FixaroCounter1": {
+              "counters": [
+                {
+                  "id": "count-1",
+                  "icon": "FaLaptopMedical",
+                  "number": 1200,
+                  "label": "+ Devices Repaired"
+                },
+                {
+                  "id": "count-2",
+                  "icon": "FaUsers",
+                  "number": 1000,
+                  "label": "+ Happy Customers"
+                },
+                {
+                  "id": "count-3",
+                  "icon": "FaUserTie",
+                  "number": 8,
+                  "label": "+ Expert Technicians"
+                },
+                {
+                  "id": "count-4",
+                  "icon": "FaAward",
+                  "number": 5,
+                  "label": "+ Years Of Experience"
+                }
+              ]
+            }
+          }
+        },
+        "TeamSlider": {
+          "variants": {
+            "FixaroTeamSlider1": {
+              "subtitle": "The people behind the plates",
+              "titlePart1": "Meet our",
+              "titleHighlight": "chefs",
+              "titlePart2": "",
+              "description": "A kitchen that cooks with the seasons and cares about the small details.",
+              "members": [
+                {
+                  "id": "team-1",
+                  "name": "Rahul Sharma",
+                  "designation": "Head Chef",
+                  "roleBadge": "Head Chef",
+                  "image": "/photos/chef.jpg",
+                  "experience": "",
+                  "about": "The kitchen builds its plates around fresh produce, with time spent on sauces, stocks and the details that bring a dish together.",
+                  "email": "",
+                  "phone": "",
+                  "location": "",
+                  "socialLinks": [
+                    {
+                      "id": "fb",
+                      "icon": "FaFacebookF",
+                      "url": "#"
+                    },
+                    {
+                      "id": "ig",
+                      "icon": "FaInstagram",
+                      "url": "#"
+                    },
+                    {
+                      "id": "in",
+                      "icon": "FaLinkedinIn",
+                      "url": "#"
+                    }
+                  ],
+                  "skills": [
+                    {
+                      "id": "skill-1",
+                      "icon": "FaMobileAlt",
+                      "title": "Seasonal sourcing",
+                      "description": "Selecting produce for the menu."
+                    },
+                    {
+                      "id": "skill-2",
+                      "icon": "FaMicrochip",
+                      "title": "Kitchen craft",
+                      "description": "Preparing dishes with care."
+                    },
+                    {
+                      "id": "skill-3",
+                      "icon": "FaDatabase",
+                      "title": "Kitchen service",
+                      "description": "Preparing the dining room for service."
+                    },
+                    {
+                      "id": "skill-4",
+                      "icon": "FaTint",
+                      "title": "Kitchen service",
+                      "description": "Preparing the dining room for service."
+                    },
+                    {
+                      "id": "skill-5",
+                      "icon": "FaCode",
+                      "title": "Kitchen service",
+                      "description": "Preparing the dining room for service."
+                    },
+                    {
+                      "id": "skill-6",
+                      "icon": "FaTools",
+                      "title": "Kitchen service",
+                      "description": "Preparing the dining room for service."
+                    }
+                  ]
+                },
+                {
+                  "id": "team-2",
+                  "name": "Vikram Singh",
+                  "designation": "Sous Chef",
+                  "roleBadge": "Sous Chef",
+                  "image": "/photos/chef.jpg",
+                  "experience": "",
+                  "about": "From the first mise en place to the last plate, the team keeps the rhythm of service and the season in view.",
+                  "email": "",
+                  "phone": "",
+                  "location": "",
+                  "socialLinks": [
+                    {
+                      "id": "fb",
+                      "icon": "FaFacebookF",
+                      "url": "#"
+                    },
+                    {
+                      "id": "ig",
+                      "icon": "FaInstagram",
+                      "url": "#"
+                    },
+                    {
+                      "id": "in",
+                      "icon": "FaLinkedinIn",
+                      "url": "#"
+                    }
+                  ],
+                  "skills": [
+                    {
+                      "id": "skill-1",
+                      "icon": "FaTools",
+                      "title": "Seasonal sourcing",
+                      "description": "Selecting produce for the menu."
+                    },
+                    {
+                      "id": "skill-2",
+                      "icon": "FaMobileAlt",
+                      "title": "Kitchen craft",
+                      "description": "Preparing dishes with care."
+                    }
+                  ]
+                },
+                {
+                  "id": "team-3",
+                  "name": "Amit Patel",
+                  "designation": "Pastry Chef",
+                  "roleBadge": "Pastry Chef",
+                  "image": "/photos/chef.jpg",
+                  "experience": "",
+                  "about": "The pastry station makes quietly generous desserts with fruit, cream and chocolate.",
+                  "email": "",
+                  "phone": "",
+                  "location": "",
+                  "socialLinks": [
+                    {
+                      "id": "fb",
+                      "icon": "FaFacebookF",
+                      "url": "#"
+                    },
+                    {
+                      "id": "in",
+                      "icon": "FaLinkedinIn",
+                      "url": "#"
+                    }
+                  ],
+                  "skills": [
+                    {
+                      "id": "skill-1",
+                      "icon": "FaMicrochip",
+                      "title": "Seasonal sourcing",
+                      "description": "Selecting produce for the menu."
+                    },
+                    {
+                      "id": "skill-2",
+                      "icon": "FaDatabase",
+                      "title": "Kitchen craft",
+                      "description": "Preparing dishes with care."
+                    }
+                  ]
+                },
+                {
+                  "id": "team-4",
+                  "name": "Pankaj Mehta",
+                  "designation": "Chef de Partie",
+                  "roleBadge": "Chef de Partie",
+                  "image": "/photos/chef.jpg",
+                  "experience": "",
+                  "about": "The kitchen builds its plates around fresh produce, with time spent on sauces, stocks and the details that bring a dish together.",
+                  "email": "",
+                  "phone": "",
+                  "location": "",
+                  "socialLinks": [
+                    {
+                      "id": "ig",
+                      "icon": "FaInstagram",
+                      "url": "#"
+                    },
+                    {
+                      "id": "in",
+                      "icon": "FaLinkedinIn",
+                      "url": "#"
+                    }
+                  ],
+                  "skills": [
+                    {
+                      "id": "skill-1",
+                      "icon": "FaCode",
+                      "title": "Seasonal sourcing",
+                      "description": "Selecting produce for the menu."
+                    },
+                    {
+                      "id": "skill-2",
+                      "icon": "FaDatabase",
+                      "title": "Kitchen craft",
+                      "description": "Preparing dishes with care."
+                    }
+                  ]
+                },
+                {
+                  "id": "team-5",
+                  "name": "Suresh Kumar",
+                  "designation": "Prep Chef",
+                  "roleBadge": "Prep Chef",
+                  "image": "/photos/chef.jpg",
+                  "experience": "",
+                  "about": "From the first mise en place to the last plate, the team keeps the rhythm of service and the season in view.",
+                  "email": "",
+                  "phone": "",
+                  "location": "",
+                  "socialLinks": [
+                    {
+                      "id": "fb",
+                      "icon": "FaFacebookF",
+                      "url": "#"
+                    }
+                  ],
+                  "skills": [
+                    {
+                      "id": "skill-1",
+                      "icon": "FaCheckCircle",
+                      "title": "Seasonal sourcing",
+                      "description": "Selecting produce for the menu."
+                    }
+                  ]
+                },
+                {
+                  "id": "team-6",
+                  "name": "Rohit Verma",
+                  "designation": "Chef de Partie",
+                  "roleBadge": "Chef de Partie",
+                  "image": "/photos/chef.jpg",
+                  "experience": "",
+                  "about": "The pastry station makes quietly generous desserts with fruit, cream and chocolate.",
+                  "email": "",
+                  "phone": "",
+                  "location": "",
+                  "socialLinks": [
+                    {
+                      "id": "in",
+                      "icon": "FaLinkedinIn",
+                      "url": "#"
+                    }
+                  ],
+                  "skills": [
+                    {
+                      "id": "skill-1",
+                      "icon": "FaApple",
+                      "title": "Seasonal sourcing",
+                      "description": "Selecting produce for the menu."
+                    }
+                  ]
+                },
+                {
+                  "id": "team-7",
+                  "name": "Karan Singh",
+                  "designation": "Pastry Cook",
+                  "roleBadge": "Pastry Cook",
+                  "image": "/photos/chef.jpg",
+                  "experience": "",
+                  "about": "The kitchen builds its plates around fresh produce, with time spent on sauces, stocks and the details that bring a dish together.",
+                  "email": "",
+                  "phone": "",
+                  "location": "",
+                  "socialLinks": [
+                    {
+                      "id": "ig",
+                      "icon": "FaInstagram",
+                      "url": "#"
+                    }
+                  ],
+                  "skills": [
+                    {
+                      "id": "skill-1",
+                      "icon": "FaAndroid",
+                      "title": "Seasonal sourcing",
+                      "description": "Selecting produce for the menu."
+                    }
+                  ]
+                },
+                {
+                  "id": "team-8",
+                  "name": "Vijay Rajput",
+                  "designation": "Kitchen Lead",
+                  "roleBadge": "Kitchen Lead",
+                  "image": "/photos/chef.jpg",
+                  "experience": "",
+                  "about": "From the first mise en place to the last plate, the team keeps the rhythm of service and the season in view.",
+                  "email": "",
+                  "phone": "",
+                  "location": "",
+                  "socialLinks": [
+                    {
+                      "id": "fb",
+                      "icon": "FaFacebookF",
+                      "url": "#"
+                    }
+                  ],
+                  "skills": [
+                    {
+                      "id": "skill-1",
+                      "icon": "FaHeadset",
+                      "title": "Seasonal sourcing",
+                      "description": "Selecting produce for the menu."
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "Blogs": {
+          "variants": {
+            "FixaroBlogs1": {
+              "subtitle": "Bistro journal",
+              "titlePart1": "Notes from",
+              "titleHighlight": "the bistro",
+              "titlePart2": "",
+              "description": "Stories from our kitchen and dining room.",
+              "viewAllText": "VIEW ALL BLOGS",
+              "viewAllLink": "/blog",
+              "blogs": [
+                {
+                  "id": "cooking-with-the-season",
+                  "date": "20 May, 2024",
+                  "image": "/photos/salad.jpg",
+                  "category": "Kitchen",
+                  "categoryIcon": "FaTools",
+                  "title": "Cooking with the season",
+                  "excerpt": "What comes into the kitchen changes with the weather. A seasonal menu makes room for the produce that tastes best right now.",
+                  "linkText": "Read story",
+                  "linkUrl": "/blog/cooking-with-the-season"
+                },
+                {
+                  "id": "a-slower-kind-of-lunch",
+                  "date": "15 May, 2024",
+                  "image": "/photos/table.jpg",
+                  "category": "Dining room",
+                  "categoryIcon": "FaMobileAlt",
+                  "title": "A slower kind of lunch",
+                  "excerpt": "An unhurried lunch leaves room for conversation, another plate for the table and a coffee at the end.",
+                  "linkText": "Read story",
+                  "linkUrl": "/blog/a-slower-kind-of-lunch"
+                },
+                {
+                  "id": "inside-the-bistro-kitchen",
+                  "date": "10 May, 2024",
+                  "image": "/photos/kitchen.jpg",
+                  "category": "Kitchen",
+                  "categoryIcon": "FaRegNewspaper",
+                  "title": "Inside the bistro kitchen",
+                  "excerpt": "Before the first guest arrives, stocks are simmering, herbs are picked and the team tastes the sauces.",
+                  "linkText": "Read story",
+                  "linkUrl": "/blog/inside-the-bistro-kitchen"
+                },
+                {
+                  "id": "the-pleasure-of-sharing-plates",
+                  "date": "08 May, 2024",
+                  "image": "/photos/pasta.jpg",
+                  "category": "Dining room",
+                  "categoryIcon": "FaTools",
+                  "title": "The pleasure of sharing plates",
+                  "excerpt": "A starter for the table makes an easy beginning and gives everyone something to try.",
+                  "linkText": "Read story",
+                  "linkUrl": "/blog/the-pleasure-of-sharing-plates"
+                },
+                {
+                  "id": "a-glass-with-dinner",
+                  "date": "05 May, 2024",
+                  "image": "/photos/drinks.jpg",
+                  "category": "Kitchen",
+                  "categoryIcon": "FaMobileAlt",
+                  "title": "A glass with dinner",
+                  "excerpt": "A crisp glass can lift a bright dish, while something fuller goes well with a plate from the grill.",
+                  "linkText": "Read story",
+                  "linkUrl": "/blog/a-glass-with-dinner"
+                },
+                {
+                  "id": "always-room-for-dessert",
+                  "date": "01 May, 2024",
+                  "image": "/photos/dessert.jpg",
+                  "category": "Dining room",
+                  "categoryIcon": "FaRegNewspaper",
+                  "title": "Always room for dessert",
+                  "excerpt": "A slice of cake, fruit in season or an espresso can be a simple way to end an evening.",
+                  "linkText": "Read story",
+                  "linkUrl": "/blog/always-room-for-dessert"
+                }
+              ]
+            }
+          }
+        },
+        "RepairProcess": {
+          "variants": {
+            "FixaroRepairProcess1": {
+              "subtitle": "For the table",
+              "titlePart1": "Set",
+              "titleHighlight": "Menus",
+              "description": "A selection of courses designed to share.",
+              "steps": [
+                {
+                  "id": "step-1",
+                  "number": "01",
+                  "icon": "FaMobileAlt",
+                  "title": "Market greens",
+                  "description": "Lemon dressing and seasonal leaves."
+                },
+                {
+                  "id": "step-2",
+                  "number": "02",
+                  "icon": "FaTools",
+                  "title": "Pesto pasta",
+                  "description": "Basil, pine nuts and Parmesan."
+                },
+                {
+                  "id": "step-3",
+                  "number": "03",
+                  "icon": "FaShieldAlt",
+                  "title": "Charred ribeye",
+                  "description": "Pepper jus and roasted vegetables."
+                },
+                {
+                  "id": "step-4",
+                  "number": "04",
+                  "icon": "FaTruck",
+                  "title": "Seasonal berries",
+                  "description": "Vanilla sponge and cultured cream."
+                }
+              ],
+              "bannerIcon": "FaShieldAlt",
+              "bannerTitle": "Dining with a group?",
+              "bannerText": "Ask about menus for your table."
+            }
+          }
+        },
+        "OurExpertise": {
+          "variants": {
+            "FixaroOurExpertise1": {
+              "subtitle": "At the bistro",
+              "titlePart1": "Special",
+              "titleHighlight": "Offers",
+              "items": [
+                {
+                  "id": "exp-1",
+                  "image": "/photos/salad.jpg",
+                  "title": "Lunch at Savoric"
+                },
+                {
+                  "id": "exp-2",
+                  "image": "/photos/drinks.jpg",
+                  "title": "A drink before dinner"
+                },
+                {
+                  "id": "exp-3",
+                  "image": "/photos/dessert.jpg",
+                  "title": "Coffee and cake"
+                },
+                {
+                  "id": "exp-4",
+                  "image": "/photos/table.jpg",
+                  "title": "Dinner for the table"
+                },
+                {
+                  "id": "exp-5",
+                  "image": "/photos/salad.jpg",
+                  "title": "Lunch at Savoric"
+                },
+                {
+                  "id": "exp-6",
+                  "image": "/photos/drinks.jpg",
+                  "title": "A drink before dinner"
+                }
+              ]
+            }
+          }
+        },
+        "ServicesGridSection": {
+          "variants": {
+            "FixaroServicesGridSection1": {
+              "subtitle": "From the kitchen",
+              "titlePart1": "A taste of",
+              "titleHighlight": "Savoric",
+              "titlePart2": "",
+              "description": "Find your favourites among our seasonal plates, drinks and desserts.",
+              "services": [
+                {
+                  "id": "charred-steak",
+                  "title": "Charred ribeye",
+                  "image": "/photos/steak.jpg",
+                  "icon": "Mains",
+                  "linkText": "$38",
+                  "linkUrl": "/menu/charred-steak",
+                  "detailContent": {
+                    "image": "/photos/steak.jpg",
+                    "title": "Charred ribeye",
+                    "titleHighlight": "",
+                    "description1": "Grilled ribeye, black pepper jus and roasted seasonal vegetables.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "Grilled ribeye, black pepper jus and roasted seasonal vegetables."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "garden-pesto-pasta",
+                  "title": "Garden pesto pasta",
+                  "image": "/photos/pasta.jpg",
+                  "icon": "Mains",
+                  "linkText": "$22",
+                  "linkUrl": "/menu/garden-pesto-pasta",
+                  "detailContent": {
+                    "image": "/photos/pasta.jpg",
+                    "title": "Garden pesto pasta",
+                    "titleHighlight": "",
+                    "description1": "Pasta tossed with basil pesto, shaved Parmesan and toasted pine nuts.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "Pasta tossed with basil pesto, shaved Parmesan and toasted pine nuts."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "market-salad",
+                  "title": "Market garden salad",
+                  "image": "/photos/salad.jpg",
+                  "icon": "Starters",
+                  "linkText": "$14",
+                  "linkUrl": "/menu/market-salad",
+                  "detailContent": {
+                    "image": "/photos/salad.jpg",
+                    "title": "Market garden salad",
+                    "titleHighlight": "",
+                    "description1": "Seasonal greens, crisp vegetables and a lemon dressing.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "Seasonal greens, crisp vegetables and a lemon dressing."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "berry-cake",
+                  "title": "Seasonal berry cake",
+                  "image": "/photos/dessert.jpg",
+                  "icon": "Desserts",
+                  "linkText": "$12",
+                  "linkUrl": "/menu/berry-cake",
+                  "detailContent": {
+                    "image": "/photos/dessert.jpg",
+                    "title": "Seasonal berry cake",
+                    "titleHighlight": "",
+                    "description1": "Soft vanilla sponge, fresh berries and cultured cream.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "Soft vanilla sponge, fresh berries and cultured cream."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "citrus-spritz",
+                  "title": "Citrus spritz",
+                  "image": "/photos/drinks.jpg",
+                  "icon": "Drinks",
+                  "linkText": "$11",
+                  "linkUrl": "/menu/citrus-spritz",
+                  "detailContent": {
+                    "image": "/photos/drinks.jpg",
+                    "title": "Citrus spritz",
+                    "titleHighlight": "",
+                    "description1": "A bright mix of citrus, bitters and sparkling wine.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "A bright mix of citrus, bitters and sparkling wine."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "flat-white",
+                  "title": "Flat white",
+                  "image": "/photos/coffee.jpg",
+                  "icon": "Drinks",
+                  "linkText": "$5",
+                  "linkUrl": "/menu/flat-white",
+                  "detailContent": {
+                    "image": "/photos/coffee.jpg",
+                    "title": "Flat white",
+                    "titleHighlight": "",
+                    "description1": "A double espresso finished with silky steamed milk.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "A double espresso finished with silky steamed milk."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "house-red",
+                  "title": "House red wine",
+                  "image": "/photos/drinks.jpg",
+                  "icon": "Drinks",
+                  "linkText": "$12",
+                  "linkUrl": "/menu/house-red",
+                  "detailContent": {
+                    "image": "/photos/drinks.jpg",
+                    "title": "House red wine",
+                    "titleHighlight": "",
+                    "description1": "A rotating by-the-glass red selected to complement dishes from the grill.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "A rotating by-the-glass red selected to complement dishes from the grill."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "herb-salad",
+                  "title": "Herb and garden greens",
+                  "image": "/photos/salad.jpg",
+                  "icon": "Starters",
+                  "linkText": "$13",
+                  "linkUrl": "/menu/herb-salad",
+                  "detailContent": {
+                    "image": "/photos/salad.jpg",
+                    "title": "Herb and garden greens",
+                    "titleHighlight": "",
+                    "description1": "Herbs and seasonal leaves with a light vinaigrette.",
+                    "description2": "Ask your server about today's seasonal accompaniments.",
+                    "features": [
+                      "Prepared to order",
+                      "Ask about allergens",
+                      "Seasonal ingredients",
+                      "Suggestions available on request"
+                    ],
+                    "bottomCards": [
+                      {
+                        "id": "card-1",
+                        "icon": "FaAward",
+                        "title": "From the kitchen",
+                        "description": "Herbs and seasonal leaves with a light vinaigrette."
+                      },
+                      {
+                        "id": "card-2",
+                        "icon": "FaThumbsUp",
+                        "title": "Dietary enquiries",
+                        "description": "Please discuss allergens and dietary needs before ordering."
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "ServiceDetailSidebar": {
+          "variants": {
+            "FixaroServiceDetailSidebar1": {
+              "servicesTitle": "Our Services",
+              "servicesList": [
+                {
+                  "id": "screen-replacement",
+                  "title": "Screen Replacement",
+                  "url": "/services/screen-replacement"
+                },
+                {
+                  "id": "battery-replacement",
+                  "title": "Battery Replacement",
+                  "url": "/services/battery-replacement"
+                },
+                {
+                  "id": "charging-port-repair",
+                  "title": "Charging Port Repair",
+                  "url": "/services/charging-port-repair"
+                },
+                {
+                  "id": "camera-repair",
+                  "title": "Camera Repair",
+                  "url": "/services/camera-repair"
+                },
+                {
+                  "id": "back-glass-replacement",
+                  "title": "Back Glass Replacement",
+                  "url": "/services/back-glass-replacement"
+                },
+                {
+                  "id": "water-damage-repair",
+                  "title": "Water Damage Repair",
+                  "url": "/services/water-damage-repair"
+                },
+                {
+                  "id": "software-os-issues",
+                  "title": "Software / OS Issues",
+                  "url": "/services/software-os-issues"
+                },
+                {
+                  "id": "chip-level-repair",
+                  "title": "Chip-Level Repair",
+                  "url": "/services/chip-level-repair"
+                }
+              ],
+              "contactBox": {
+                "title": "Need Help?",
+                "subtitle": "We're here to help you anytime.",
+                "phone": "+91 98765 43210",
+                "email": "support@fixaro.com",
+                "address": "123 Power Street, New Delhi, India 110001",
+                "buttonText": "Get In Touch",
+                "buttonUrl": "/contact",
+                "licensedText": "Licensed & Insured",
+                "licensedSubtext": "Your safety is our priority."
+              }
+            }
+          }
+        },
+        "ServiceDetailContent": {
+          "variants": {
+            "FixaroServiceDetailContent1": {
+              "image": "/service/01.webp",
+              "title": "Electric",
+              "titleHighlight": "Panel Repair",
+              "description1": "We provide expert repair services to keep your device safe. From faulty parts to wiring issues, our certified technicians diagnose and fix problems quickly and efficiently.",
+              "description2": "A defective device can cause interruptions, equipment damage, or even hazards. Our team ensures your device is running safely and efficiently with thorough inspection, quality repairs, and long-lasting solutions.",
+              "features": [
+                "Experienced technicians with advanced tools",
+                "Safe and reliable repair solutions",
+                "Fast response and on-time service",
+                "Affordable pricing with no hidden charges"
+              ],
+              "bottomCards": [
+                {
+                  "id": "card-1",
+                  "icon": "FaAward",
+                  "title": "Quality Full Work",
+                  "description": "We use high-quality parts and follow industry best practices to deliver durable and reliable results."
+                },
+                {
+                  "id": "card-2",
+                  "icon": "FaThumbsUp",
+                  "title": "100% Work Satisfaction",
+                  "description": "Customer satisfaction is our top priority. We ensure every job is done right the first time."
+                }
+              ]
+            }
+          }
+        },
+        "BookRepair": {
+          "variants": {
+            "FixaroBookRepair1": {
+              "subtitle": "Join us",
+              "titlePart1": "Book a",
+              "titleHighlight": "table",
+              "description": "Share a date, time and party size so the bistro can review your request.",
+              "formTitle1": "Reservation",
+              "formTitle2": "details",
+              "brandPlaceholder": "Party size",
+              "modelPlaceholder": "Seating time",
+              "issuePlaceholder": "Occasion",
+              "conditionPlaceholder": "Seating preference",
+              "brands": [
+                "1 guest",
+                "2 guests",
+                "3 guests",
+                "4 guests",
+                "5 guests",
+                "6 guests",
+                "7 guests",
+                "8 guests"
+              ],
+              "models": [
+                "12:00",
+                "13:00",
+                "14:00",
+                "17:30",
+                "19:00",
+                "20:30"
+              ],
+              "issues": [
+                "No occasion",
+                "Birthday",
+                "Anniversary",
+                "Family dinner",
+                "Business dinner",
+                "Date night",
+                "Other"
+              ],
+              "conditions": [
+                "Any table",
+                "Dining room",
+                "Window table",
+                "Quiet table"
+              ],
+              "agreeText": "I have read the privacy policy.",
+              "buttonText": "Prepare request",
+              "whyBookTitle": "Before your visit",
+              "whyBookBenefits": [
+                {
+                  "id": "ben-1",
+                  "icon": "FaTools",
+                  "title": "Special occasions",
+                  "description": "Give us a note about the occasion."
+                },
+                {
+                  "id": "ben-2",
+                  "icon": "FaUserTie",
+                  "title": "Dietary requests",
+                  "description": "Include allergies or dietary requirements."
+                },
+                {
+                  "id": "ben-3",
+                  "icon": "FaShippingFast",
+                  "title": "Larger parties",
+                  "description": "For groups over eight, ask about private dining."
+                },
+                {
+                  "id": "ben-4",
+                  "icon": "FaShieldAlt",
+                  "title": "Timing",
+                  "description": "A reservation is confirmed once the bistro accepts the request."
+                }
+              ],
+              "helpTitle": "Group dining",
+              "helpPhone": "",
+              "helpEmail": "",
+              "helpAddress": ""
+            }
+          }
+        },
+        "Pricing": {
+          "variants": {
+            "FixaroPricing1": {
+              "title": "Repair Cost Guide",
+              "infoTextPart1": "The prices shown below are estimated costs.",
+              "infoTextPart2": "Final cost may vary based on device model and damage.",
+              "tableHeaders": {
+                "service": "Repair Service",
+                "cost": "Estimated Cost (₹)"
+              },
+              "services": [
+                {
+                  "id": "price-1",
+                  "icon": "FaMobileAlt",
+                  "serviceName": "Screen Replacement",
+                  "estimatedCost": "₹1,499 - ₹8,999"
+                },
+                {
+                  "id": "price-2",
+                  "icon": "FaBatteryFull",
+                  "serviceName": "Battery Replacement",
+                  "estimatedCost": "₹999 - ₹3,499"
+                },
+                {
+                  "id": "price-3",
+                  "icon": "FaPlug",
+                  "serviceName": "Charging Port Repair",
+                  "estimatedCost": "₹799 - ₹2,499"
+                },
+                {
+                  "id": "price-4",
+                  "icon": "FaVolumeUp",
+                  "serviceName": "Speaker / Mic Repair",
+                  "estimatedCost": "₹699 - ₹1,999"
+                },
+                {
+                  "id": "price-5",
+                  "icon": "FaCamera",
+                  "serviceName": "Camera Repair",
+                  "estimatedCost": "₹1,299 - ₹4,999"
+                },
+                {
+                  "id": "price-6",
+                  "icon": "FaMobileAlt",
+                  "serviceName": "Back Glass Replacement",
+                  "estimatedCost": "₹1,499 - ₹5,999"
+                },
+                {
+                  "id": "price-7",
+                  "icon": "FaTint",
+                  "serviceName": "Water Damage Repair",
+                  "estimatedCost": "₹999 onwards"
+                },
+                {
+                  "id": "price-8",
+                  "icon": "FaCog",
+                  "serviceName": "Software / OS Issues",
+                  "estimatedCost": "₹499 - ₹1,999"
+                },
+                {
+                  "id": "price-9",
+                  "icon": "FaDatabase",
+                  "serviceName": "Data Recovery",
+                  "estimatedCost": "₹999 onwards"
+                },
+                {
+                  "id": "price-10",
+                  "icon": "FaMicrochip",
+                  "serviceName": "Chip-Level Repair",
+                  "estimatedCost": "₹1,499 onwards"
+                }
+              ]
+            }
+          }
+        },
+        "TestimonialsGrid": {
+          "variants": {
+            "FixaroTestimonialsGrid1": {
+              "subtitle": "Guest notes",
+              "titlePart1": "Around",
+              "titleHighlight": "our table",
+              "description": "A few words from the dining room.",
+              "testimonials": [
+                {
+                  "id": "test-1",
+                  "name": "Rahul Sharma",
+                  "location": "New Delhi",
+                  "image": "/photos/guest.jpg",
+                  "rating": 5,
+                  "text": "We came for dinner and stayed for one more glass. The whole evening felt effortless.",
+                  "repairedDevice": "Dinner"
+                },
+                {
+                  "id": "test-2",
+                  "name": "Neha Verma",
+                  "location": "Mumbai",
+                  "image": "/photos/guest.jpg",
+                  "rating": 5,
+                  "text": "The pesto pasta was a favourite, and the table service was warm from the start.",
+                  "repairedDevice": "Lunch"
+                },
+                {
+                  "id": "test-3",
+                  "name": "Aman Gupta",
+                  "location": "Bangalore",
+                  "image": "/photos/guest.jpg",
+                  "rating": 5,
+                  "text": "A lovely place for a quiet celebration. We are already planning our next visit.",
+                  "repairedDevice": "Celebration"
+                },
+                {
+                  "id": "test-4",
+                  "name": "Priya Singh",
+                  "location": "Pune",
+                  "image": "/photos/guest.jpg",
+                  "rating": 5,
+                  "text": "Coffee and a slice of cake made an excellent end to lunch.",
+                  "repairedDevice": "Café"
+                }
+              ]
+            }
+          }
+        },
+        "PhotoGallery": {
+          "variants": {
+            "FixaroPhotoGallery1": {
+              "subtitle": "A look inside",
+              "titlePart1": "Scenes from",
+              "titleHighlight": "Savoric",
+              "description": "The dining room, the kitchen and the plates in between.",
+              "photos": [
+                {
+                  "id": "photo-1",
+                  "src": "/photos/room.jpg",
+                  "alt": "Dining room"
+                },
+                {
+                  "id": "photo-2",
+                  "src": "/photos/table.jpg",
+                  "alt": "Dining room"
+                },
+                {
+                  "id": "photo-3",
+                  "src": "/photos/kitchen.jpg",
+                  "alt": "Kitchen"
+                },
+                {
+                  "id": "photo-4",
+                  "src": "/photos/steak.jpg",
+                  "alt": "Food"
+                },
+                {
+                  "id": "photo-5",
+                  "src": "/photos/pasta.jpg",
+                  "alt": "Food"
+                },
+                {
+                  "id": "photo-6",
+                  "src": "/photos/salad.jpg",
+                  "alt": "Food"
+                },
+                {
+                  "id": "photo-7",
+                  "src": "/photos/dessert.jpg",
+                  "alt": "Food"
+                },
+                {
+                  "id": "photo-8",
+                  "src": "/photos/drinks.jpg",
+                  "alt": "Drinks"
+                },
+                {
+                  "id": "photo-9",
+                  "src": "/photos/coffee.jpg",
+                  "alt": "Drinks"
+                },
+                {
+                  "id": "photo-10",
+                  "src": "/photos/chef.jpg",
+                  "alt": "Kitchen"
+                },
+                {
+                  "id": "photo-11",
+                  "src": "/photos/dining.jpg",
+                  "alt": "Dining room"
+                },
+                {
+                  "id": "photo-12",
+                  "src": "/photos/room.jpg",
+                  "alt": "Dining room"
+                },
+                {
+                  "id": "photo-13",
+                  "src": "/photos/table.jpg",
+                  "alt": "Dining room"
+                },
+                {
+                  "id": "photo-14",
+                  "src": "/photos/kitchen.jpg",
+                  "alt": "Kitchen"
+                },
+                {
+                  "id": "photo-15",
+                  "src": "/photos/steak.jpg",
+                  "alt": "Food"
+                },
+                {
+                  "id": "photo-16",
+                  "src": "/photos/pasta.jpg",
+                  "alt": "Food"
+                }
+              ]
+            }
+          }
+        },
+        "VideoGallery": {
+          "variants": {
+            "FixaroVideoGallery1": {
+              "videos": [
+                {
+                  "id": "video-1",
+                  "thumbnail": "/gallery/Battery-replacement.jpg",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "iPhone Screen Repair",
+                  "duration": "01:55"
+                },
+                {
+                  "id": "video-2",
+                  "thumbnail": "/gallery/Charging-port-repair.jpg",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Battery Replacement",
+                  "duration": "02:35"
+                },
+                {
+                  "id": "video-3",
+                  "thumbnail": "/gallery/camera-repair.jpg",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Charging Port Repair",
+                  "duration": "02:59"
+                },
+                {
+                  "id": "video-4",
+                  "thumbnail": "/gallery/chip.jpg",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Motherboard Repair",
+                  "duration": "03:29"
+                },
+                {
+                  "id": "video-5",
+                  "thumbnail": "/gallery/screen-repair.jpg",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Water Damage Repair",
+                  "duration": "04:27"
+                },
+                {
+                  "id": "video-6",
+                  "thumbnail": "/gallery/water-damage.jpg",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Camera Replacement",
+                  "duration": "05:32"
+                },
+                {
+                  "id": "video-7",
+                  "thumbnail": "/gallery/01.webp",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Back Panel Replacement",
+                  "duration": "03:37"
+                },
+                {
+                  "id": "video-8",
+                  "thumbnail": "/gallery/02.webp",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Software Update & Fix",
+                  "duration": "05:12"
+                },
+                {
+                  "id": "video-9",
+                  "thumbnail": "/gallery/03.webp",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "iPhone Screen Repair",
+                  "duration": "03:45"
+                },
+                {
+                  "id": "video-10",
+                  "thumbnail": "/gallery/04.webp",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Battery Replacement",
+                  "duration": "04:24"
+                },
+                {
+                  "id": "video-11",
+                  "thumbnail": "/gallery/05.webp",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Charging Port Repair",
+                  "duration": "02:15"
+                },
+                {
+                  "id": "video-12",
+                  "thumbnail": "/gallery/Battery-replacement.jpg",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Motherboard Repair",
+                  "duration": "03:56"
+                },
+                {
+                  "id": "video-13",
+                  "thumbnail": "/gallery/Charging-port-repair.jpg",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Water Damage Repair",
+                  "duration": "05:50"
+                },
+                {
+                  "id": "video-14",
+                  "thumbnail": "/gallery/camera-repair.jpg",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Camera Replacement",
+                  "duration": "02:22"
+                },
+                {
+                  "id": "video-15",
+                  "thumbnail": "/gallery/chip.jpg",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Back Panel Replacement",
+                  "duration": "05:18"
+                },
+                {
+                  "id": "video-16",
+                  "thumbnail": "/gallery/screen-repair.jpg",
+                  "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+                  "title": "Software Update & Fix",
+                  "duration": "02:51"
+                }
+              ]
+            }
+          }
+        },
+        "FaqSection": {
+          "variants": {
+            "FixaroFaqSection1": {
+              "subtitle": "Plan your visit",
+              "titlePart1": "Frequently asked",
+              "titleHighlight": "questions",
+              "description": "Find out about bookings, menus and group dining.",
+              "categories": [
+                {
+                  "id": "cat-1",
+                  "categoryName": "Visiting the bistro",
+                  "questions": [
+                    {
+                      "id": "gen-q1",
+                      "question": "Can I book a table in advance?",
+                      "answer": "Use the reservation page to prepare a table request."
+                    },
+                    {
+                      "id": "gen-q2",
+                      "question": "Can you accommodate dietary requirements?",
+                      "answer": "Include any allergies or dietary requirements in your request and confirm options before visiting."
+                    },
+                    {
+                      "id": "gen-q3",
+                      "question": "When is lunch served?",
+                      "answer": "The sample lunch service runs from noon until 3 pm."
+                    },
+                    {
+                      "id": "gen-q4",
+                      "question": "When is dinner served?",
+                      "answer": "The sample dinner service runs from 5 until 10 pm."
+                    },
+                    {
+                      "id": "gen-q5",
+                      "question": "Is my booking confirmed when I complete the form?",
+                      "answer": "A request requires confirmation from the restaurant before a table is booked."
+                    },
+                    {
+                      "id": "gen-q6",
+                      "question": "Can I request a window table?",
+                      "answer": "You can include a seating preference with your request."
+                    },
+                    {
+                      "id": "gen-q7",
+                      "question": "Can I book for more than eight guests?",
+                      "answer": "Visit Private Dining to enquire about larger groups."
+                    },
+                    {
+                      "id": "gen-q8",
+                      "question": "Where can I ask a question about my visit?",
+                      "answer": "Visit our Contact page to prepare an enquiry."
+                    },
+                    {
+                      "id": "gen-q9",
+                      "question": "Can I visit just for coffee?",
+                      "answer": "The café menu includes espresso drinks and desserts."
+                    },
+                    {
+                      "id": "gen-q10",
+                      "question": "Can I bring a group for lunch?",
+                      "answer": "Use the reservation or private dining page and include your party size."
+                    }
+                  ]
+                },
+                {
+                  "id": "cat-2",
+                  "categoryName": "Menus and occasions",
+                  "questions": [
+                    {
+                      "id": "rep-q1",
+                      "question": "Does the menu change?",
+                      "answer": "Seasonal items vary with the produce available."
+                    },
+                    {
+                      "id": "rep-q2",
+                      "question": "Can I order a set menu?",
+                      "answer": "See Set Menus for an example of a multi-course meal."
+                    },
+                    {
+                      "id": "rep-q3",
+                      "question": "Do you offer private dining?",
+                      "answer": "Visit Private Dining to start planning a group meal."
+                    },
+                    {
+                      "id": "rep-q4",
+                      "question": "Is catering available?",
+                      "answer": "Visit Catering and share your date, guest count and menu preferences."
+                    },
+                    {
+                      "id": "rep-q5",
+                      "question": "Can I organise a celebration?",
+                      "answer": "Visit Celebrations to start planning a birthday, anniversary or reunion."
+                    },
+                    {
+                      "id": "rep-q6",
+                      "question": "Where can I see the drinks menu?",
+                      "answer": "Visit Drinks & Wine for current sample drinks and prices."
+                    },
+                    {
+                      "id": "rep-q7",
+                      "question": "Can I ask for a wine pairing?",
+                      "answer": "Ask the bistro about options for the dishes you plan to order."
+                    },
+                    {
+                      "id": "rep-q8",
+                      "question": "How do I find seasonal dishes?",
+                      "answer": "Visit Seasonal Menu to browse plates selected from the main menu."
+                    },
+                    {
+                      "id": "rep-q9",
+                      "question": "How do I see a dish’s ingredients?",
+                      "answer": "Select a dish from the menu to read its description."
+                    },
+                    {
+                      "id": "rep-q10",
+                      "question": "Can I request a custom event menu?",
+                      "answer": "Include what you have in mind in your event enquiry."
+                    }
+                  ]
+                }
+              ],
+              "sidebar": {
+                "contactBox": {
+                  "title": "Still have a question?",
+                  "subtitle": "Send the bistro an enquiry.",
+                  "buttonText": "Contact Us",
+                  "buttonUrl": "/contact"
+                },
+                "businessHours": {
+                  "title": "Business Hours",
+                  "weekdays": "Monday - Saturday",
+                  "weekdaysTime": "10:00 AM - 08:00 PM",
+                  "weekend": "Sunday",
+                  "weekendTime": "11:00 AM - 05:00 PM",
+                  "emergencyText": "Emergency Support",
+                  "emergencyPhone": "+91 98765 43210"
+                }
+              }
+            }
+          }
+        },
+        "LegalContent": {
+          "variants": {
+            "FixaroWarrantyPolicy": {
+              "title": "Cookie Policy",
+              "lastUpdated": "",
+              "sections": [
+                {
+                  "id": "wp-1",
+                  "title": "Essential storage",
+                  "content": [
+                    "Some browser storage may be used to remember your theme preference."
+                  ]
+                },
+                {
+                  "id": "wp-2",
+                  "title": "Your choices",
+                  "content": [
+                    "You can clear saved preferences through your browser settings."
+                  ]
+                },
+                {
+                  "id": "wp-3",
+                  "title": "Questions",
+                  "content": [
+                    "Use the Contact page for questions about this website."
+                  ]
+                }
+              ],
+              "introBox": {
+                "title": "Cookie Policy",
+                "text": "Savoric Bistro Restaurant & Café",
+                "image": "/photos/room.jpg"
+              }
+            },
+            "FixaroCancellationPolicy": {
+              "title": "Cancellation / Refund Policy",
+              "lastUpdated": "February 15, 2024",
+              "sections": [
+                {
+                  "id": "cr-1",
+                  "title": "1. Cancellation of Repair Service",
+                  "content": [
+                    "You may cancel your repair request at any time before the actual repair process begins. If you cancel before any parts have been ordered or work has commenced, you will not be charged for the repair.",
+                    "If parts have been specifically ordered for your repair, a restocking fee may apply upon cancellation."
+                  ]
+                },
+                {
+                  "id": "cr-2",
+                  "title": "2. Refund Policy",
+                  "content": [
+                    "Refunds are only issued if we are completely unable to repair your device or if there is a recurrent defect covered under our Warranty Policy that we cannot resolve.",
+                    "Diagnostic fees are strictly non-refundable, as they cover the time and expertise required to assess your device's condition."
+                  ]
+                },
+                {
+                  "id": "cr-3",
+                  "title": "3. Processing Refunds",
+                  "content": [
+                    "Approved refunds will be processed within 5-7 business days and will be credited back to the original method of payment used during the transaction."
+                  ]
+                }
+              ],
+              "introBox": {
+                "title": "Our Commitment to You",
+                "text": "At Fixaro, customer satisfaction is our top priority. We are committed to providing transparent services and fair policies. Please read our policy carefully to understand how we operate.",
+                "image": "/choose/01.webp"
+              }
+            },
+            "FixaroPrivacyPolicy": {
+              "title": "Privacy Policy",
+              "lastUpdated": "",
+              "sections": [
+                {
+                  "id": "pp-1",
+                  "title": "Information you enter",
+                  "content": [
+                    "The site uses the information you enter to prepare your enquiry or reservation request in your browser."
+                  ]
+                },
+                {
+                  "id": "pp-2",
+                  "title": "Theme preference",
+                  "content": [
+                    "Your theme selection may be saved on your device."
+                  ]
+                },
+                {
+                  "id": "pp-3",
+                  "title": "Privacy questions",
+                  "content": [
+                    "Use the Contact page to ask about privacy."
+                  ]
+                }
+              ],
+              "introBox": {
+                "title": "Privacy Policy",
+                "text": "Savoric Bistro Restaurant & Café",
+                "image": "/photos/room.jpg"
+              }
+            },
+            "FixaroTermsConditions": {
+              "title": "Terms & Conditions",
+              "lastUpdated": "",
+              "sections": [
+                {
+                  "id": "tc-1",
+                  "title": "Menu availability",
+                  "content": [
+                    "Menus, prices and service times are subject to change."
+                  ]
+                },
+                {
+                  "id": "tc-2",
+                  "title": "Reservation requests",
+                  "content": [
+                    "A request requires confirmation from the restaurant before a table is booked."
+                  ]
+                },
+                {
+                  "id": "tc-3",
+                  "title": "Dietary requirements",
+                  "content": [
+                    "Discuss allergens and dietary needs with the restaurant before ordering."
+                  ]
+                }
+              ],
+              "introBox": {
+                "title": "Terms & Conditions",
+                "text": "Savoric Bistro Restaurant & Café",
+                "image": "/photos/room.jpg"
+              }
+            }
+          }
+        },
+        "NotFoundSection": {
+          "variants": {
+            "FixaroNotFound1": {
+              "errorCode": "404",
+              "titlePart1": "We couldn’t find",
+              "titlePart2": "that page.",
+              "description": "Explore our menu or return to the bistro homepage.",
+              "primaryButtonText": "Back to Home",
+              "primaryButtonUrl": "/",
+              "secondaryButtonText": "Explore Menu",
+              "secondaryButtonUrl": "/menu",
+              "image": "/photos/room.jpg",
+              "features": [
+                {
+                  "id": "feat-1",
+                  "title": "Secure Repairs",
+                  "description": "Your device is in safe hands.",
+                  "icon": "FaShieldAlt"
+                },
+                {
+                  "id": "feat-2",
+                  "title": "Genuine Parts",
+                  "description": "We use only high-quality parts.",
+                  "icon": "FaCog"
+                },
+                {
+                  "id": "feat-3",
+                  "title": "Fast Service",
+                  "description": "Quick turnaround time guaranteed.",
+                  "icon": "FaStopwatch"
+                },
+                {
+                  "id": "feat-4",
+                  "title": "Expert Support",
+                  "description": "Our team is always ready to help.",
+                  "icon": "FaHeadset"
+                }
+              ]
+            }
+          }
+        },
+        "ContactSection": {
+          "variants": {
+            "FixaroContact1": {
+              "subtitle": "Get in touch",
+              "titlePart1": "Contact",
+              "titlePart2": "the bistro",
+              "description": "Ask about the menu, dining room or your next gathering.",
+              "contactInfoTitle": "Visiting Savoric",
+              "contactInfoItems": [
+                {
+                  "id": "ci-1",
+                  "icon": "FaPhoneAlt",
+                  "title": "Lunch",
+                  "detail1": "12–3 pm",
+                  "detail2": ""
+                },
+                {
+                  "id": "ci-2",
+                  "icon": "FaEnvelope",
+                  "title": "Dinner",
+                  "detail1": "5–10 pm",
+                  "detail2": ""
+                },
+                {
+                  "id": "ci-3",
+                  "icon": "FaMapMarkerAlt",
+                  "title": "Group dining",
+                  "detail1": "Private dining enquiries",
+                  "detail2": ""
+                },
+                {
+                  "id": "ci-4",
+                  "icon": "FaClock",
+                  "title": "Catering",
+                  "detail1": "Off-site gatherings",
+                  "detail2": ""
+                }
+              ],
+              "formTitle": "Send an enquiry",
+              "formDescription": "Tell us how we can help.",
+              "formPlaceholders": {
+                "name": "Your Name",
+                "email": "Your Email",
+                "phone": "Phone Number",
+                "subject": "Subject",
+                "message": "Your Message"
+              },
+              "formButtonText": "Prepare enquiry",
+              "mapBox": {
+                "mapEmbedUrl": "",
+                "bgImage": "/photos/room.jpg",
+                "title": "Savoric Bistro",
+                "address": "",
+                "buttonText": "Book a Table",
+                "buttonUrl": "/reservation"
+              }
+            }
+          }
+        },
+        "BlogDetailContent": {
+          "variants": {
+            "5-signs-phone-needs-repair": {
+              "blog": {
+                "id": "cooking-with-the-season",
+                "image": "/photos/salad.jpg",
+                "author": "Savoric Bistro",
+                "date": "20 May, 2024",
+                "title": "Cooking with the season",
+                "paragraphs": [
+                  "What comes into the kitchen changes with the weather. A seasonal menu makes room for the produce that tastes best right now."
+                ],
+                "blockquote": {
+                  "text": "A good meal makes time for company.",
+                  "author": "Savoric Bistro"
+                },
+                "bottomParagraphs": [
+                  "Explore our menu to see what’s on the table this season."
+                ]
+              },
+              "sidebar": {
+                "recentPostsTitle": "Recent Posts",
+                "recentPosts": [
+                  {
+                    "id": "extend-phone-battery-life",
+                    "title": "Cooking with the season",
+                    "date": "15 May, 2024",
+                    "image": "/photos/salad.jpg",
+                    "url": "/blog/cooking-with-the-season"
+                  },
+                  {
+                    "id": "latest-smartphone-launches-2024",
+                    "title": "A slower kind of lunch",
+                    "date": "10 May, 2024",
+                    "image": "/photos/table.jpg",
+                    "url": "/blog/a-slower-kind-of-lunch"
+                  },
+                  {
+                    "id": "screen-replacement-original-vs-aftermarket",
+                    "title": "Inside the bistro kitchen",
+                    "date": "08 May, 2024",
+                    "image": "/photos/kitchen.jpg",
+                    "url": "/blog/inside-the-bistro-kitchen"
+                  },
+                  {
+                    "id": "keep-phone-clean-dust-free",
+                    "title": "The pleasure of sharing plates",
+                    "date": "05 May, 2024",
+                    "image": "/photos/pasta.jpg",
+                    "url": "/blog/the-pleasure-of-sharing-plates"
+                  }
+                ],
+                "ctaBox": {
+                  "titlePart1": "Join us",
+                  "titlePart2": "at Savoric",
+                  "description": "Seasonal plates, a good glass of wine and the pleasure of taking your time.",
+                  "buttonText": "Book a Table",
+                  "buttonUrl": "/reservation"
+                }
+              }
+            },
+            "extend-phone-battery-life": {
+              "blog": {
+                "id": "a-slower-kind-of-lunch",
+                "image": "/photos/table.jpg",
+                "author": "Savoric Bistro",
+                "date": "15 May, 2024",
+                "title": "A slower kind of lunch",
+                "paragraphs": [
+                  "An unhurried lunch leaves room for conversation, another plate for the table and a coffee at the end."
+                ],
+                "blockquote": {
+                  "text": "A good meal makes time for company.",
+                  "author": "Savoric Bistro"
+                },
+                "bottomParagraphs": [
+                  "Explore our menu to see what’s on the table this season."
+                ]
+              },
+              "sidebar": {
+                "recentPostsTitle": "Recent Posts",
+                "recentPosts": [
+                  {
+                    "id": "5-signs-phone-needs-repair",
+                    "title": "Cooking with the season",
+                    "date": "20 May, 2024",
+                    "image": "/photos/salad.jpg",
+                    "url": "/blog/cooking-with-the-season"
+                  },
+                  {
+                    "id": "latest-smartphone-launches-2024",
+                    "title": "A slower kind of lunch",
+                    "date": "10 May, 2024",
+                    "image": "/photos/table.jpg",
+                    "url": "/blog/a-slower-kind-of-lunch"
+                  },
+                  {
+                    "id": "screen-replacement-original-vs-aftermarket",
+                    "title": "Inside the bistro kitchen",
+                    "date": "08 May, 2024",
+                    "image": "/photos/kitchen.jpg",
+                    "url": "/blog/inside-the-bistro-kitchen"
+                  },
+                  {
+                    "id": "keep-phone-clean-dust-free",
+                    "title": "The pleasure of sharing plates",
+                    "date": "05 May, 2024",
+                    "image": "/photos/pasta.jpg",
+                    "url": "/blog/the-pleasure-of-sharing-plates"
+                  }
+                ],
+                "ctaBox": {
+                  "titlePart1": "Join us",
+                  "titlePart2": "at Savoric",
+                  "description": "Seasonal plates, a good glass of wine and the pleasure of taking your time.",
+                  "buttonText": "Book a Table",
+                  "buttonUrl": "/reservation"
+                }
+              }
+            },
+            "latest-smartphone-launches-2024": {
+              "blog": {
+                "id": "inside-the-bistro-kitchen",
+                "image": "/photos/kitchen.jpg",
+                "author": "Savoric Bistro",
+                "date": "10 May, 2024",
+                "title": "Inside the bistro kitchen",
+                "paragraphs": [
+                  "Before the first guest arrives, stocks are simmering, herbs are picked and the team tastes the sauces."
+                ],
+                "blockquote": {
+                  "text": "A good meal makes time for company.",
+                  "author": "Savoric Bistro"
+                },
+                "bottomParagraphs": [
+                  "Explore our menu to see what’s on the table this season."
+                ]
+              },
+              "sidebar": {
+                "recentPostsTitle": "Recent Posts",
+                "recentPosts": [
+                  {
+                    "id": "5-signs-phone-needs-repair",
+                    "title": "Cooking with the season",
+                    "date": "20 May, 2024",
+                    "image": "/photos/salad.jpg",
+                    "url": "/blog/cooking-with-the-season"
+                  },
+                  {
+                    "id": "extend-phone-battery-life",
+                    "title": "A slower kind of lunch",
+                    "date": "15 May, 2024",
+                    "image": "/photos/table.jpg",
+                    "url": "/blog/a-slower-kind-of-lunch"
+                  },
+                  {
+                    "id": "screen-replacement-original-vs-aftermarket",
+                    "title": "Inside the bistro kitchen",
+                    "date": "08 May, 2024",
+                    "image": "/photos/kitchen.jpg",
+                    "url": "/blog/inside-the-bistro-kitchen"
+                  },
+                  {
+                    "id": "keep-phone-clean-dust-free",
+                    "title": "The pleasure of sharing plates",
+                    "date": "05 May, 2024",
+                    "image": "/photos/pasta.jpg",
+                    "url": "/blog/the-pleasure-of-sharing-plates"
+                  }
+                ],
+                "ctaBox": {
+                  "titlePart1": "Join us",
+                  "titlePart2": "at Savoric",
+                  "description": "Seasonal plates, a good glass of wine and the pleasure of taking your time.",
+                  "buttonText": "Book a Table",
+                  "buttonUrl": "/reservation"
+                }
+              }
+            },
+            "screen-replacement-original-vs-aftermarket": {
+              "blog": {
+                "id": "the-pleasure-of-sharing-plates",
+                "image": "/photos/pasta.jpg",
+                "author": "Savoric Bistro",
+                "date": "08 May, 2024",
+                "title": "The pleasure of sharing plates",
+                "paragraphs": [
+                  "A starter for the table makes an easy beginning and gives everyone something to try."
+                ],
+                "blockquote": {
+                  "text": "A good meal makes time for company.",
+                  "author": "Savoric Bistro"
+                },
+                "bottomParagraphs": [
+                  "Explore our menu to see what’s on the table this season."
+                ]
+              },
+              "sidebar": {
+                "recentPostsTitle": "Recent Posts",
+                "recentPosts": [
+                  {
+                    "id": "5-signs-phone-needs-repair",
+                    "title": "Cooking with the season",
+                    "date": "20 May, 2024",
+                    "image": "/photos/salad.jpg",
+                    "url": "/blog/cooking-with-the-season"
+                  },
+                  {
+                    "id": "extend-phone-battery-life",
+                    "title": "A slower kind of lunch",
+                    "date": "15 May, 2024",
+                    "image": "/photos/table.jpg",
+                    "url": "/blog/a-slower-kind-of-lunch"
+                  },
+                  {
+                    "id": "latest-smartphone-launches-2024",
+                    "title": "Inside the bistro kitchen",
+                    "date": "10 May, 2024",
+                    "image": "/photos/kitchen.jpg",
+                    "url": "/blog/inside-the-bistro-kitchen"
+                  },
+                  {
+                    "id": "keep-phone-clean-dust-free",
+                    "title": "The pleasure of sharing plates",
+                    "date": "05 May, 2024",
+                    "image": "/photos/pasta.jpg",
+                    "url": "/blog/the-pleasure-of-sharing-plates"
+                  }
+                ],
+                "ctaBox": {
+                  "titlePart1": "Join us",
+                  "titlePart2": "at Savoric",
+                  "description": "Seasonal plates, a good glass of wine and the pleasure of taking your time.",
+                  "buttonText": "Book a Table",
+                  "buttonUrl": "/reservation"
+                }
+              }
+            },
+            "keep-phone-clean-dust-free": {
+              "blog": {
+                "id": "a-glass-with-dinner",
+                "image": "/photos/drinks.jpg",
+                "author": "Savoric Bistro",
+                "date": "05 May, 2024",
+                "title": "A glass with dinner",
+                "paragraphs": [
+                  "A crisp glass can lift a bright dish, while something fuller goes well with a plate from the grill."
+                ],
+                "blockquote": {
+                  "text": "A good meal makes time for company.",
+                  "author": "Savoric Bistro"
+                },
+                "bottomParagraphs": [
+                  "Explore our menu to see what’s on the table this season."
+                ]
+              },
+              "sidebar": {
+                "recentPostsTitle": "Recent Posts",
+                "recentPosts": [
+                  {
+                    "id": "5-signs-phone-needs-repair",
+                    "title": "Cooking with the season",
+                    "date": "20 May, 2024",
+                    "image": "/photos/salad.jpg",
+                    "url": "/blog/cooking-with-the-season"
+                  },
+                  {
+                    "id": "extend-phone-battery-life",
+                    "title": "A slower kind of lunch",
+                    "date": "15 May, 2024",
+                    "image": "/photos/table.jpg",
+                    "url": "/blog/a-slower-kind-of-lunch"
+                  },
+                  {
+                    "id": "latest-smartphone-launches-2024",
+                    "title": "Inside the bistro kitchen",
+                    "date": "10 May, 2024",
+                    "image": "/photos/kitchen.jpg",
+                    "url": "/blog/inside-the-bistro-kitchen"
+                  },
+                  {
+                    "id": "screen-replacement-original-vs-aftermarket",
+                    "title": "The pleasure of sharing plates",
+                    "date": "08 May, 2024",
+                    "image": "/photos/pasta.jpg",
+                    "url": "/blog/the-pleasure-of-sharing-plates"
+                  }
+                ],
+                "ctaBox": {
+                  "titlePart1": "Join us",
+                  "titlePart2": "at Savoric",
+                  "description": "Seasonal plates, a good glass of wine and the pleasure of taking your time.",
+                  "buttonText": "Book a Table",
+                  "buttonUrl": "/reservation"
+                }
+              }
+            },
+            "top-5-mobile-repair-tools": {
+              "blog": {
+                "id": "always-room-for-dessert",
+                "image": "/photos/dessert.jpg",
+                "author": "Savoric Bistro",
+                "date": "01 May, 2024",
+                "title": "Always room for dessert",
+                "paragraphs": [
+                  "A slice of cake, fruit in season or an espresso can be a simple way to end an evening."
+                ],
+                "blockquote": {
+                  "text": "A good meal makes time for company.",
+                  "author": "Savoric Bistro"
+                },
+                "bottomParagraphs": [
+                  "Explore our menu to see what’s on the table this season."
+                ]
+              },
+              "sidebar": {
+                "recentPostsTitle": "Recent Posts",
+                "recentPosts": [
+                  {
+                    "id": "5-signs-phone-needs-repair",
+                    "title": "Cooking with the season",
+                    "date": "20 May, 2024",
+                    "image": "/photos/salad.jpg",
+                    "url": "/blog/cooking-with-the-season"
+                  },
+                  {
+                    "id": "extend-phone-battery-life",
+                    "title": "A slower kind of lunch",
+                    "date": "15 May, 2024",
+                    "image": "/photos/table.jpg",
+                    "url": "/blog/a-slower-kind-of-lunch"
+                  },
+                  {
+                    "id": "latest-smartphone-launches-2024",
+                    "title": "Inside the bistro kitchen",
+                    "date": "10 May, 2024",
+                    "image": "/photos/kitchen.jpg",
+                    "url": "/blog/inside-the-bistro-kitchen"
+                  },
+                  {
+                    "id": "screen-replacement-original-vs-aftermarket",
+                    "title": "The pleasure of sharing plates",
+                    "date": "08 May, 2024",
+                    "image": "/photos/pasta.jpg",
+                    "url": "/blog/the-pleasure-of-sharing-plates"
+                  }
+                ],
+                "ctaBox": {
+                  "titlePart1": "Join us",
+                  "titlePart2": "at Savoric",
+                  "description": "Seasonal plates, a good glass of wine and the pleasure of taking your time.",
+                  "buttonText": "Book a Table",
+                  "buttonUrl": "/reservation"
+                }
+              }
+            }
+          }
+        },
+        "CareersSection": {
+          "variants": {
+            "FixaroCareers1": {
+              "subtitle": "CAREERS",
+              "titlePart1": "Build Your Career",
+              "titleHighlight": "With",
+              "titlePart2": "Us",
+              "description": "Join our team of skilled professionals and grow your career in a fast-paced and rewarding environment.",
+              "benefits": [
+                {
+                  "id": "b1",
+                  "icon": "FaUsers",
+                  "title": "Great Team",
+                  "description": "Work with talented and supportive professionals."
+                },
+                {
+                  "id": "b2",
+                  "icon": "FaChartLine",
+                  "title": "Grow Your Career",
+                  "description": "We provide opportunities to learn, grow and succeed."
+                },
+                {
+                  "id": "b3",
+                  "icon": "FaStar",
+                  "title": "Rewarding Work",
+                  "description": "You will make a small impact every day."
+                },
+                {
+                  "id": "b4",
+                  "icon": "FaBalanceScale",
+                  "title": "Work Life Balance",
+                  "description": "We value your time and promote healthy balance."
+                }
+              ],
+              "openPositionsTitle": "Open Positions",
+              "openPositionsDescription": "Explore our current opportunities and be part of something big.",
+              "jobs": [
+                {
+                  "id": "mobile-repair-technician",
+                  "title": "Mobile Repair Technician",
+                  "type": "Full Time",
+                  "location": "Delhi, India",
+                  "experience": "2+ Years",
+                  "postedOn": "26 May, 2025",
+                  "excerpt": "Diagnose and repair mobile phones and tablets. You must be trained in mobile device hardware & software troubleshooting.",
+                  "applyButtonText": "Apply Now",
+                  "payRange": "₹20,000 - ₹35,000",
+                  "aboutRole": "As a Mobile Repair Technician, you will diagnose, troubleshoot, and repair a wide range of mobile devices including smartphones and tablets. You will ensure high quality repairs and maintain customer satisfaction.",
+                  "responsibilities": [
+                    "Diagnose and repair mobile phones and tablets (hardware & software issues).",
+                    "Replace broken screens, batteries, charging ports and other components.",
+                    "Perform software updates, factory resets and data recovery.",
+                    "Test devices to ensure proper functionality after repair.",
+                    "Maintain clean and organized work area and tools.",
+                    "Provide excellent customer service and explain issues clearly."
+                  ],
+                  "requirements": [
+                    "1-3 years of experience in mobile repair or related field.",
+                    "Knowledge of Android & iOS devices, hardware and software.",
+                    "Ability to diagnose and fix issues accurately.",
+                    "Good hand skills and attention to detail.",
+                    "High school diploma or equivalent (technician certification is a plus).",
+                    "Good communication and customer-handling skills."
+                  ],
+                  "whyJoinUs": [
+                    "Work with a passionate and supportive team.",
+                    "Opportunities to learn using our best-in-class tools.",
+                    "Competitive salary and performance incentives.",
+                    "Friendly work environment and career growth opportunities."
+                  ],
+                  "image": "/team/1.webp"
+                },
+                {
+                  "id": "customer-support-executive",
+                  "title": "Customer Support Executive",
+                  "type": "Full Time",
+                  "location": "Delhi, India",
+                  "experience": "1+ Years",
+                  "postedOn": "20 May, 2025",
+                  "excerpt": "Handle customer inquiries and provide the best solution to their issues with excellent communication and patience.",
+                  "applyButtonText": "Apply Now",
+                  "payRange": "₹18,000 - ₹28,000",
+                  "aboutRole": "As a Customer Support Executive, you will be the first point of contact for our customers. You will handle inquiries via phone, email and chat, and ensure every customer leaves satisfied.",
+                  "responsibilities": [
+                    "Handle customer inquiries via phone, email and in-store.",
+                    "Provide accurate information about our services and pricing.",
+                    "Schedule repair appointments and follow up with customers.",
+                    "Resolve complaints professionally and escalate when needed.",
+                    "Maintain detailed records of customer interactions.",
+                    "Coordinate with technicians for repair status updates."
+                  ],
+                  "requirements": [
+                    "1+ year experience in customer support or similar role.",
+                    "Excellent verbal and written communication skills.",
+                    "Patient, empathetic and professional attitude.",
+                    "Basic computer skills and familiarity with CRM tools.",
+                    "Ability to multitask and work under pressure.",
+                    "12th pass or graduate (any stream)."
+                  ],
+                  "whyJoinUs": [
+                    "Friendly and collaborative work environment.",
+                    "Training provided on our systems and processes.",
+                    "Fixed working hours with no night shifts.",
+                    "Performance bonuses and growth opportunities."
+                  ],
+                  "image": "/team/02.webp"
+                },
+                {
+                  "id": "store-manager",
+                  "title": "Store Manager",
+                  "type": "Full Time",
+                  "location": "Delhi, India",
+                  "experience": "3+ Years",
+                  "postedOn": "15 May, 2025",
+                  "excerpt": "Manage daily store operations and drive revenue. Lead the team and ensure the highest customer satisfaction standards.",
+                  "applyButtonText": "Apply Now",
+                  "payRange": "₹35,000 - ₹55,000",
+                  "aboutRole": "As a Store Manager, you will oversee the day-to-day operations of our repair center. You will lead the team, manage inventory, ensure quality standards, and drive business growth.",
+                  "responsibilities": [
+                    "Oversee daily store operations and staff performance.",
+                    "Manage inventory, procurement and vendor relationships.",
+                    "Ensure quality control of all repairs and services.",
+                    "Recruit, train and mentor new team members.",
+                    "Handle escalated customer complaints and resolutions.",
+                    "Prepare daily/weekly performance and sales reports."
+                  ],
+                  "requirements": [
+                    "3+ years of retail or service center management experience.",
+                    "Strong leadership and team management skills.",
+                    "Knowledge of mobile devices and repair industry preferred.",
+                    "Proficiency in MS Office and basic accounting.",
+                    "Excellent communication and organizational skills.",
+                    "Graduate degree preferred."
+                  ],
+                  "whyJoinUs": [
+                    "Leadership role with high growth potential.",
+                    "Competitive salary plus performance-based incentives.",
+                    "Supportive management and clear career path.",
+                    "Opportunity to build and shape a high-performing team."
+                  ],
+                  "image": "/team/03.webp"
+                },
+                {
+                  "id": "marketing-executive",
+                  "title": "Marketing Executive",
+                  "type": "Full Time",
+                  "location": "Delhi, India",
+                  "experience": "2+ Years",
+                  "postedOn": "10 May, 2025",
+                  "excerpt": "Plan and execute marketing campaigns to increase brand awareness and grow our customer base across digital and offline channels.",
+                  "applyButtonText": "Apply Now",
+                  "payRange": "₹22,000 - ₹38,000",
+                  "aboutRole": "As a Marketing Executive, you will develop and execute marketing strategies to increase brand awareness and drive customer acquisition. You will manage our social media presence and run digital campaigns.",
+                  "responsibilities": [
+                    "Plan and execute digital marketing campaigns (Google Ads, Meta Ads).",
+                    "Manage and grow our social media channels.",
+                    "Create engaging content — posts, videos, blogs and banners.",
+                    "Track campaign performance and optimize for results.",
+                    "Collaborate with design and technical teams.",
+                    "Research market trends and competitor strategies."
+                  ],
+                  "requirements": [
+                    "2+ years of digital marketing experience.",
+                    "Proficiency in Google Ads, Meta Ads and SEO basics.",
+                    "Experience with Canva, Adobe tools or similar design software.",
+                    "Strong written and verbal communication skills.",
+                    "Data-driven mindset with analytical skills.",
+                    "Bachelor's degree in Marketing or related field preferred."
+                  ],
+                  "whyJoinUs": [
+                    "Creative freedom to experiment and grow.",
+                    "Work on exciting campaigns with a growing brand.",
+                    "Competitive salary with bonus on performance.",
+                    "Collaborative team with an open-door culture."
+                  ],
+                  "image": "/team/04.webp"
+                },
+                {
+                  "id": "data-entry-operator",
+                  "title": "Data Entry Operator",
+                  "type": "Full Time",
+                  "location": "Delhi, India",
+                  "experience": "1+ Years",
+                  "postedOn": "05 May, 2025",
+                  "excerpt": "Manage and update data accurately in the system and maintain records to support smooth business operations.",
+                  "applyButtonText": "Apply Now",
+                  "payRange": "₹15,000 - ₹22,000",
+                  "aboutRole": "As a Data Entry Operator, you will be responsible for accurately entering and maintaining data in our internal systems. Attention to detail and speed are key to succeeding in this role.",
+                  "responsibilities": [
+                    "Enter repair records, customer data and inventory into the system.",
+                    "Maintain accuracy and ensure zero errors in data entry.",
+                    "Generate daily, weekly and monthly reports.",
+                    "Assist other departments with data-related tasks.",
+                    "Maintain confidentiality of sensitive business information.",
+                    "Update and organize existing records regularly."
+                  ],
+                  "requirements": [
+                    "1+ year experience in data entry or back-office role.",
+                    "Proficiency in MS Excel, Word and Google Sheets.",
+                    "Fast typing speed with high accuracy.",
+                    "Attention to detail and organized work style.",
+                    "Basic understanding of business processes.",
+                    "12th pass or graduate."
+                  ],
+                  "whyJoinUs": [
+                    "Stable and secure full-time position.",
+                    "Monday to Saturday with fixed shifts.",
+                    "Good learning environment for freshers and juniors.",
+                    "Timely salary disbursement and increments."
+                  ],
+                  "image": "/about/01.webp"
+                }
+              ],
+              "footerText": "Don't see the right role for you? Share your resume & we'll reach out when the right opportunity opens up.",
+              "footerEmail": "careers@fixaro.com",
+              "sidebar": {
+                "title": "Why Work With Us?",
+                "perks": [
+                  {
+                    "id": "p1",
+                    "icon": "FaCheckCircle",
+                    "text": "Competitive salary & benefits"
+                  },
+                  {
+                    "id": "p2",
+                    "icon": "FaCheckCircle",
+                    "text": "Professional growth & learning"
+                  },
+                  {
+                    "id": "p3",
+                    "icon": "FaCheckCircle",
+                    "text": "Positive and friendly environment"
+                  },
+                  {
+                    "id": "p4",
+                    "icon": "FaCheckCircle",
+                    "text": "Recognition & performance rewards"
+                  },
+                  {
+                    "id": "p5",
+                    "icon": "FaCheckCircle",
+                    "text": "Work life balance & flexibility"
+                  }
+                ],
+                "image": "/about/01.webp",
+                "quote": "We believe in people, innovation, and teamwork to deliver the best service every day."
+              }
+            }
+          }
+        },
+        "CareerDetailContent": {
+          "variants": {
+            "mobile-repair-technician": {
+              "job": {
+                "id": "mobile-repair-technician",
+                "title": "Mobile Repair Technician",
+                "type": "Full Time",
+                "location": "Delhi, India",
+                "experience": "2+ Years",
+                "postedOn": "26 May, 2025",
+                "excerpt": "Diagnose and repair mobile phones and tablets. You must be trained in mobile device hardware & software troubleshooting.",
+                "applyButtonText": "Apply Now",
+                "payRange": "₹20,000 - ₹35,000",
+                "aboutRole": "As a Mobile Repair Technician, you will diagnose, troubleshoot, and repair a wide range of mobile devices including smartphones and tablets. You will ensure high quality repairs and maintain customer satisfaction.",
+                "responsibilities": [
+                  "Diagnose and repair mobile phones and tablets (hardware & software issues).",
+                  "Replace broken screens, batteries, charging ports and other components.",
+                  "Perform software updates, factory resets and data recovery.",
+                  "Test devices to ensure proper functionality after repair.",
+                  "Maintain clean and organized work area and tools.",
+                  "Provide excellent customer service and explain issues clearly."
+                ],
+                "requirements": [
+                  "1-3 years of experience in mobile repair or related field.",
+                  "Knowledge of Android & iOS devices, hardware and software.",
+                  "Ability to diagnose and fix issues accurately.",
+                  "Good hand skills and attention to detail.",
+                  "High school diploma or equivalent (technician certification is a plus).",
+                  "Good communication and customer-handling skills."
+                ],
+                "whyJoinUs": [
+                  "Work with a passionate and supportive team.",
+                  "Opportunities to learn using our best-in-class tools.",
+                  "Competitive salary and performance incentives.",
+                  "Friendly work environment and career growth opportunities."
+                ],
+                "image": "/team/1.webp"
+              },
+              "applyForm": {
+                "title": "Apply for This Position",
+                "fields": {
+                  "fullName": "Full Name",
+                  "email": "Email Address",
+                  "phone": "Phone Number",
+                  "coverLetter": "Cover Letter",
+                  "resumeLabel": "Upload Resume",
+                  "submitButton": "Submit Application"
+                }
+              },
+              "aboutBox": {
+                "title": "About Fixaro",
+                "stats": [
+                  {
+                    "id": "s1",
+                    "icon": "FaUsers",
+                    "value": "50+",
+                    "label": "Team Members"
+                  },
+                  {
+                    "id": "s2",
+                    "icon": "FaTools",
+                    "value": "30+",
+                    "label": "Repair Services"
+                  },
+                  {
+                    "id": "s3",
+                    "icon": "FaStar",
+                    "value": "15,000+",
+                    "label": "Happy Customers"
+                  }
+                ]
+              }
+            },
+            "customer-support-executive": {
+              "job": {
+                "id": "customer-support-executive",
+                "title": "Customer Support Executive",
+                "type": "Full Time",
+                "location": "Delhi, India",
+                "experience": "1+ Years",
+                "postedOn": "20 May, 2025",
+                "excerpt": "Handle customer inquiries and provide the best solution to their issues with excellent communication and patience.",
+                "applyButtonText": "Apply Now",
+                "payRange": "₹18,000 - ₹28,000",
+                "aboutRole": "As a Customer Support Executive, you will be the first point of contact for our customers. You will handle inquiries via phone, email and chat, and ensure every customer leaves satisfied.",
+                "responsibilities": [
+                  "Handle customer inquiries via phone, email and in-store.",
+                  "Provide accurate information about our services and pricing.",
+                  "Schedule repair appointments and follow up with customers.",
+                  "Resolve complaints professionally and escalate when needed.",
+                  "Maintain detailed records of customer interactions.",
+                  "Coordinate with technicians for repair status updates."
+                ],
+                "requirements": [
+                  "1+ year experience in customer support or similar role.",
+                  "Excellent verbal and written communication skills.",
+                  "Patient, empathetic and professional attitude.",
+                  "Basic computer skills and familiarity with CRM tools.",
+                  "Ability to multitask and work under pressure.",
+                  "12th pass or graduate (any stream)."
+                ],
+                "whyJoinUs": [
+                  "Friendly and collaborative work environment.",
+                  "Training provided on our systems and processes.",
+                  "Fixed working hours with no night shifts.",
+                  "Performance bonuses and growth opportunities."
+                ],
+                "image": "/team/02.webp"
+              },
+              "applyForm": {
+                "title": "Apply for This Position",
+                "fields": {
+                  "fullName": "Full Name",
+                  "email": "Email Address",
+                  "phone": "Phone Number",
+                  "coverLetter": "Cover Letter",
+                  "resumeLabel": "Upload Resume",
+                  "submitButton": "Submit Application"
+                }
+              },
+              "aboutBox": {
+                "title": "About Fixaro",
+                "stats": [
+                  {
+                    "id": "s1",
+                    "icon": "FaUsers",
+                    "value": "50+",
+                    "label": "Team Members"
+                  },
+                  {
+                    "id": "s2",
+                    "icon": "FaTools",
+                    "value": "30+",
+                    "label": "Repair Services"
+                  },
+                  {
+                    "id": "s3",
+                    "icon": "FaStar",
+                    "value": "15,000+",
+                    "label": "Happy Customers"
+                  }
+                ]
+              }
+            },
+            "store-manager": {
+              "job": {
+                "id": "store-manager",
+                "title": "Store Manager",
+                "type": "Full Time",
+                "location": "Delhi, India",
+                "experience": "3+ Years",
+                "postedOn": "15 May, 2025",
+                "excerpt": "Manage daily store operations and drive revenue. Lead the team and ensure the highest customer satisfaction standards.",
+                "applyButtonText": "Apply Now",
+                "payRange": "₹35,000 - ₹55,000",
+                "aboutRole": "As a Store Manager, you will oversee the day-to-day operations of our repair center. You will lead the team, manage inventory, ensure quality standards, and drive business growth.",
+                "responsibilities": [
+                  "Oversee daily store operations and staff performance.",
+                  "Manage inventory, procurement and vendor relationships.",
+                  "Ensure quality control of all repairs and services.",
+                  "Recruit, train and mentor new team members.",
+                  "Handle escalated customer complaints and resolutions.",
+                  "Prepare daily/weekly performance and sales reports."
+                ],
+                "requirements": [
+                  "3+ years of retail or service center management experience.",
+                  "Strong leadership and team management skills.",
+                  "Knowledge of mobile devices and repair industry preferred.",
+                  "Proficiency in MS Office and basic accounting.",
+                  "Excellent communication and organizational skills.",
+                  "Graduate degree preferred."
+                ],
+                "whyJoinUs": [
+                  "Leadership role with high growth potential.",
+                  "Competitive salary plus performance-based incentives.",
+                  "Supportive management and clear career path.",
+                  "Opportunity to build and shape a high-performing team."
+                ],
+                "image": "/team/03.webp"
+              },
+              "applyForm": {
+                "title": "Apply for This Position",
+                "fields": {
+                  "fullName": "Full Name",
+                  "email": "Email Address",
+                  "phone": "Phone Number",
+                  "coverLetter": "Cover Letter",
+                  "resumeLabel": "Upload Resume",
+                  "submitButton": "Submit Application"
+                }
+              },
+              "aboutBox": {
+                "title": "About Fixaro",
+                "stats": [
+                  {
+                    "id": "s1",
+                    "icon": "FaUsers",
+                    "value": "50+",
+                    "label": "Team Members"
+                  },
+                  {
+                    "id": "s2",
+                    "icon": "FaTools",
+                    "value": "30+",
+                    "label": "Repair Services"
+                  },
+                  {
+                    "id": "s3",
+                    "icon": "FaStar",
+                    "value": "15,000+",
+                    "label": "Happy Customers"
+                  }
+                ]
+              }
+            },
+            "marketing-executive": {
+              "job": {
+                "id": "marketing-executive",
+                "title": "Marketing Executive",
+                "type": "Full Time",
+                "location": "Delhi, India",
+                "experience": "2+ Years",
+                "postedOn": "10 May, 2025",
+                "excerpt": "Plan and execute marketing campaigns to increase brand awareness and grow our customer base across digital and offline channels.",
+                "applyButtonText": "Apply Now",
+                "payRange": "₹22,000 - ₹38,000",
+                "aboutRole": "As a Marketing Executive, you will develop and execute marketing strategies to increase brand awareness and drive customer acquisition. You will manage our social media presence and run digital campaigns.",
+                "responsibilities": [
+                  "Plan and execute digital marketing campaigns (Google Ads, Meta Ads).",
+                  "Manage and grow our social media channels.",
+                  "Create engaging content — posts, videos, blogs and banners.",
+                  "Track campaign performance and optimize for results.",
+                  "Collaborate with design and technical teams.",
+                  "Research market trends and competitor strategies."
+                ],
+                "requirements": [
+                  "2+ years of digital marketing experience.",
+                  "Proficiency in Google Ads, Meta Ads and SEO basics.",
+                  "Experience with Canva, Adobe tools or similar design software.",
+                  "Strong written and verbal communication skills.",
+                  "Data-driven mindset with analytical skills.",
+                  "Bachelor's degree in Marketing or related field preferred."
+                ],
+                "whyJoinUs": [
+                  "Creative freedom to experiment and grow.",
+                  "Work on exciting campaigns with a growing brand.",
+                  "Competitive salary with bonus on performance.",
+                  "Collaborative team with an open-door culture."
+                ],
+                "image": "/team/04.webp"
+              },
+              "applyForm": {
+                "title": "Apply for This Position",
+                "fields": {
+                  "fullName": "Full Name",
+                  "email": "Email Address",
+                  "phone": "Phone Number",
+                  "coverLetter": "Cover Letter",
+                  "resumeLabel": "Upload Resume",
+                  "submitButton": "Submit Application"
+                }
+              },
+              "aboutBox": {
+                "title": "About Fixaro",
+                "stats": [
+                  {
+                    "id": "s1",
+                    "icon": "FaUsers",
+                    "value": "50+",
+                    "label": "Team Members"
+                  },
+                  {
+                    "id": "s2",
+                    "icon": "FaTools",
+                    "value": "30+",
+                    "label": "Repair Services"
+                  },
+                  {
+                    "id": "s3",
+                    "icon": "FaStar",
+                    "value": "15,000+",
+                    "label": "Happy Customers"
+                  }
+                ]
+              }
+            },
+            "data-entry-operator": {
+              "job": {
+                "id": "data-entry-operator",
+                "title": "Data Entry Operator",
+                "type": "Full Time",
+                "location": "Delhi, India",
+                "experience": "1+ Years",
+                "postedOn": "05 May, 2025",
+                "excerpt": "Manage and update data accurately in the system and maintain records to support smooth business operations.",
+                "applyButtonText": "Apply Now",
+                "payRange": "₹15,000 - ₹22,000",
+                "aboutRole": "As a Data Entry Operator, you will be responsible for accurately entering and maintaining data in our internal systems. Attention to detail and speed are key to succeeding in this role.",
+                "responsibilities": [
+                  "Enter repair records, customer data and inventory into the system.",
+                  "Maintain accuracy and ensure zero errors in data entry.",
+                  "Generate daily, weekly and monthly reports.",
+                  "Assist other departments with data-related tasks.",
+                  "Maintain confidentiality of sensitive business information.",
+                  "Update and organize existing records regularly."
+                ],
+                "requirements": [
+                  "1+ year experience in data entry or back-office role.",
+                  "Proficiency in MS Excel, Word and Google Sheets.",
+                  "Fast typing speed with high accuracy.",
+                  "Attention to detail and organized work style.",
+                  "Basic understanding of business processes.",
+                  "12th pass or graduate."
+                ],
+                "whyJoinUs": [
+                  "Stable and secure full-time position.",
+                  "Monday to Saturday with fixed shifts.",
+                  "Good learning environment for freshers and juniors.",
+                  "Timely salary disbursement and increments."
+                ],
+                "image": "/about/01.webp"
+              },
+              "applyForm": {
+                "title": "Apply for This Position",
+                "fields": {
+                  "fullName": "Full Name",
+                  "email": "Email Address",
+                  "phone": "Phone Number",
+                  "coverLetter": "Cover Letter",
+                  "resumeLabel": "Upload Resume",
+                  "submitButton": "Submit Application"
+                }
+              },
+              "aboutBox": {
+                "title": "About Fixaro",
+                "stats": [
+                  {
+                    "id": "s1",
+                    "icon": "FaUsers",
+                    "value": "50+",
+                    "label": "Team Members"
+                  },
+                  {
+                    "id": "s2",
+                    "icon": "FaTools",
+                    "value": "30+",
+                    "label": "Repair Services"
+                  },
+                  {
+                    "id": "s3",
+                    "icon": "FaStar",
+                    "value": "15,000+",
+                    "label": "Happy Customers"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "SitemapSection": {
+          "variants": {
+            "FixaroSitemap1": {
+              "subtitle": "SITEMAP",
+              "titlePart1": "All Pages",
+              "titleHighlight": "at a Glance",
+              "description": "Find every page on our website for easy navigation.",
+              "heading": "ALL PAGES",
+              "links": [
+                {
+                  "id": "p-1",
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "id": "p-2",
+                  "label": "About Us",
+                  "url": "/about"
+                },
+                {
+                  "id": "p-3",
+                  "label": "Why Choose Us",
+                  "url": "/why-choose-us"
+                },
+                {
+                  "id": "p-4",
+                  "label": "Contact Us",
+                  "url": "/contact"
+                },
+                {
+                  "id": "p-5",
+                  "label": "Services",
+                  "url": "/services"
+                },
+                {
+                  "id": "p-6",
+                  "label": "Screen Replacement",
+                  "url": "/services/screen-replacement"
+                },
+                {
+                  "id": "p-7",
+                  "label": "Battery Replacement",
+                  "url": "/services/battery-replacement"
+                },
+                {
+                  "id": "p-8",
+                  "label": "Charging Port Repair",
+                  "url": "/services/charging-port-repair"
+                },
+                {
+                  "id": "p-9",
+                  "label": "Water Damage Repair",
+                  "url": "/services/water-damage-repair"
+                },
+                {
+                  "id": "p-10",
+                  "label": "Camera Repair",
+                  "url": "/services/camera-repair"
+                },
+                {
+                  "id": "p-11",
+                  "label": "Speaker & Mic Repair",
+                  "url": "/services/speaker-mic-repair"
+                },
+                {
+                  "id": "p-12",
+                  "label": "Motherboard Repair",
+                  "url": "/services/motherboard-repair"
+                },
+                {
+                  "id": "p-13",
+                  "label": "Back Panel Replacement",
+                  "url": "/services/back-panel-replacement"
+                },
+                {
+                  "id": "p-14",
+                  "label": "Software Troubleshooting",
+                  "url": "/services/software-troubleshooting"
+                },
+                {
+                  "id": "p-15",
+                  "label": "Data Recovery",
+                  "url": "/services/data-recovery"
+                },
+                {
+                  "id": "p-16",
+                  "label": "IMEI Repair & Unlocking",
+                  "url": "/services/imei-repair"
+                },
+                {
+                  "id": "p-17",
+                  "label": "Pricing",
+                  "url": "/pricing"
+                },
+                {
+                  "id": "p-18",
+                  "label": "Book a Repair",
+                  "url": "/book-repair"
+                },
+                {
+                  "id": "p-19",
+                  "label": "FAQ",
+                  "url": "/faq"
+                },
+                {
+                  "id": "p-20",
+                  "label": "Testimonials",
+                  "url": "/testimonials"
+                },
+                {
+                  "id": "p-21",
+                  "label": "Gallery",
+                  "url": "/gallery"
+                },
+                {
+                  "id": "p-22",
+                  "label": "Blog",
+                  "url": "/blog"
+                },
+                {
+                  "id": "p-23",
+                  "label": "Meet Our Team",
+                  "url": "/team"
+                },
+                {
+                  "id": "p-24",
+                  "label": "Careers",
+                  "url": "/careers"
+                },
+                {
+                  "id": "p-25",
+                  "label": "Warranty Policy",
+                  "url": "/warranty-policy"
+                },
+                {
+                  "id": "p-26",
+                  "label": "Cancellation / Refund Policy",
+                  "url": "/cancellation-refund-policy"
+                },
+                {
+                  "id": "p-27",
+                  "label": "Privacy Policy",
+                  "url": "/privacy-policy"
+                },
+                {
+                  "id": "p-28",
+                  "label": "Terms & Conditions",
+                  "url": "/terms-conditions"
+                },
+                {
+                  "id": "p-29",
+                  "label": "Sitemap",
+                  "url": "/sitemap"
+                }
+              ],
+              "categories": []
+            }
+          }
+        }
+      }
+    }
+  }
+}
