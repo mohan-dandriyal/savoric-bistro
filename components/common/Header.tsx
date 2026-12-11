@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type FocusEvent } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ArrowUpRight, CalendarDays, ChevronDown, Clock, Menu, X } from "lucide-react";
+import { ArrowUpRight, CalendarDays, ChevronDown, Menu, X } from "lucide-react";
 import { AnimatePresence, motion, MotionConfig, useMotionValueEvent, useScroll, useSpring } from "motion/react";
 import type { HeaderData } from "@/types/template.type";
 import Brand from "./Brand";
@@ -13,7 +13,7 @@ type NavItem = HeaderData["navLinks"][number];
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
-export default function Header({ data, hours }: { data: HeaderData; hours: string[] }) {
+export default function Header({ data }: { data: HeaderData }) {
   const pathname = usePathname();
   const [mobile, setMobile] = useState(false);
   const [open, setOpen] = useState<string>();
@@ -85,13 +85,6 @@ export default function Header({ data, hours }: { data: HeaderData; hours: strin
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="topbar">
-        <Container className="topbar-row">
-          <p><Clock size={14} />{hours.map((item) => <span key={item}>{item}</span>)}</p>
-          <div><Link href="/offers">Special Offers</Link><Link href="/private-dining">Private Dining</Link><Link href="/faq">FAQ</Link></div>
-        </Container>
-      </div>
-
       <header className={`site-header${scrolled ? " is-scrolled" : ""}`}>
         <Container className="header-row">
           <Brand src={data.image} alt={data.imageAlt} linkTo="/" />
@@ -142,7 +135,7 @@ export default function Header({ data, hours }: { data: HeaderData; hours: strin
 
         <AnimatePresence>
           {mobile && (
-            <motion.nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation" initial={{ opacity: 0, y: -16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -16 }} transition={{ duration: 0.28, ease }}>
+            <motion.nav id="mobile-navigation" className="mobile-nav" data-lenis-prevent aria-label="Mobile navigation" initial={{ opacity: 0, y: -16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -16 }} transition={{ duration: 0.28, ease }}>
               {data.navLinks.map((item, index) => {
                 const className = `mobile-link${isActive(item) ? " active" : ""}`;
                 const expanded = open === item.id;

@@ -1,14 +1,20 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
-import { ArrowLeft, ArrowRight, Pause, Play, Plus, X } from "lucide-react";
-import { motion, MotionConfig, useReducedMotion } from "motion/react";
+import Image from "next/image";
+import { ArrowLeft, ArrowRight, Plus, X } from "lucide-react";
+import { AnimatePresence, motion, MotionConfig, useReducedMotion } from "motion/react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import type { Swiper as SwiperInstance } from "swiper";
-import type { FaqItem, GalleryImage, HeroSlide, ServiceCard } from "@/types/template.type";
+import type { Dish } from "@/types/template.type";
+import template from "@/data/template.json";
+import type { FaqItem, GalleryImage, HeroSlide } from "@/types/template.type";
 import Container from "./Container";
 import Reveal from "./Reveal";
+import SplitText from "./SplitText";
 import { Action, Card, Photo } from "./RestaurantUI";
+
+const ui = template.common.copy;
 
 export function Carousel({ children, label, columns = 3 }: { children: ReactNode[]; label: string; columns?: number }) {
   const swiper = useRef<SwiperInstance | null>(null);
@@ -38,8 +44,9 @@ const heroItem = {
 
 export function Hero({ slides, bookingLabel }: { slides: HeroSlide[]; bookingLabel: string }) {
   const [current, setCurrent] = useState(0);
-  const [playing, setPlaying] = useState(false);
+  const [held, setHeld] = useState(false);
   const video = useRef<HTMLVideoElement>(null);
+  const reduced = useReducedMotion();
   const slide = slides[current];
 
   // Started here rather than with autoPlay so visitors who prefer reduced motion keep the still poster.
@@ -50,30 +57,35 @@ export function Hero({ slides, bookingLabel }: { slides: HeroSlide[]; bookingLab
     element.play().catch(() => {});
   }, []);
 
-  function toggleVideo() {
-    if (video.current?.paused) video.current.play().catch(() => {});
-    else video.current?.pause();
-  }
+  // Change the text by itself, but wait while a visitor is pointing at or tabbing through it.
+  useEffect(() => {
+    if (held || reduced) return;
+    const timer = setTimeout(() => setCurrent((current + 1) % slides.length), 5500);
+    return () => clearTimeout(timer);
+  }, [current, held, reduced, slides.length]);
+
   function advance(offset: number) {
     setCurrent((current + offset + slides.length) % slides.length);
   }
+  const hold = { onPointerEnter: () => setHeld(true), onPointerLeave: () => setHeld(false), onFocus: () => setHeld(true), onBlur: () => setHeld(false) };
   return (
-    <section className="hero" aria-label="Welcome to Savoric Bistro">
-      <video ref={video} className="hero-video" src="/video/hero.mp4" poster="/video/hero-poster.jpg" width={1280} height={720} muted loop playsInline preload="metadata" aria-hidden="true" tabIndex={-1} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} />
+    <section className="hero" aria-label={ui.hero.label}>
+      <video ref={video} className="hero-video" src={ui.hero.video} poster={ui.hero.poster} width={1280} height={720} muted loop playsInline preload="metadata" aria-hidden="true" tabIndex={-1} />
       <Container className="hero-inner">
         <MotionConfig reducedMotion="user">
-          <motion.div key={slide.id} className="hero-content" initial="hidden" animate="show" transition={{ staggerChildren: 0.12 }}>
-            <motion.p variants={heroItem} className="eyebrow"><span />{slide.subtitleText}</motion.p>
-            <motion.h1 variants={heroItem}>{slide.titleLine1}<br /><em>{slide.titleLine2Highlight}</em></motion.h1>
-            <motion.p variants={heroItem} className="hero-description">{slide.description}</motion.p>
-            <motion.div variants={heroItem} className="actions"><Action href="/menu">Explore Menu</Action><Action href="/reservation" secondary>{bookingLabel}</Action></motion.div>
-          </motion.div>
+          <AnimatePresence mode="wait" initial={false}>
+            <motion.div key={slide.id} className="hero-content" initial="hidden" animate="show" exit={{ opacity: 0, y: -24, transition: { duration: 0.4 } }} transition={{ staggerChildren: 0.12 }}>
+              <motion.p variants={heroItem} className="eyebrow"><span />{slide.subtitleText}</motion.p>
+              <SplitText as="h1" onLoad breakLine text={slide.titleLine1} emphasis={slide.titleLine2Highlight} />
+              <motion.p variants={heroItem} className="hero-description">{slide.description}</motion.p>
+              <motion.div variants={heroItem} className="actions" {...hold}><Action href="/menu">{ui.hero.menu}</Action><Action href="/reservation" secondary>{bookingLabel}</Action></motion.div>
+            </motion.div>
+          </AnimatePresence>
         </MotionConfig>
-        <div className="hero-controls">
-          <button type="button" className="icon-button" onClick={toggleVideo} aria-label={playing ? "Pause background video" : "Play background video"}>{playing ? <Pause size={16} /> : <Play size={16} />}</button>
+        <div className="hero-controls" {...hold}>
           <div className="hero-dots">{slides.map((item, index) => <button type="button" className="slide-dot" key={item.id} aria-label={`Show slide ${index + 1}`} aria-pressed={current === index} onClick={() => setCurrent(index)} />)}</div>
-          <button type="button" className="icon-button" onClick={() => advance(-1)} aria-label="Previous hero slide"><ArrowLeft size={18} /></button>
-          <button type="button" className="icon-button" onClick={() => advance(1)} aria-label="Next hero slide"><ArrowRight size={18} /></button>
+          <button type="button" className="icon-button" onClick={() => advance(-1)} aria-label="Previous hero slide"><ArrowLeft size={16} /></button>
+          <button type="button" className="icon-button" onClick={() => advance(1)} aria-label="Next hero slide"><ArrowRight size={16} /></button>
         </div>
       </Container>
     </section>
@@ -81,36 +93,75 @@ export function Hero({ slides, bookingLabel }: { slides: HeroSlide[]; bookingLab
 }
 
 function Filters({ options, active, update }: { options: string[]; active: string; update: (option: string) => void }) {
-  return <div className="filters" aria-label="Filter by category">{["All", ...options].map((option) => <button type="button" key={option} aria-pressed={active === option} onClick={() => update(option)}>{option}</button>)}</div>;
+  return <div className="filters" aria-label={ui.filter.label}>{[ui.filter.all, ...options].map((option) => <button type="button" key={option} aria-pressed={active === option} onClick={() => update(option)}>{option}</button>)}</div>;
 }
 
-export function DishList({ dishes, slider = false }: { dishes: ServiceCard[]; slider?: boolean }) {
-  const [category, setCategory] = useState("All");
+export function DishList({ dishes, slider = false }: { dishes: Dish[]; slider?: boolean }) {
+  const [category, setCategory] = useState(ui.filter.all);
   const [search, setSearch] = useState("");
   const options = [...new Set(dishes.map((dish) => dish.icon))];
-  const results = dishes.filter((dish) => (category === "All" || dish.icon === category) && [dish.title, dish.fullDescription].join(" ").toLowerCase().includes(search.trim().toLowerCase()));
+  const results = dishes.filter((dish) => (category === ui.filter.all || dish.icon === category) && [dish.title, dish.fullDescription].join(" ").toLowerCase().includes(search.trim().toLowerCase()));
   const cards = results.map((dish) => <Card key={dish.id} image={dish.image} title={dish.title} label={dish.icon} price={dish.linkText} description={dish.fullDescription} href={dish.linkUrl} />);
   return (
     <>
-      <div className="filter-row"><Filters options={options} active={category} update={setCategory} />{!slider && <label className="search-label">Search menu<input type="search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Dish or ingredient" /></label>}</div>
-      {cards.length === 0 ? <p role="status">No dishes match your search.</p> : slider ? <Carousel key={category} label="Signature dishes">{cards}</Carousel> : <div className="card-grid">{cards.map((card, index) => <Reveal key={card.key} delay={(index % 3) * 0.1}>{card}</Reveal>)}</div>}
+      <div className="filter-row"><Filters options={options} active={category} update={setCategory} />{!slider && <label className="search-label">{ui.filter.search}<input type="search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder={ui.filter.placeholder} /></label>}</div>
+      {cards.length === 0 ? <p role="status">{ui.filter.empty}</p> : slider ? <Carousel key={category} label={ui.filter.signature}>{cards}</Carousel> : <div className="card-grid">{cards.map((card, index) => <Reveal key={card.key} delay={(index % 3) * 0.1}>{card}</Reveal>)}</div>}
     </>
   );
 }
 
 export function Gallery({ photos }: { photos: GalleryImage[] }) {
-  const [category, setCategory] = useState("All");
-  const [selected, setSelected] = useState<GalleryImage>();
+  const [category, setCategory] = useState(ui.filter.all);
+  const [current, setCurrent] = useState<number>();
   const dialog = useRef<HTMLDialogElement>(null);
+  const strip = useRef<HTMLDivElement>(null);
+  const swipeStart = useRef(0);
   const options = [...new Set(photos.map((photo) => photo.alt))];
   const unique = [...new Map(photos.map((photo) => [photo.src, photo])).values()];
+  const visible = unique.filter((photo) => category === ui.filter.all || photo.alt === category);
+  const selected = current === undefined ? undefined : visible[current];
+
+  // Keep the open photo's thumbnail in the middle of the strip.
+  useEffect(() => {
+    const thumb = current === undefined ? undefined : strip.current?.children[current];
+    if (strip.current && thumb instanceof HTMLElement) strip.current.scrollTo({ left: thumb.offsetLeft - (strip.current.clientWidth - thumb.clientWidth) / 2, behavior: "smooth" });
+  }, [current]);
+
+  function open(index: number) {
+    setCurrent(index);
+    dialog.current?.showModal();
+  }
+  function close() {
+    dialog.current?.close();
+  }
+  function step(offset: number) {
+    setCurrent((index = 0) => (index + offset + visible.length) % visible.length);
+  }
   return (
     <>
       <Filters options={options} active={category} update={setCategory} />
-      <div className="card-grid gallery-grid">{unique.filter((photo) => category === "All" || photo.alt === category).map((photo, index) => <Reveal key={photo.id} from="zoom" delay={(index % 3) * 0.08}><button type="button" aria-label={`View photo: ${photo.alt}`} onClick={() => { setSelected(photo); dialog.current?.showModal(); }}><Photo src={photo.src} alt={photo.alt} /></button></Reveal>)}</div>
-      <dialog ref={dialog} aria-label="Gallery photo" className="lightbox" onClick={(event) => { if (event.target === event.currentTarget) dialog.current?.close(); }}>
-        <button type="button" autoFocus className="icon-button" aria-label="Close photo" onClick={() => dialog.current?.close()}><X /></button>
-        {selected && <Photo src={selected.src} alt={selected.alt} sizes="95vw" />}
+      <div className="card-grid gallery-grid">{visible.map((photo, index) => <Reveal key={photo.id} from="zoom" delay={(index % 3) * 0.08}><button type="button" aria-label={`View photo: ${photo.alt}`} onClick={() => open(index)}><Photo src={photo.src} alt={photo.alt} /></button></Reveal>)}</div>
+      <dialog ref={dialog} aria-label="Gallery photo" className="lightbox" data-lenis-prevent onClose={() => setCurrent(undefined)} onKeyDown={(event) => { if (event.key === "ArrowLeft") step(-1); if (event.key === "ArrowRight") step(1); }}>
+        {selected && current !== undefined && (
+          <>
+            <div className="lightbox-top">
+              <p aria-live="polite"><strong>{selected.alt}</strong><span>{current + 1} / {visible.length}</span></p>
+              <button type="button" autoFocus className="icon-button" aria-label="Close photo" onClick={close}><X size={20} /></button>
+            </div>
+            <div className="lightbox-stage" onTouchStart={(event) => { swipeStart.current = event.touches[0].clientX; }} onTouchEnd={(event) => { const moved = event.changedTouches[0].clientX - swipeStart.current; if (event.touches.length === 0 && Math.abs(moved) > 50) step(moved < 0 ? 1 : -1); }}>
+              <MotionConfig reducedMotion="user">
+                <AnimatePresence>
+                  <motion.div key={selected.id} className="lightbox-photo" initial={{ opacity: 0, scale: 1.06 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.97 }} transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }} onClick={(event) => { if (event.target === event.currentTarget) close(); }}>
+                    <Image src={selected.src} alt={selected.alt} width={1600} height={1067} sizes="90vw" draggable={false} />
+                  </motion.div>
+                </AnimatePresence>
+              </MotionConfig>
+              <button type="button" className="icon-button lightbox-prev" aria-label="Previous photo" onClick={() => step(-1)}><ArrowLeft size={20} /></button>
+              <button type="button" className="icon-button lightbox-next" aria-label="Next photo" onClick={() => step(1)}><ArrowRight size={20} /></button>
+            </div>
+            <div ref={strip} className="lightbox-strip">{visible.map((photo, index) => <button type="button" key={photo.id} aria-label={`Show photo ${index + 1}: ${photo.alt}`} aria-current={index === current ? "true" : undefined} onClick={() => setCurrent(index)}><Photo src={photo.src} sizes="96px" /></button>)}</div>
+          </>
+        )}
       </dialog>
     </>
   );
@@ -128,7 +179,7 @@ export function RequestForm({ type, party, time, agreement, fields, submit, emai
   }
   function prepare(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const date = event.currentTarget.elements.namedItem("Date");
+    const date = event.currentTarget.elements.namedItem(ui.form.date);
     if (date instanceof HTMLInputElement) {
       date.min = earliestDate();
       if (!date.reportValidity()) return;
@@ -143,15 +194,15 @@ export function RequestForm({ type, party, time, agreement, fields, submit, emai
         <label>{fields.email}<input name={fields.email} type="email" autoComplete="email" required maxLength={150} /></label>
         <label>{fields.phone}<input name={fields.phone} type="tel" autoComplete="tel" maxLength={30} /></label>
         {party ? <>
-          <label>Date<input name="Date" type="date" onFocus={(event) => { event.currentTarget.min = earliestDate(); }} required /></label>
-          <label>Party size<select name="Party size" required defaultValue=""><option value="" disabled>Select party size</option>{party.map((item) => <option key={item}>{item}</option>)}</select></label>
-          <label>Seating time<select name="Seating time" required defaultValue=""><option value="" disabled>Select a time</option>{time?.map((item) => <option key={item}>{item}</option>)}</select></label>
+          <label>{ui.form.date}<input name={ui.form.date} type="date" onFocus={(event) => { event.currentTarget.min = earliestDate(); }} required /></label>
+          <label>{ui.form.party}<select name={ui.form.party} required defaultValue=""><option value="" disabled>{ui.form.chooseParty}</option>{party.map((item) => <option key={item}>{item}</option>)}</select></label>
+          <label>{ui.form.time}<select name={ui.form.time} required defaultValue=""><option value="" disabled>{ui.form.chooseTime}</option>{time?.map((item) => <option key={item}>{item}</option>)}</select></label>
         </> : <label>{fields.subject}<input name={fields.subject} required maxLength={120} /></label>}
       </div>
       <label>{fields.message}<textarea name={fields.message} rows={5} maxLength={1500} required={!party} /></label>
-      {agreement && <label className="check"><input type="checkbox" required />{agreement} <a href="/privacy-policy">Privacy Policy</a></label>}
+      {agreement && <label className="check"><input type="checkbox" required />{agreement} <a href="/privacy-policy">{ui.form.privacy}</a></label>}
       <button className="button" type="submit">{submit}<ArrowRight size={17} /></button>
-      {draft && <div className="form-status" role="status">{email ? <a className="button button-outline" href={`mailto:${email}?subject=${encodeURIComponent(type)}&body=${encodeURIComponent(draft)}`}>Open email draft</a> : <><p>Your draft is ready. Download a copy to share with the bistro.</p><a className="button button-outline" download="savoric-request.txt" href={`data:text/plain;charset=utf-8,${encodeURIComponent(draft)}`}>Download request</a></>}</div>}
+      {draft && <div className="form-status" role="status">{email ? <a className="button button-outline" href={`mailto:${email}?subject=${encodeURIComponent(type)}&body=${encodeURIComponent(draft)}`}>{ui.form.emailDraft}</a> : <><p>{ui.form.draftReady}</p><a className="button button-outline" download="savoric-request.txt" href={`data:text/plain;charset=utf-8,${encodeURIComponent(draft)}`}>{ui.form.downloadDraft}</a></>}</div>}
     </form>
   );
 }

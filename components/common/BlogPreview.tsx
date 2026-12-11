@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { restaurant } from "@/data/restaurant";
+import { restaurant, ui } from "@/components/common/restaurant-content";
 import Container from "./Container";
 import Reveal from "./Reveal";
 import { Action } from "./RestaurantUI";
@@ -15,7 +15,7 @@ export default function BlogPreview() {
       <Container>
         <div className="section-top">
           <SectionHeader label={journal.subtitle} title={journal.titlePart1} emphasis={journal.titleHighlight} description={journal.description} />
-          <Action href={journal.viewAllLink} secondary>View All Stories</Action>
+          <Action href={journal.viewAllLink} secondary>{ui.allStories}</Action>
         </div>
         <div className="blog-layout">
           <Reveal from="left">

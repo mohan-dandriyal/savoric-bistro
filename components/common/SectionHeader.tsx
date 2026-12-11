@@ -1,11 +1,12 @@
 import Reveal from "./Reveal";
+import SplitText from "./SplitText";
 
 export default function SectionHeader({ label, title, emphasis, description }: { label?: string; title: string; emphasis?: string; description?: string }) {
   return (
-    <Reveal className="section-header">
-      {label && <p className="eyebrow">{label}</p>}
-      <h2>{title}{emphasis && <> <em>{emphasis}</em></>}</h2>
-      {description && <p className="lede">{description}</p>}
-    </Reveal>
+    <div className="section-header">
+      {label && <Reveal><p className="eyebrow">{label}</p></Reveal>}
+      <SplitText text={title} emphasis={emphasis} />
+      {description && <Reveal delay={0.15}><p className="lede">{description}</p></Reveal>}
+    </div>
   );
 }

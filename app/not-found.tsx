@@ -2,7 +2,7 @@ import Breadcrumb from "@/components/common/Breadcrumb";
 import Container from "@/components/common/Container";
 import SectionHeader from "@/components/common/SectionHeader";
 import { Action } from "@/components/common/RestaurantUI";
-import { restaurant } from "@/data/restaurant";
+import { restaurant } from "@/components/common/restaurant-content";
 
 export default function NotFound() {
   const copy = restaurant.missing;

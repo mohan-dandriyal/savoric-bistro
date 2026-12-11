@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import Header from "@/components/common/Header";
 import Footer from "@/components/common/Footer";
-import { restaurant } from "@/data/restaurant";
+import { restaurant, ui } from "@/components/common/restaurant-content";
+import SmoothScroll from "@/components/common/SmoothScroll";
 import "swiper/css";
+import "lenis/dist/lenis.css";
 import "./globals.css";
 
 const displayFont = localFont({
@@ -39,9 +41,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${displayFont.variable} ${bodyFont.variable}`}>
       <body id="top">
-        <noscript><style>{`.reveal, .hero-content * { opacity: 1 !important; transform: none !important; }`}</style></noscript>
-        <a href="#main-content" className="skip-link">Skip to content</a>
-        <Header data={restaurant.header} hours={restaurant.footer.middleSection.workingHours} />
+        <noscript><style>{`.reveal, .hero-content *, .word > * { opacity: 1 !important; transform: none !important; }`}</style></noscript>
+        <a href="#main-content" className="skip-link">{ui.skip}</a>
+        <SmoothScroll />
+        <Header data={restaurant.header} />
         <main id="main-content">{children}</main>
         <Footer />
       </body>

@@ -866,3 +866,24 @@ export interface FixaroTemplateData {
     };
   };
 }
+
+type Heading = { label: string; title: string; em?: string; text?: string };
+export type PanelItem = { title: string; text: string; photo: string; href?: string };
+export type Block =
+  | (Heading & { kind: "story"; body: string[]; photo: string; photo2: string; points?: string[]; action?: { text: string; href: string }; flip?: boolean })
+  | (Heading & { kind: "features"; items: { icon: string; title: string; text: string }[]; dark?: boolean; photo?: string })
+  | (Heading & { kind: "timeline"; items: { mark: string; title: string; text: string; photo: string }[] })
+  | (Heading & { kind: "panels"; items: PanelItem[] })
+  | (Heading & { kind: "steps"; items: { title: string; text: string }[]; photo: string })
+  | (Heading & { kind: "faq"; items: { question: string; answer: string }[]; photo: string })
+  | (Heading & { kind: "mosaic"; photos: string[] })
+  | { kind: "quote"; quote: string; by: string; photo: string }
+  | { kind: "stats"; items: { value: number; suffix?: string; label: string }[] }
+  | (Heading & { kind: "awards"; items: { year: string; title: string; by: string }[] })
+  | { kind: "slot" }
+  | { kind: "cta"; title: string; em: string; text: string; photo: string; href: string; button: string };
+
+export type PageContent = { hero: string; intro: string; blocks: (Block | { kind: "shared"; key: string })[] };
+
+export type ArticleBody = { paragraphs: string[]; quote: string; tips: string[] };
+export type Dish = { id: string; icon: string; title: string; image: string; linkText: string; linkUrl: string; fullDescription: string };
