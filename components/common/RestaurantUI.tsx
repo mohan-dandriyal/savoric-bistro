@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight, Star } from "lucide-react";
 import type { TestimonialItem } from "@/types/template.type";
 
-export function Photo({ src, alt = "", sizes = "(max-width: 700px) 100vw, 40vw", className = "" }: { src: string; alt?: string; sizes?: string; className?: string }) {
+export function Photo({ src, alt = "", sizes = "(max-width: 980px) 92vw, 46vw", className = "" }: { src: string; alt?: string; sizes?: string; className?: string }) {
   return <div className={`photo ${className}`}><Image src={src} alt={alt} fill sizes={sizes} /></div>;
 }
 

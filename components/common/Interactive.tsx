@@ -37,55 +37,172 @@ export function Carousel({ children, label, columns = 3 }: { children: ReactNode
   );
 }
 
+/* ------------------------------------------------------------------
+   Replace ONLY `heroItem` and `Hero` in your file with this block.
+   Imports stay the same as before (useEffect, useState, Image, motion,
+   AnimatePresence, MotionConfig, useReducedMotion, Container,
+   SplitText, Action, ArrowLeft, ArrowRight, HeroSlide, template, ui).
+------------------------------------------------------------------- */
+
+const EASE = [0.22, 1, 0.36, 1] as const;
+
 const heroItem = {
   hidden: { opacity: 0, y: 36 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] as const } },
+  show: { opacity: 1, y: 0, transition: { duration: 0.9, ease: EASE } },
 };
+
+const SLIDE_MS = 6000; // time each slide stays on screen
+const FADE_S = 1.4; // cross-fade length between slides
+const ZOOM_IN = 1.14;
+const ZOOM_OUT = 1;
+
+/* Slides alternate: even = slow zoom in, odd = slow zoom out. */
+function zoomRange(index: number) {
+  return index % 2 === 0 ? { from: ZOOM_OUT, to: ZOOM_IN } : { from: ZOOM_IN, to: ZOOM_OUT };
+}
 
 export function Hero({ slides, bookingLabel }: { slides: HeroSlide[]; bookingLabel: string }) {
   const [current, setCurrent] = useState(0);
   const [held, setHeld] = useState(false);
-  const video = useRef<HTMLVideoElement>(null);
   const reduced = useReducedMotion();
   const slide = slides[current];
+  const count = slides.length;
 
-  // Started here rather than with autoPlay so visitors who prefer reduced motion keep the still poster.
+  // Auto-advance. Paused while the visitor uses the controls or the tab is hidden.
   useEffect(() => {
-    const element = video.current;
-    if (!element || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    element.muted = true;
-    element.play().catch(() => {});
-  }, []);
-
-  // Change the text by itself, but wait while a visitor is pointing at or tabbing through it.
-  useEffect(() => {
-    if (held || reduced) return;
-    const timer = setTimeout(() => setCurrent((current + 1) % slides.length), 5500);
-    return () => clearTimeout(timer);
-  }, [current, held, reduced, slides.length]);
+    if (held || reduced || count < 2) return;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const schedule = () => {
+      timer = setTimeout(() => setCurrent((index) => (index + 1) % count), SLIDE_MS);
+    };
+    const onVisibility = () => {
+      clearTimeout(timer);
+      if (!document.hidden) schedule();
+    };
+    schedule();
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => {
+      clearTimeout(timer);
+      document.removeEventListener("visibilitychange", onVisibility);
+    };
+  }, [current, held, reduced, count]);
 
   function advance(offset: number) {
-    setCurrent((current + offset + slides.length) % slides.length);
+    setCurrent((index) => (index + offset + count) % count);
   }
-  const hold = { onPointerEnter: () => setHeld(true), onPointerLeave: () => setHeld(false), onFocus: () => setHeld(true), onBlur: () => setHeld(false) };
+
+  const hold = {
+    onPointerEnter: () => setHeld(true),
+    onPointerLeave: () => setHeld(false),
+    onFocus: () => setHeld(true),
+    onBlur: () => setHeld(false),
+  };
+
   return (
     <section className="hero" aria-label={ui.hero.label}>
-      <video ref={video} className="hero-video" src={ui.hero.video} poster={ui.hero.poster} width={1280} height={720} muted loop playsInline preload="metadata" aria-hidden="true" tabIndex={-1} />
+      <div className="hero-background" aria-hidden="true">
+        {slides.map((item, index) => {
+          const active = index === current;
+          const { from, to } = zoomRange(index);
+
+          // The zoom keeps running through the cross-fade, so there is no
+          // visible jump when the next slide takes over.
+          const zoomSeconds = SLIDE_MS / 1000 + FADE_S;
+
+          return (
+            <motion.div
+              className="hero-slide-image"
+              data-active={active}
+              key={item.id}
+              /* The first slide is visible straight away (no fade-in on load). */
+              initial={index === 0 ? { opacity: 1, scale: from } : { opacity: 0, scale: from }}
+              animate={
+                reduced
+                  ? { opacity: active ? 1 : 0, scale: 1, transition: { duration: 0 } }
+                  : active
+                    ? {
+                      opacity: 1,
+                      scale: to,
+                      transition: {
+                        opacity: { duration: FADE_S, ease: "easeInOut" },
+                        scale: { duration: zoomSeconds, ease: "linear" },
+                      },
+                    }
+                    : {
+                      opacity: 0,
+                      scale: from,
+                      transition: {
+                        opacity: { duration: FADE_S, ease: "easeInOut" },
+                        // Reset the zoom only after the slide has faded out.
+                        scale: { duration: 0, delay: FADE_S },
+                      },
+                    }
+              }
+              style={{ zIndex: active ? 1 : 0, willChange: "transform, opacity", transition: "none" }}
+            >
+              <Image
+                src={item.bgImage}
+                alt=""
+                fill
+                sizes="100vw"
+                preload={index === 0}
+                loading={index === 0 ? undefined : "eager"}
+                fetchPriority={index === 0 ? undefined : "low"}
+                style={{ objectFit: "cover" }}
+              />
+            </motion.div>
+          );
+        })}
+      </div>
+
       <Container className="hero-inner">
         <MotionConfig reducedMotion="user">
           <AnimatePresence mode="wait" initial={false}>
-            <motion.div key={slide.id} className="hero-content" initial="hidden" animate="show" exit={{ opacity: 0, y: -24, transition: { duration: 0.4 } }} transition={{ staggerChildren: 0.12 }}>
-              <motion.p variants={heroItem} className="eyebrow"><span />{slide.subtitleText}</motion.p>
+            <motion.div
+              key={slide.id}
+              className="hero-content"
+              initial="hidden"
+              animate="show"
+              exit={{ opacity: 0, y: -28, transition: { duration: 0.5, ease: EASE } }}
+              transition={{ staggerChildren: 0.12, delayChildren: 0.1 }}
+            >
+              <motion.p variants={heroItem} className="eyebrow">
+                <span />
+                {slide.subtitleText}
+              </motion.p>
               <SplitText as="h1" onLoad breakLine text={slide.titleLine1} emphasis={slide.titleLine2Highlight} />
-              <motion.p variants={heroItem} className="hero-description">{slide.description}</motion.p>
-              <motion.div variants={heroItem} className="actions" {...hold}><Action href="/menu">{ui.hero.menu}</Action><Action href="/reservation" secondary>{bookingLabel}</Action></motion.div>
+              <motion.p variants={heroItem} className="hero-description">
+                {slide.description}
+              </motion.p>
+              <motion.div variants={heroItem} className="actions" {...hold}>
+                <Action href="/menu">{ui.hero.menu}</Action>
+                <Action href="/reservation" secondary>
+                  {bookingLabel}
+                </Action>
+              </motion.div>
             </motion.div>
           </AnimatePresence>
         </MotionConfig>
+
         <div className="hero-controls" {...hold}>
-          <div className="hero-dots">{slides.map((item, index) => <button type="button" className="slide-dot" key={item.id} aria-label={`Show slide ${index + 1}`} aria-pressed={current === index} onClick={() => setCurrent(index)} />)}</div>
-          <button type="button" className="icon-button" onClick={() => advance(-1)} aria-label="Previous hero slide"><ArrowLeft size={16} /></button>
-          <button type="button" className="icon-button" onClick={() => advance(1)} aria-label="Next hero slide"><ArrowRight size={16} /></button>
+          <div className="hero-dots">
+            {slides.map((item, index) => (
+              <button
+                type="button"
+                className="slide-dot"
+                key={item.id}
+                aria-label={`Show slide ${index + 1}`}
+                aria-pressed={current === index}
+                onClick={() => setCurrent(index)}
+              />
+            ))}
+          </div>
+          <button type="button" className="icon-button" onClick={() => advance(-1)} aria-label="Previous hero slide">
+            <ArrowLeft size={16} />
+          </button>
+          <button type="button" className="icon-button" onClick={() => advance(1)} aria-label="Next hero slide">
+            <ArrowRight size={16} />
+          </button>
         </div>
       </Container>
     </section>
@@ -140,7 +257,10 @@ export function Gallery({ photos }: { photos: GalleryImage[] }) {
   return (
     <>
       <Filters options={options} active={category} update={setCategory} />
-      <div className="card-grid gallery-grid">{visible.map((photo, index) => <Reveal key={photo.id} from="zoom" delay={(index % 3) * 0.08}><button type="button" aria-label={`View photo: ${photo.alt}`} onClick={() => open(index)}><Photo src={photo.src} alt={photo.alt} /></button></Reveal>)}</div>
+      <div className="card-grid gallery-grid">{visible.map((photo, index) => {
+        const sizes = index % 7 === 0 ? "(max-width: 980px) 92vw, 62vw" : "(max-width: 980px) 46vw, 31vw";
+        return <Reveal key={photo.id} from="zoom" delay={(index % 3) * 0.08}><button type="button" aria-label={`View photo: ${photo.alt}`} onClick={() => open(index)}><Photo src={photo.src} alt={photo.alt} sizes={sizes} /></button></Reveal>;
+      })}</div>
       <dialog ref={dialog} aria-label="Gallery photo" className="lightbox" data-lenis-prevent onClose={() => setCurrent(undefined)} onKeyDown={(event) => { if (event.key === "ArrowLeft") step(-1); if (event.key === "ArrowRight") step(1); }}>
         {selected && current !== undefined && (
           <>

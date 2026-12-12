@@ -1,7 +1,6 @@
 import { home, restaurant as data } from "@/components/common/restaurant-content";
 import { Action } from "@/components/common/RestaurantUI";
 import SectionHeader from "@/components/common/SectionHeader";
-import ChefCards from "../ChefCards";
 import SectionContent from "../SectionContent";
 
 export default function AboutSection() {

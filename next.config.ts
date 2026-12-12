@@ -1,10 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   images: {
-    loader: "custom",
-    loaderFile: "./image-loader.ts",
+    qualities: [88],
+  },
+  outputFileTracingIncludes: {
+    "/media/*": ["./assets/photos/*.jpg"],
   },
   cacheComponents: true,
   partialPrefetching: true,
