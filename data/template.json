@@ -3,7 +3,7 @@
     "Header": {
       "variants": {
         "FixaroHeader1": {
-          "image": "/logo.png",
+          "image": "/assets/logo.webp",
           "imageAlt": "Savoric Bistro Restaurant & Café",
           "navLinks": [
             {
@@ -146,7 +146,7 @@
             "emailPlaceholder": "Enter your email"
           },
           "middleSection": {
-            "logo": "/logo.png",
+            "logo": "/assets/logo.webp",
             "description": "Seasonal plates, a good glass of wine and the pleasure of taking your time.",
             "socialLinks": [
               {
@@ -279,21 +279,21 @@
                 "id": "rp-1",
                 "title": "Cooking with the season",
                 "date": "20 May, 2024",
-                "image": "/photos/salad.jpg",
+                "image": "/assets/photos/salad.webp",
                 "url": "/blog/cooking-with-the-season"
               },
               {
                 "id": "rp-2",
                 "title": "A slower kind of lunch",
                 "date": "15 May, 2024",
-                "image": "/photos/table.jpg",
+                "image": "/assets/photos/table.webp",
                 "url": "/blog/a-slower-kind-of-lunch"
               },
               {
                 "id": "rp-3",
                 "title": "Inside the bistro kitchen",
                 "date": "10 May, 2024",
-                "image": "/photos/kitchen.jpg",
+                "image": "/assets/photos/kitchen.webp",
                 "url": "/blog/inside-the-bistro-kitchen"
               }
             ]
@@ -331,7 +331,7 @@
       "primaryButtonUrl": "/",
       "secondaryButtonText": "Explore Menu",
       "secondaryButtonUrl": "/menu",
-      "image": "/photos/room.jpg",
+      "image": "/assets/photos/room.webp",
       "features": [
         {
           "id": "feat-1",
@@ -375,7 +375,7 @@
             "label": "About Us"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "WhyChooseUsBreadcrumb": {
         "title": "Awards & Press",
@@ -388,7 +388,7 @@
             "label": "Awards & Press"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "TeamBreadcrumb": {
         "title": "Our Chefs",
@@ -401,7 +401,7 @@
             "label": "Our Chefs"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "TeamDetailBreadcrumb": {
         "title": "Our Chefs",
@@ -418,7 +418,7 @@
             "label": "Our Chefs"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "ServicesBreadcrumb": {
         "title": "Our Menu",
@@ -431,7 +431,7 @@
             "label": "Our Menu"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "ServiceDetailBreadcrumb": {
         "title": "Signature Dishes",
@@ -448,7 +448,7 @@
             "label": "Signature Dishes"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "BookRepairBreadcrumb": {
         "title": "Table Reservation",
@@ -461,7 +461,7 @@
             "label": "Table Reservation"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "PricingBreadcrumb": {
         "title": "Set Menus",
@@ -474,7 +474,7 @@
             "label": "Set Menus"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "TestimonialsBreadcrumb": {
         "title": "Testimonials",
@@ -487,7 +487,7 @@
             "label": "Testimonials"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "GalleryBreadcrumb": {
         "title": "Gallery",
@@ -500,7 +500,7 @@
             "label": "Gallery"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "FaqBreadcrumb": {
         "title": "FAQ",
@@ -513,7 +513,7 @@
             "label": "FAQ"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "WarrantyPolicyBreadcrumb": {
         "title": "Cookie Policy",
@@ -526,7 +526,7 @@
             "label": "Cookie Policy"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "CancellationPolicyBreadcrumb": {
         "title": "Special Offers",
@@ -539,7 +539,7 @@
             "label": "Special Offers"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "PrivacyPolicyBreadcrumb": {
         "title": "Privacy Policy",
@@ -552,7 +552,7 @@
             "label": "Privacy Policy"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "TermsConditionsBreadcrumb": {
         "title": "Terms & Conditions",
@@ -565,7 +565,7 @@
             "label": "Terms & Conditions"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "ContactBreadcrumb": {
         "title": "Contact Us",
@@ -578,7 +578,7 @@
             "label": "Contact Us"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "BlogBreadcrumb": {
         "title": "Blog",
@@ -591,7 +591,7 @@
             "label": "Blog"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "CareersBreadcrumb": {
         "title": "Catering",
@@ -604,7 +604,7 @@
             "label": "Catering"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       },
       "SitemapBreadcrumb": {
         "title": "Seasonal Menu",
@@ -617,129 +617,129 @@
             "label": "Seasonal Menu"
           }
         ],
-        "bgImage": "/photos/room.jpg"
+        "bgImage": "/assets/photos/room.webp"
       }
     },
     "media": {
-      "diningHall": "/media/photo-1517248135467-4c7edcad34c4.jpg",
-      "platedDish": "/media/photo-1414235077428-338989a2e8c0.jpg",
-      "seaTerrace": "/media/photo-1559339352-11d035aa65de.jpg",
-      "warmRoom": "/media/photo-1552566626-52f8b828add9.jpg",
-      "whiteStair": "/media/photo-1555396273-367ea4eb4db5.jpg",
-      "gardenBooth": "/media/photo-1537047902294-62a40c20a6ae.jpg",
-      "sharedBurgers": "/media/photo-1466978913421-dad2ebd01d17.jpg",
-      "sharedTable": "/media/photo-1424847651672-bf20a4b0982b.jpg",
-      "slowTable": "/media/photo-1544148103-0773bf10d330.jpg",
-      "nightBar": "/media/photo-1590846406792-0adc7f938f1d.jpg",
-      "brunchGuests": "/media/photo-1592861956120-e524fc739696.jpg",
-      "barShelf": "/media/photo-1514933651103-005eec06c04b.jpg",
-      "brickRoom": "/media/photo-1525648199074-cee30ba79a4a.jpg",
-      "windowTable": "/media/photo-1551632436-cbf8dd35adfa.jpg",
-      "darkDining": "/media/photo-1560053608-13721e0d69e8.jpg",
-      "guestWine": "/media/photo-1533777857889-4be7c70b33f7.jpg",
-      "freshPlate": "/media/photo-1504674900247-0877df9cc836.jpg",
-      "veggieBowl": "/media/photo-1546069901-ba9599a7e63c.jpg",
-      "fishFillet": "/media/photo-1467003909585-2f8a72700288.jpg",
-      "frenchToast": "/media/photo-1484723091739-30a097e8f929.jpg",
-      "roastPlate": "/media/photo-1476224203421-9ac39bcb3327.jpg",
-      "pestoPasta": "/media/photo-1473093295043-cdd812d0e601.jpg",
-      "pennePasta": "/media/photo-1621996346565-e3dbc646d9a9.jpg",
-      "citrusSalad": "/media/photo-1540189549336-e6e99c3679fe.jpg",
-      "avocadoBowl": "/media/photo-1512621776951-a57141f2eefd.jpg",
-      "caramelSundae": "/media/photo-1551024506-0bccd828d307.jpg",
-      "cupcakes": "/media/photo-1563729784474-d77dbb933a9e.jpg",
-      "chocolateCake": "/media/photo-1578985545062-69928b1d9587.jpg",
-      "berryYogurt": "/media/photo-1488477181946-6428a0291777.jpg",
-      "steakFrites": "/media/photo-1600891964092-4316c288032e.jpg",
-      "ribs": "/media/photo-1544025162-d76694265947.jpg",
-      "grilledSteak": "/media/photo-1558030006-450675393462.jpg",
-      "porkChop": "/media/photo-1432139555190-58524dae6a55.jpg",
-      "slicedBeef": "/media/photo-1529692236671-f1f6cf9683ba.jpg",
-      "curry": "/media/photo-1559847844-5315695dadae.jpg",
-      "redToast": "/media/photo-1510812431401-41d2bd2722f3.jpg",
-      "vineyard": "/media/photo-1506377247377-2a5b3b417ebb.jpg",
-      "cocktailsTrio": "/media/photo-1551024709-8f23befc6f87.jpg",
-      "smokedCocktail": "/media/photo-1514362545857-3bc16c4c7d1b.jpg",
-      "pourCocktail": "/media/photo-1470337458703-46ad1756a187.jpg",
-      "berryCocktail": "/media/photo-1536935338788-846bb9981813.jpg",
-      "coffeeCheers": "/media/photo-1495474472287-4d71bcdd2085.jpg",
-      "latteCups": "/media/photo-1509042239860-f550ce710b93.jpg",
-      "baristaPour": "/media/photo-1442512595331-e89e73853f31.jpg",
-      "chefPlating": "/media/photo-1577219491135-ce391730fb2c.jpg",
-      "chefApron": "/media/photo-1583394293214-28ded15ee548.jpg",
-      "chefToque": "/media/photo-1581299894007-aaa50297cf16.jpg",
-      "kitchenFire": "/media/photo-1600565193348-f74bd3c7ccdf.jpg",
-      "cookTogether": "/media/photo-1556910103-1c02745aae4d.jpg",
-      "chefRed": "/media/photo-1607631568010-a87245c0daf8.jpg",
-      "chefWhites": "/media/photo-1595273670150-bd0c3c392e46.jpg",
-      "chefPrep": "/media/photo-1566554273541-37a9ca77b91f.jpg",
-      "chefServing": "/media/photo-1512485800893-b08ec1ea59b1.jpg",
-      "homeKitchen": "/media/photo-1556911220-e15b29be8c8f.jpg",
-      "faceOne": "/media/photo-1494790108377-be9c29b29330.jpg",
-      "faceTwo": "/media/photo-1507003211169-0a1dd7228f2d.jpg",
-      "faceThree": "/media/photo-1500648767791-00dcc994a43e.jpg",
-      "faceFour": "/media/photo-1438761681033-6461ffad8d80.jpg",
-      "faceFive": "/media/photo-1573496359142-b8d87734a5a2.jpg",
-      "faceSix": "/media/photo-1472099645785-5658abf4ff4e.jpg",
-      "balloons": "/media/photo-1530103862676-de8c9debad1d.jpg",
-      "marquee": "/media/photo-1464366400600-7168b8af9bc3.jpg",
-      "buffet": "/media/photo-1555244162-803834f70033.jpg",
-      "floralTable": "/media/photo-1511795409834-ef04bbd61622.jpg",
-      "darkPlatter": "/media/photo-1478145046317-39f10e56b5e9.jpg",
-      "partyToast": "/media/photo-1527529482837-4698179dc6ce.jpg",
-      "barNight": "/media/photo-1543007630-9710e4a00a20.jpg",
-      "strawberryDessert": "/media/photo-1529543544282-ea669407fca3.jpg",
-      "produceBoxes": "/media/photo-1498837167922-ddd27525d352.jpg",
-      "marketStall": "/media/photo-1488459716781-31db52582fe9.jpg",
-      "marketShelf": "/media/photo-1542838132-92c53300491e.jpg",
-      "prepBoard": "/media/photo-1466637574441-749b8f19452f.jpg",
-      "spices": "/media/photo-1506368249639-73a05d6f6488.jpg",
-      "mezzePlate": "/media/photo-1485963631004-f2f00b1d6606.jpg",
-      "greenBowl": "/media/photo-1490645935967-10de6ba17061.jpg",
-      "tomatoSoup": "/media/photo-1547592166-23ac45744acd.jpg",
-      "bistroWindow": "/media/photo-1550966871-3ed3cdb5ed0c.jpg",
-      "nightFacade": "/media/photo-1579027989536-b7b1f875659b.jpg",
-      "smallPlates": "/media/photo-1498654896293-37aacf113fd9.jpg",
-      "openKitchen": "/media/photo-1428515613728-6b4607e44363.jpg",
-      "eggGreens": "/media/photo-1482049016688-2d3e1b311543.jpg",
-      "burgerDark": "/media/photo-1499028344343-cd173ffc68a9.jpg",
-      "noodleBlue": "/media/photo-1515003197210-e0cd71810b5f.jpg",
-      "salmonPlate": "/media/photo-1519708227418-c8fd9a32b7a2.jpg",
-      "redCurry": "/media/photo-1455619452474-d2be8b1e70cd.jpg",
-      "sharingBoard": "/media/photo-1541544741938-0af808871cc0.jpg",
-      "raspberryCake": "/media/photo-1565958011703-44f9829ba187.jpg",
-      "pancakes": "/media/photo-1567620905732-2d1ec7ab7445.jpg",
-      "eggToast": "/media/photo-1533089860892-a7c6f0a88666.jpg",
-      "feastTable": "/media/photo-1547573854-74d2a71d0826.jpg",
-      "pastaTrio": "/media/photo-1481931098730-318b6f776db0.jpg",
-      "twoSalads": "/media/photo-1505253716362-afaea1d3d1af.jpg",
-      "longTable": "/media/photo-1528605248644-14dd04022da1.jpg",
-      "conferenceRoom": "/media/photo-1511578314322-379afb476865.jpg",
-      "confettiBlue": "/media/photo-1505236858219-8359eb29e329.jpg",
-      "confettiNight": "/media/photo-1492684223066-81342ee5ff30.jpg",
-      "streetCafe": "/media/photo-1559925393-8be0ec4767c8.jpg",
-      "greenCafe": "/media/photo-1521017432531-fbd92d768814.jpg",
-      "plantCafe": "/media/photo-1554118811-1e0d58224f24.jpg",
-      "cafeSign": "/media/photo-1501339847302-ac426a4a7cbb.jpg",
-      "baristaBar": "/media/photo-1453614512568-c4024d13c247.jpg",
-      "courtyard": "/media/photo-1600093463592-8e36ae95ef56.jpg",
-      "seafood": "/media/photo-1615141982883-c7ad0e69fd62.jpg",
-      "garlicPrawns": "/media/photo-1625943553852-781c6dd46faa.jpg",
-      "steakSlices": "/media/photo-1594041680534-e8c8cdebd659.jpg",
-      "kebabs": "/media/photo-1603360946369-dc9bb6258143.jpg",
-      "cheeseburger": "/media/photo-1550317138-10000687a72b.jpg",
-      "saladSticks": "/media/photo-1484980972926-edee96e0960d.jpg",
-      "grilledCorn": "/media/photo-1470119693884-47d3a1d1f180.jpg",
-      "roseWine": "/media/photo-1547595628-c61a29f496f0.jpg",
-      "tiramisu": "/media/photo-1571877227200-a0d98ea607e9.jpg",
-      "strawberryCrepe": "/media/photo-1587314168485-3236d6710814.jpg"
+      "diningHall": "/assets/photos/photo-1517248135467-4c7edcad34c4.webp",
+      "platedDish": "/assets/photos/photo-1414235077428-338989a2e8c0.webp",
+      "seaTerrace": "/assets/photos/photo-1559339352-11d035aa65de.webp",
+      "warmRoom": "/assets/photos/photo-1552566626-52f8b828add9.webp",
+      "whiteStair": "/assets/photos/photo-1555396273-367ea4eb4db5.webp",
+      "gardenBooth": "/assets/photos/photo-1537047902294-62a40c20a6ae.webp",
+      "sharedBurgers": "/assets/photos/photo-1466978913421-dad2ebd01d17.webp",
+      "sharedTable": "/assets/photos/photo-1424847651672-bf20a4b0982b.webp",
+      "slowTable": "/assets/photos/photo-1544148103-0773bf10d330.webp",
+      "nightBar": "/assets/photos/photo-1590846406792-0adc7f938f1d.webp",
+      "brunchGuests": "/assets/photos/photo-1592861956120-e524fc739696.webp",
+      "barShelf": "/assets/photos/photo-1514933651103-005eec06c04b.webp",
+      "brickRoom": "/assets/photos/photo-1525648199074-cee30ba79a4a.webp",
+      "windowTable": "/assets/photos/photo-1551632436-cbf8dd35adfa.webp",
+      "darkDining": "/assets/photos/photo-1560053608-13721e0d69e8.webp",
+      "guestWine": "/assets/photos/photo-1533777857889-4be7c70b33f7.webp",
+      "freshPlate": "/assets/photos/photo-1504674900247-0877df9cc836.webp",
+      "veggieBowl": "/assets/photos/photo-1546069901-ba9599a7e63c.webp",
+      "fishFillet": "/assets/photos/photo-1467003909585-2f8a72700288.webp",
+      "frenchToast": "/assets/photos/photo-1484723091739-30a097e8f929.webp",
+      "roastPlate": "/assets/photos/photo-1476224203421-9ac39bcb3327.webp",
+      "pestoPasta": "/assets/photos/photo-1473093295043-cdd812d0e601.webp",
+      "pennePasta": "/assets/photos/photo-1621996346565-e3dbc646d9a9.webp",
+      "citrusSalad": "/assets/photos/photo-1540189549336-e6e99c3679fe.webp",
+      "avocadoBowl": "/assets/photos/photo-1512621776951-a57141f2eefd.webp",
+      "caramelSundae": "/assets/photos/photo-1551024506-0bccd828d307.webp",
+      "cupcakes": "/assets/photos/photo-1563729784474-d77dbb933a9e.webp",
+      "chocolateCake": "/assets/photos/photo-1578985545062-69928b1d9587.webp",
+      "berryYogurt": "/assets/photos/photo-1488477181946-6428a0291777.webp",
+      "steakFrites": "/assets/photos/photo-1600891964092-4316c288032e.webp",
+      "ribs": "/assets/photos/photo-1544025162-d76694265947.webp",
+      "grilledSteak": "/assets/photos/photo-1558030006-450675393462.webp",
+      "porkChop": "/assets/photos/photo-1432139555190-58524dae6a55.webp",
+      "slicedBeef": "/assets/photos/photo-1529692236671-f1f6cf9683ba.webp",
+      "curry": "/assets/photos/photo-1559847844-5315695dadae.webp",
+      "redToast": "/assets/photos/photo-1510812431401-41d2bd2722f3.webp",
+      "vineyard": "/assets/photos/photo-1506377247377-2a5b3b417ebb.webp",
+      "cocktailsTrio": "/assets/photos/photo-1551024709-8f23befc6f87.webp",
+      "smokedCocktail": "/assets/photos/photo-1514362545857-3bc16c4c7d1b.webp",
+      "pourCocktail": "/assets/photos/photo-1470337458703-46ad1756a187.webp",
+      "berryCocktail": "/assets/photos/photo-1536935338788-846bb9981813.webp",
+      "coffeeCheers": "/assets/photos/photo-1495474472287-4d71bcdd2085.webp",
+      "latteCups": "/assets/photos/photo-1509042239860-f550ce710b93.webp",
+      "baristaPour": "/assets/photos/photo-1442512595331-e89e73853f31.webp",
+      "chefPlating": "/assets/photos/photo-1577219491135-ce391730fb2c.webp",
+      "chefApron": "/assets/photos/photo-1583394293214-28ded15ee548.webp",
+      "chefToque": "/assets/photos/photo-1581299894007-aaa50297cf16.webp",
+      "kitchenFire": "/assets/photos/photo-1600565193348-f74bd3c7ccdf.webp",
+      "cookTogether": "/assets/photos/photo-1556910103-1c02745aae4d.webp",
+      "chefRed": "/assets/photos/photo-1607631568010-a87245c0daf8.webp",
+      "chefWhites": "/assets/photos/photo-1595273670150-bd0c3c392e46.webp",
+      "chefPrep": "/assets/photos/photo-1566554273541-37a9ca77b91f.webp",
+      "chefServing": "/assets/photos/photo-1512485800893-b08ec1ea59b1.webp",
+      "homeKitchen": "/assets/photos/photo-1556911220-e15b29be8c8f.webp",
+      "faceOne": "/assets/photos/photo-1494790108377-be9c29b29330.webp",
+      "faceTwo": "/assets/photos/photo-1507003211169-0a1dd7228f2d.webp",
+      "faceThree": "/assets/photos/photo-1500648767791-00dcc994a43e.webp",
+      "faceFour": "/assets/photos/photo-1438761681033-6461ffad8d80.webp",
+      "faceFive": "/assets/photos/photo-1573496359142-b8d87734a5a2.webp",
+      "faceSix": "/assets/photos/photo-1472099645785-5658abf4ff4e.webp",
+      "balloons": "/assets/photos/photo-1530103862676-de8c9debad1d.webp",
+      "marquee": "/assets/photos/photo-1464366400600-7168b8af9bc3.webp",
+      "buffet": "/assets/photos/photo-1555244162-803834f70033.webp",
+      "floralTable": "/assets/photos/photo-1511795409834-ef04bbd61622.webp",
+      "darkPlatter": "/assets/photos/photo-1478145046317-39f10e56b5e9.webp",
+      "partyToast": "/assets/photos/photo-1527529482837-4698179dc6ce.webp",
+      "barNight": "/assets/photos/photo-1543007630-9710e4a00a20.webp",
+      "strawberryDessert": "/assets/photos/photo-1529543544282-ea669407fca3.webp",
+      "produceBoxes": "/assets/photos/photo-1498837167922-ddd27525d352.webp",
+      "marketStall": "/assets/photos/photo-1488459716781-31db52582fe9.webp",
+      "marketShelf": "/assets/photos/photo-1542838132-92c53300491e.webp",
+      "prepBoard": "/assets/photos/photo-1466637574441-749b8f19452f.webp",
+      "spices": "/assets/photos/photo-1506368249639-73a05d6f6488.webp",
+      "mezzePlate": "/assets/photos/photo-1485963631004-f2f00b1d6606.webp",
+      "greenBowl": "/assets/photos/photo-1490645935967-10de6ba17061.webp",
+      "tomatoSoup": "/assets/photos/photo-1547592166-23ac45744acd.webp",
+      "bistroWindow": "/assets/photos/photo-1550966871-3ed3cdb5ed0c.webp",
+      "nightFacade": "/assets/photos/photo-1579027989536-b7b1f875659b.webp",
+      "smallPlates": "/assets/photos/photo-1498654896293-37aacf113fd9.webp",
+      "openKitchen": "/assets/photos/photo-1428515613728-6b4607e44363.webp",
+      "eggGreens": "/assets/photos/photo-1482049016688-2d3e1b311543.webp",
+      "burgerDark": "/assets/photos/photo-1499028344343-cd173ffc68a9.webp",
+      "noodleBlue": "/assets/photos/photo-1515003197210-e0cd71810b5f.webp",
+      "salmonPlate": "/assets/photos/photo-1519708227418-c8fd9a32b7a2.webp",
+      "redCurry": "/assets/photos/photo-1455619452474-d2be8b1e70cd.webp",
+      "sharingBoard": "/assets/photos/photo-1541544741938-0af808871cc0.webp",
+      "raspberryCake": "/assets/photos/photo-1565958011703-44f9829ba187.webp",
+      "pancakes": "/assets/photos/photo-1567620905732-2d1ec7ab7445.webp",
+      "eggToast": "/assets/photos/photo-1533089860892-a7c6f0a88666.webp",
+      "feastTable": "/assets/photos/photo-1547573854-74d2a71d0826.webp",
+      "pastaTrio": "/assets/photos/photo-1481931098730-318b6f776db0.webp",
+      "twoSalads": "/assets/photos/photo-1505253716362-afaea1d3d1af.webp",
+      "longTable": "/assets/photos/photo-1528605248644-14dd04022da1.webp",
+      "conferenceRoom": "/assets/photos/photo-1511578314322-379afb476865.webp",
+      "confettiBlue": "/assets/photos/photo-1505236858219-8359eb29e329.webp",
+      "confettiNight": "/assets/photos/photo-1492684223066-81342ee5ff30.webp",
+      "streetCafe": "/assets/photos/photo-1559925393-8be0ec4767c8.webp",
+      "greenCafe": "/assets/photos/photo-1521017432531-fbd92d768814.webp",
+      "plantCafe": "/assets/photos/photo-1554118811-1e0d58224f24.webp",
+      "cafeSign": "/assets/photos/photo-1501339847302-ac426a4a7cbb.webp",
+      "baristaBar": "/assets/photos/photo-1453614512568-c4024d13c247.webp",
+      "courtyard": "/assets/photos/photo-1600093463592-8e36ae95ef56.webp",
+      "seafood": "/assets/photos/photo-1615141982883-c7ad0e69fd62.webp",
+      "garlicPrawns": "/assets/photos/photo-1625943553852-781c6dd46faa.webp",
+      "steakSlices": "/assets/photos/photo-1594041680534-e8c8cdebd659.webp",
+      "kebabs": "/assets/photos/photo-1603360946369-dc9bb6258143.webp",
+      "cheeseburger": "/assets/photos/photo-1550317138-10000687a72b.webp",
+      "saladSticks": "/assets/photos/photo-1484980972926-edee96e0960d.webp",
+      "grilledCorn": "/assets/photos/photo-1470119693884-47d3a1d1f180.webp",
+      "roseWine": "/assets/photos/photo-1547595628-c61a29f496f0.webp",
+      "tiramisu": "/assets/photos/photo-1571877227200-a0d98ea607e9.webp",
+      "strawberryCrepe": "/assets/photos/photo-1587314168485-3236d6710814.webp"
     },
     "home": {
       "story": {
         "title": "Good food.",
         "em": "Good company.",
-        "photo": "/media/photo-1551632436-cbf8dd35adfa.jpg",
-        "photo2": "/media/photo-1414235077428-338989a2e8c0.jpg"
+        "photo": "/assets/photos/photo-1551632436-cbf8dd35adfa.webp",
+        "photo2": "/assets/photos/photo-1414235077428-338989a2e8c0.webp"
       },
       "reserve": {
         "items": [
@@ -784,25 +784,25 @@
           {
             "title": "Private dining",
             "text": "An intimate room for dinner with your favourite people.",
-            "photo": "/media/photo-1517248135467-4c7edcad34c4.jpg",
+            "photo": "/assets/photos/photo-1517248135467-4c7edcad34c4.webp",
             "href": "/private-dining"
           },
           {
             "title": "Celebrations",
             "text": "Birthdays, anniversaries and long-overdue reunions.",
-            "photo": "/media/photo-1527529482837-4698179dc6ce.jpg",
+            "photo": "/assets/photos/photo-1527529482837-4698179dc6ce.webp",
             "href": "/celebrations"
           },
           {
             "title": "Catering",
             "text": "Seasonal food for gatherings away from the bistro.",
-            "photo": "/media/photo-1555244162-803834f70033.jpg",
+            "photo": "/assets/photos/photo-1555244162-803834f70033.webp",
             "href": "/catering"
           },
           {
             "title": "Set menus",
             "text": "Several courses, one table and nothing to decide.",
-            "photo": "/media/photo-1547573854-74d2a71d0826.jpg",
+            "photo": "/assets/photos/photo-1547573854-74d2a71d0826.webp",
             "href": "/set-menus"
           }
         ]
@@ -811,7 +811,7 @@
         "kind": "quote",
         "quote": "Cook with the season, pour generously and never rush a table.",
         "by": "The Savoric kitchen",
-        "photo": "/media/photo-1543007630-9710e4a00a20.jpg"
+        "photo": "/assets/photos/photo-1543007630-9710e4a00a20.webp"
       },
       "mosaic": {
         "kind": "mosaic",
@@ -819,18 +819,18 @@
         "title": "Scenes from",
         "em": "Savoric",
         "photos": [
-          "/media/photo-1537047902294-62a40c20a6ae.jpg",
-          "/media/photo-1482049016688-2d3e1b311543.jpg",
-          "/media/photo-1442512595331-e89e73853f31.jpg",
-          "/media/photo-1514362545857-3bc16c4c7d1b.jpg",
-          "/media/photo-1600093463592-8e36ae95ef56.jpg"
+          "/assets/photos/photo-1537047902294-62a40c20a6ae.webp",
+          "/assets/photos/photo-1482049016688-2d3e1b311543.webp",
+          "/assets/photos/photo-1442512595331-e89e73853f31.webp",
+          "/assets/photos/photo-1514362545857-3bc16c4c7d1b.webp",
+          "/assets/photos/photo-1600093463592-8e36ae95ef56.webp"
         ]
       },
       "menu": {
         "label": "Tonight’s menu",
         "title": "From our",
         "emphasis": "kitchen.",
-        "photo": "/media/photo-1594041680534-e8c8cdebd659.jpg",
+        "photo": "/assets/photos/photo-1594041680534-e8c8cdebd659.webp",
         "action": "See every dish",
         "viewAll": "View full menu"
       },
@@ -838,7 +838,7 @@
       "reviewsAction": "View all reviews",
       "reviewsCarousel": "Guest reviews",
       "galleryAction": "Open the gallery",
-      "bookingPhoto": "/media/photo-1579027989536-b7b1f875659b.jpg"
+      "bookingPhoto": "/assets/photos/photo-1579027989536-b7b1f875659b.webp"
     },
     "copy": {
       "home": "Home",
@@ -900,7 +900,7 @@
           "title": "The house",
           "emphasis": "set menu",
           "action": "Reserve this menu",
-          "photo": "/media/photo-1621996346565-e3dbc646d9a9.jpg"
+          "photo": "/assets/photos/photo-1621996346565-e3dbc646d9a9.webp"
         },
         "enquiry": {
           "label": "Make an enquiry",
@@ -1833,7 +1833,7 @@
               "slides": [
                 {
                   "id": "hero-slide-1",
-                  "bgImage": "/photos/room.jpg",
+                  "bgImage": "/assets/photos/room.webp",
                   "subtitleText": "Restaurant & Café",
                   "subtitleSuffix": "",
                   "titleLine1": "A place at",
@@ -1843,7 +1843,7 @@
                 },
                 {
                   "id": "hero-slide-2",
-                  "bgImage": "/hero/grilled-steak.webp",
+                  "bgImage": "/assets/hero/grilled-steak.webp",
                   "subtitleText": "Restaurant & Café",
                   "subtitleSuffix": "",
                   "titleLine1": "From the fire,",
@@ -1853,7 +1853,7 @@
                 },
                 {
                   "id": "hero-slide-3",
-                  "bgImage": "/hero/berry-cocktail.webp",
+                  "bgImage": "/assets/hero/berry-cocktail.webp",
                   "subtitleText": "Restaurant & Café",
                   "subtitleSuffix": "",
                   "titleLine1": "Something",
@@ -1868,8 +1868,8 @@
         "AboutUs": {
           "variants": {
             "FixaroAboutUs1": {
-              "image1": "/photos/kitchen.jpg",
-              "image2": "/photos/pasta.jpg",
+              "image1": "/assets/photos/kitchen.webp",
+              "image2": "/assets/photos/pasta.webp",
               "experienceYears": "",
               "experienceText1": "Seasonal cooking",
               "experienceText2": "All-day hospitality",
@@ -1923,12 +1923,12 @@
                 {
                   "id": "charred-steak",
                   "title": "Charred ribeye",
-                  "image": "/photos/steak.jpg",
+                  "image": "/assets/photos/steak.webp",
                   "icon": "Mains",
                   "linkText": "$38",
                   "linkUrl": "/menu/charred-steak",
                   "detailContent": {
-                    "image": "/photos/steak.jpg",
+                    "image": "/assets/photos/steak.webp",
                     "title": "Charred ribeye",
                     "titleHighlight": "",
                     "description1": "Grilled ribeye, black pepper jus and roasted seasonal vegetables.",
@@ -1958,12 +1958,12 @@
                 {
                   "id": "garden-pesto-pasta",
                   "title": "Garden pesto pasta",
-                  "image": "/photos/pasta.jpg",
+                  "image": "/assets/photos/pasta.webp",
                   "icon": "Mains",
                   "linkText": "$22",
                   "linkUrl": "/menu/garden-pesto-pasta",
                   "detailContent": {
-                    "image": "/photos/pasta.jpg",
+                    "image": "/assets/photos/pasta.webp",
                     "title": "Garden pesto pasta",
                     "titleHighlight": "",
                     "description1": "Pasta tossed with basil pesto, shaved Parmesan and toasted pine nuts.",
@@ -1993,12 +1993,12 @@
                 {
                   "id": "market-salad",
                   "title": "Market garden salad",
-                  "image": "/photos/salad.jpg",
+                  "image": "/assets/photos/salad.webp",
                   "icon": "Starters",
                   "linkText": "$14",
                   "linkUrl": "/menu/market-salad",
                   "detailContent": {
-                    "image": "/photos/salad.jpg",
+                    "image": "/assets/photos/salad.webp",
                     "title": "Market garden salad",
                     "titleHighlight": "",
                     "description1": "Seasonal greens, crisp vegetables and a lemon dressing.",
@@ -2028,12 +2028,12 @@
                 {
                   "id": "berry-cake",
                   "title": "Seasonal berry cake",
-                  "image": "/photos/dessert.jpg",
+                  "image": "/assets/photos/dessert.webp",
                   "icon": "Desserts",
                   "linkText": "$12",
                   "linkUrl": "/menu/berry-cake",
                   "detailContent": {
-                    "image": "/photos/dessert.jpg",
+                    "image": "/assets/photos/dessert.webp",
                     "title": "Seasonal berry cake",
                     "titleHighlight": "",
                     "description1": "Soft vanilla sponge, fresh berries and cultured cream.",
@@ -2063,12 +2063,12 @@
                 {
                   "id": "citrus-spritz",
                   "title": "Citrus spritz",
-                  "image": "/photos/drinks.jpg",
+                  "image": "/assets/photos/drinks.webp",
                   "icon": "Drinks",
                   "linkText": "$11",
                   "linkUrl": "/menu/citrus-spritz",
                   "detailContent": {
-                    "image": "/photos/drinks.jpg",
+                    "image": "/assets/photos/drinks.webp",
                     "title": "Citrus spritz",
                     "titleHighlight": "",
                     "description1": "A bright mix of citrus, bitters and sparkling wine.",
@@ -2098,12 +2098,12 @@
                 {
                   "id": "flat-white",
                   "title": "Flat white",
-                  "image": "/photos/coffee.jpg",
+                  "image": "/assets/photos/coffee.webp",
                   "icon": "Drinks",
                   "linkText": "$5",
                   "linkUrl": "/menu/flat-white",
                   "detailContent": {
-                    "image": "/photos/coffee.jpg",
+                    "image": "/assets/photos/coffee.webp",
                     "title": "Flat white",
                     "titleHighlight": "",
                     "description1": "A double espresso finished with silky steamed milk.",
@@ -2133,12 +2133,12 @@
                 {
                   "id": "house-red",
                   "title": "House red wine",
-                  "image": "/photos/drinks.jpg",
+                  "image": "/assets/photos/drinks.webp",
                   "icon": "Drinks",
                   "linkText": "$12",
                   "linkUrl": "/menu/house-red",
                   "detailContent": {
-                    "image": "/photos/drinks.jpg",
+                    "image": "/assets/photos/drinks.webp",
                     "title": "House red wine",
                     "titleHighlight": "",
                     "description1": "A rotating by-the-glass red selected to complement dishes from the grill.",
@@ -2168,12 +2168,12 @@
                 {
                   "id": "herb-salad",
                   "title": "Herb and garden greens",
-                  "image": "/photos/salad.jpg",
+                  "image": "/assets/photos/salad.webp",
                   "icon": "Starters",
                   "linkText": "$13",
                   "linkUrl": "/menu/herb-salad",
                   "detailContent": {
-                    "image": "/photos/salad.jpg",
+                    "image": "/assets/photos/salad.webp",
                     "title": "Herb and garden greens",
                     "titleHighlight": "",
                     "description1": "Herbs and seasonal leaves with a light vinaigrette.",
@@ -2215,19 +2215,19 @@
               "features": [
                 {
                   "id": "private-dining",
-                  "icon": "/photos/table.jpg",
+                  "icon": "/assets/photos/table.webp",
                   "title": "Private Dining",
                   "description": "An intimate table for a dinner with your favourite people."
                 },
                 {
                   "id": "catering",
-                  "icon": "/photos/salad.jpg",
+                  "icon": "/assets/photos/salad.webp",
                   "title": "Catering",
                   "description": "Seasonal food and flexible menus for gatherings away from the bistro."
                 },
                 {
                   "id": "celebrations",
-                  "icon": "/photos/dining.jpg",
+                  "icon": "/assets/photos/dining.webp",
                   "title": "Celebrations",
                   "description": "Gather for a birthday, anniversary or a long-overdue reunion."
                 }
@@ -2235,10 +2235,10 @@
               "buttonText": "Plan your visit",
               "buttonLink": "/reservation",
               "images": {
-                "main": "/photos/table.jpg",
-                "gridTop": "/photos/salad.jpg",
-                "gridBottomLeft": "/photos/dining.jpg",
-                "gridBottomRight": "/photos/drinks.jpg"
+                "main": "/assets/photos/table.webp",
+                "gridTop": "/assets/photos/salad.webp",
+                "gridBottomLeft": "/assets/photos/dining.webp",
+                "gridBottomRight": "/assets/photos/drinks.webp"
               }
             }
           }
@@ -2250,7 +2250,7 @@
               "titlePart1": "Awards",
               "titleHighlight": "& Press",
               "description": "For press enquiries, use our contact page.",
-              "bgImage": "/photos/room.jpg",
+              "bgImage": "/assets/photos/room.webp",
               "brands": [
                 {
                   "id": "brand-0-0",
@@ -2503,7 +2503,7 @@
               "titleHighlight": "is waiting.",
               "titlePart2": "",
               "description": "Make a little time for good food and people you enjoy.",
-              "bgImage": "/photos/dining.jpg",
+              "bgImage": "/assets/photos/dining.webp",
               "phone": "",
               "phoneIcon": "FaHeadset",
               "buttonText": "Book a Table",
@@ -2557,7 +2557,7 @@
                   "name": "Rahul Sharma",
                   "designation": "Head Chef",
                   "roleBadge": "Head Chef",
-                  "image": "/media/photo-1577219491135-ce391730fb2c.jpg",
+                  "image": "/assets/photos/photo-1577219491135-ce391730fb2c.webp",
                   "experience": "",
                   "about": "The kitchen builds its plates around fresh produce, with time spent on sauces, stocks and the details that bring a dish together.",
                   "email": "",
@@ -2624,7 +2624,7 @@
                   "name": "Vikram Singh",
                   "designation": "Sous Chef",
                   "roleBadge": "Sous Chef",
-                  "image": "/media/photo-1583394293214-28ded15ee548.jpg",
+                  "image": "/assets/photos/photo-1583394293214-28ded15ee548.webp",
                   "experience": "",
                   "about": "From the first mise en place to the last plate, the team keeps the rhythm of service and the season in view.",
                   "email": "",
@@ -2667,7 +2667,7 @@
                   "name": "Amit Patel",
                   "designation": "Pastry Chef",
                   "roleBadge": "Pastry Chef",
-                  "image": "/media/photo-1595273670150-bd0c3c392e46.jpg",
+                  "image": "/assets/photos/photo-1595273670150-bd0c3c392e46.webp",
                   "experience": "",
                   "about": "The pastry station makes quietly generous desserts with fruit, cream and chocolate.",
                   "email": "",
@@ -2705,7 +2705,7 @@
                   "name": "Pankaj Mehta",
                   "designation": "Chef de Partie",
                   "roleBadge": "Chef de Partie",
-                  "image": "/media/photo-1566554273541-37a9ca77b91f.jpg",
+                  "image": "/assets/photos/photo-1566554273541-37a9ca77b91f.webp",
                   "experience": "",
                   "about": "The kitchen builds its plates around fresh produce, with time spent on sauces, stocks and the details that bring a dish together.",
                   "email": "",
@@ -2743,7 +2743,7 @@
                   "name": "Suresh Kumar",
                   "designation": "Prep Chef",
                   "roleBadge": "Prep Chef",
-                  "image": "/media/photo-1581299894007-aaa50297cf16.jpg",
+                  "image": "/assets/photos/photo-1581299894007-aaa50297cf16.webp",
                   "experience": "",
                   "about": "From the first mise en place to the last plate, the team keeps the rhythm of service and the season in view.",
                   "email": "",
@@ -2770,7 +2770,7 @@
                   "name": "Rohit Verma",
                   "designation": "Chef de Partie",
                   "roleBadge": "Chef de Partie",
-                  "image": "/media/photo-1512485800893-b08ec1ea59b1.jpg",
+                  "image": "/assets/photos/photo-1512485800893-b08ec1ea59b1.webp",
                   "experience": "",
                   "about": "The pastry station makes quietly generous desserts with fruit, cream and chocolate.",
                   "email": "",
@@ -2797,7 +2797,7 @@
                   "name": "Karan Singh",
                   "designation": "Pastry Cook",
                   "roleBadge": "Pastry Cook",
-                  "image": "/media/photo-1607631568010-a87245c0daf8.jpg",
+                  "image": "/assets/photos/photo-1607631568010-a87245c0daf8.webp",
                   "experience": "",
                   "about": "The kitchen builds its plates around fresh produce, with time spent on sauces, stocks and the details that bring a dish together.",
                   "email": "",
@@ -2824,7 +2824,7 @@
                   "name": "Vijay Rajput",
                   "designation": "Kitchen Lead",
                   "roleBadge": "Kitchen Lead",
-                  "image": "/media/photo-1600565193348-f74bd3c7ccdf.jpg",
+                  "image": "/assets/photos/photo-1600565193348-f74bd3c7ccdf.webp",
                   "experience": "",
                   "about": "From the first mise en place to the last plate, the team keeps the rhythm of service and the season in view.",
                   "email": "",
@@ -2864,7 +2864,7 @@
                 {
                   "id": "cooking-with-the-season",
                   "date": "20 May, 2024",
-                  "image": "/media/photo-1512621776951-a57141f2eefd.jpg",
+                  "image": "/assets/photos/photo-1512621776951-a57141f2eefd.webp",
                   "category": "Kitchen",
                   "categoryIcon": "FaTools",
                   "title": "Cooking with the season",
@@ -2875,7 +2875,7 @@
                 {
                   "id": "a-slower-kind-of-lunch",
                   "date": "15 May, 2024",
-                  "image": "/media/photo-1544148103-0773bf10d330.jpg",
+                  "image": "/assets/photos/photo-1544148103-0773bf10d330.webp",
                   "category": "Dining room",
                   "categoryIcon": "FaMobileAlt",
                   "title": "A slower kind of lunch",
@@ -2886,7 +2886,7 @@
                 {
                   "id": "inside-the-bistro-kitchen",
                   "date": "10 May, 2024",
-                  "image": "/media/photo-1428515613728-6b4607e44363.jpg",
+                  "image": "/assets/photos/photo-1428515613728-6b4607e44363.webp",
                   "category": "Kitchen",
                   "categoryIcon": "FaRegNewspaper",
                   "title": "Inside the bistro kitchen",
@@ -2897,7 +2897,7 @@
                 {
                   "id": "the-pleasure-of-sharing-plates",
                   "date": "08 May, 2024",
-                  "image": "/media/photo-1424847651672-bf20a4b0982b.jpg",
+                  "image": "/assets/photos/photo-1424847651672-bf20a4b0982b.webp",
                   "category": "Dining room",
                   "categoryIcon": "FaTools",
                   "title": "The pleasure of sharing plates",
@@ -2908,7 +2908,7 @@
                 {
                   "id": "a-glass-with-dinner",
                   "date": "05 May, 2024",
-                  "image": "/media/photo-1506377247377-2a5b3b417ebb.jpg",
+                  "image": "/assets/photos/photo-1506377247377-2a5b3b417ebb.webp",
                   "category": "Kitchen",
                   "categoryIcon": "FaMobileAlt",
                   "title": "A glass with dinner",
@@ -2919,7 +2919,7 @@
                 {
                   "id": "always-room-for-dessert",
                   "date": "01 May, 2024",
-                  "image": "/media/photo-1488477181946-6428a0291777.jpg",
+                  "image": "/assets/photos/photo-1488477181946-6428a0291777.webp",
                   "category": "Dining room",
                   "categoryIcon": "FaRegNewspaper",
                   "title": "Always room for dessert",
@@ -2983,36 +2983,36 @@
               "items": [
                 {
                   "id": "exp-1",
-                  "image": "/media/photo-1540189549336-e6e99c3679fe.jpg",
+                  "image": "/assets/photos/photo-1540189549336-e6e99c3679fe.webp",
                   "title": "Lunch at Savoric",
                   "description": "A bright plate, a glass of something cold and an hour to yourself."
                 },
                 {
                   "id": "exp-2",
-                  "image": "/media/photo-1547595628-c61a29f496f0.jpg",
+                  "image": "/assets/photos/photo-1547595628-c61a29f496f0.webp",
                   "title": "A drink before dinner",
                   "description": "Take a seat at the bar and begin the evening properly."
                 },
                 {
                   "id": "exp-3",
-                  "image": "/media/photo-1529543544282-ea669407fca3.jpg",
+                  "image": "/assets/photos/photo-1529543544282-ea669407fca3.webp",
                   "title": "Coffee and cake",
                   "description": "Something sweet from the counter with a coffee of your choice."
                 },
                 {
                   "id": "exp-4",
-                  "image": "/media/photo-1485963631004-f2f00b1d6606.jpg",
+                  "image": "/assets/photos/photo-1485963631004-f2f00b1d6606.webp",
                   "title": "Dinner for the table",
                   "description": "Sharing plates for everyone, set down in the middle."
                 },
                 {
                   "id": "exp-5",
-                  "image": "/photos/salad.jpg",
+                  "image": "/assets/photos/salad.webp",
                   "title": "Lunch at Savoric"
                 },
                 {
                   "id": "exp-6",
-                  "image": "/photos/drinks.jpg",
+                  "image": "/assets/photos/drinks.webp",
                   "title": "A drink before dinner"
                 }
               ]
@@ -3031,12 +3031,12 @@
                 {
                   "id": "charred-steak",
                   "title": "Charred ribeye",
-                  "image": "/media/photo-1600891964092-4316c288032e.jpg",
+                  "image": "/assets/photos/photo-1600891964092-4316c288032e.webp",
                   "icon": "Mains",
                   "linkText": "$38",
                   "linkUrl": "/menu/charred-steak",
                   "detailContent": {
-                    "image": "/media/photo-1600891964092-4316c288032e.jpg",
+                    "image": "/assets/photos/photo-1600891964092-4316c288032e.webp",
                     "title": "Charred ribeye",
                     "titleHighlight": "",
                     "description1": "Grilled ribeye, black pepper jus and roasted seasonal vegetables.",
@@ -3066,12 +3066,12 @@
                 {
                   "id": "garden-pesto-pasta",
                   "title": "Garden pesto pasta",
-                  "image": "/media/photo-1473093295043-cdd812d0e601.jpg",
+                  "image": "/assets/photos/photo-1473093295043-cdd812d0e601.webp",
                   "icon": "Mains",
                   "linkText": "$22",
                   "linkUrl": "/menu/garden-pesto-pasta",
                   "detailContent": {
-                    "image": "/media/photo-1473093295043-cdd812d0e601.jpg",
+                    "image": "/assets/photos/photo-1473093295043-cdd812d0e601.webp",
                     "title": "Garden pesto pasta",
                     "titleHighlight": "",
                     "description1": "Pasta tossed with basil pesto, shaved Parmesan and toasted pine nuts.",
@@ -3101,12 +3101,12 @@
                 {
                   "id": "market-salad",
                   "title": "Market garden salad",
-                  "image": "/media/photo-1546069901-ba9599a7e63c.jpg",
+                  "image": "/assets/photos/photo-1546069901-ba9599a7e63c.webp",
                   "icon": "Starters",
                   "linkText": "$14",
                   "linkUrl": "/menu/market-salad",
                   "detailContent": {
-                    "image": "/media/photo-1546069901-ba9599a7e63c.jpg",
+                    "image": "/assets/photos/photo-1546069901-ba9599a7e63c.webp",
                     "title": "Market garden salad",
                     "titleHighlight": "",
                     "description1": "Seasonal greens, crisp vegetables and a lemon dressing.",
@@ -3136,12 +3136,12 @@
                 {
                   "id": "berry-cake",
                   "title": "Seasonal berry cake",
-                  "image": "/media/photo-1565958011703-44f9829ba187.jpg",
+                  "image": "/assets/photos/photo-1565958011703-44f9829ba187.webp",
                   "icon": "Desserts",
                   "linkText": "$12",
                   "linkUrl": "/menu/berry-cake",
                   "detailContent": {
-                    "image": "/media/photo-1565958011703-44f9829ba187.jpg",
+                    "image": "/assets/photos/photo-1565958011703-44f9829ba187.webp",
                     "title": "Seasonal berry cake",
                     "titleHighlight": "",
                     "description1": "Soft vanilla sponge, fresh berries and cultured cream.",
@@ -3171,12 +3171,12 @@
                 {
                   "id": "citrus-spritz",
                   "title": "Citrus spritz",
-                  "image": "/media/photo-1551024709-8f23befc6f87.jpg",
+                  "image": "/assets/photos/photo-1551024709-8f23befc6f87.webp",
                   "icon": "Drinks",
                   "linkText": "$11",
                   "linkUrl": "/menu/citrus-spritz",
                   "detailContent": {
-                    "image": "/media/photo-1551024709-8f23befc6f87.jpg",
+                    "image": "/assets/photos/photo-1551024709-8f23befc6f87.webp",
                     "title": "Citrus spritz",
                     "titleHighlight": "",
                     "description1": "A bright mix of citrus, bitters and sparkling wine.",
@@ -3206,12 +3206,12 @@
                 {
                   "id": "flat-white",
                   "title": "Flat white",
-                  "image": "/media/photo-1509042239860-f550ce710b93.jpg",
+                  "image": "/assets/photos/photo-1509042239860-f550ce710b93.webp",
                   "icon": "Drinks",
                   "linkText": "$5",
                   "linkUrl": "/menu/flat-white",
                   "detailContent": {
-                    "image": "/media/photo-1509042239860-f550ce710b93.jpg",
+                    "image": "/assets/photos/photo-1509042239860-f550ce710b93.webp",
                     "title": "Flat white",
                     "titleHighlight": "",
                     "description1": "A double espresso finished with silky steamed milk.",
@@ -3241,12 +3241,12 @@
                 {
                   "id": "house-red",
                   "title": "House red wine",
-                  "image": "/media/photo-1510812431401-41d2bd2722f3.jpg",
+                  "image": "/assets/photos/photo-1510812431401-41d2bd2722f3.webp",
                   "icon": "Drinks",
                   "linkText": "$12",
                   "linkUrl": "/menu/house-red",
                   "detailContent": {
-                    "image": "/media/photo-1510812431401-41d2bd2722f3.jpg",
+                    "image": "/assets/photos/photo-1510812431401-41d2bd2722f3.webp",
                     "title": "House red wine",
                     "titleHighlight": "",
                     "description1": "A rotating by-the-glass red selected to complement dishes from the grill.",
@@ -3276,12 +3276,12 @@
                 {
                   "id": "herb-salad",
                   "title": "Herb and garden greens",
-                  "image": "/media/photo-1482049016688-2d3e1b311543.jpg",
+                  "image": "/assets/photos/photo-1482049016688-2d3e1b311543.webp",
                   "icon": "Starters",
                   "linkText": "$13",
                   "linkUrl": "/menu/herb-salad",
                   "detailContent": {
-                    "image": "/media/photo-1482049016688-2d3e1b311543.jpg",
+                    "image": "/assets/photos/photo-1482049016688-2d3e1b311543.webp",
                     "title": "Herb and garden greens",
                     "titleHighlight": "",
                     "description1": "Herbs and seasonal leaves with a light vinaigrette.",
@@ -3312,12 +3312,12 @@
                   "id": "pan-seared-salmon",
                   "icon": "Mains",
                   "title": "Pan-seared salmon",
-                  "image": "/media/photo-1519708227418-c8fd9a32b7a2.jpg",
+                  "image": "/assets/photos/photo-1519708227418-c8fd9a32b7a2.webp",
                   "linkText": "$29",
                   "fullDescription": "Crisp-skinned salmon with lemon, herbs and tender greens.",
                   "linkUrl": "/menu/pan-seared-salmon",
                   "detailContent": {
-                    "image": "/media/photo-1519708227418-c8fd9a32b7a2.jpg",
+                    "image": "/assets/photos/photo-1519708227418-c8fd9a32b7a2.webp",
                     "title": "Pan-seared salmon",
                     "titleHighlight": "",
                     "description1": "Crisp-skinned salmon with lemon, herbs and tender greens.",
@@ -3330,12 +3330,12 @@
                   "id": "garlic-prawns",
                   "icon": "Starters",
                   "title": "Garlic prawns",
-                  "image": "/media/photo-1625943553852-781c6dd46faa.jpg",
+                  "image": "/assets/photos/photo-1625943553852-781c6dd46faa.webp",
                   "linkText": "$18",
                   "fullDescription": "Sizzling prawns in garlic butter with parsley and warm bread.",
                   "linkUrl": "/menu/garlic-prawns",
                   "detailContent": {
-                    "image": "/media/photo-1625943553852-781c6dd46faa.jpg",
+                    "image": "/assets/photos/photo-1625943553852-781c6dd46faa.webp",
                     "title": "Garlic prawns",
                     "titleHighlight": "",
                     "description1": "Sizzling prawns in garlic butter with parsley and warm bread.",
@@ -3348,12 +3348,12 @@
                   "id": "chocolate-gateau",
                   "icon": "Desserts",
                   "title": "Dark chocolate gâteau",
-                  "image": "/media/photo-1578985545062-69928b1d9587.jpg",
+                  "image": "/assets/photos/photo-1578985545062-69928b1d9587.webp",
                   "linkText": "$12",
                   "fullDescription": "Layers of bitter chocolate sponge, ganache and whipped cream.",
                   "linkUrl": "/menu/chocolate-gateau",
                   "detailContent": {
-                    "image": "/media/photo-1578985545062-69928b1d9587.jpg",
+                    "image": "/assets/photos/photo-1578985545062-69928b1d9587.webp",
                     "title": "Dark chocolate gâteau",
                     "titleHighlight": "",
                     "description1": "Layers of bitter chocolate sponge, ganache and whipped cream.",
@@ -3366,12 +3366,12 @@
                   "id": "smoked-old-fashioned",
                   "icon": "Drinks",
                   "title": "Smoked old fashioned",
-                  "image": "/media/photo-1514362545857-3bc16c4c7d1b.jpg",
+                  "image": "/assets/photos/photo-1514362545857-3bc16c4c7d1b.webp",
                   "linkText": "$14",
                   "fullDescription": "Bourbon and bitters finished with rosemary smoke.",
                   "linkUrl": "/menu/smoked-old-fashioned",
                   "detailContent": {
-                    "image": "/media/photo-1514362545857-3bc16c4c7d1b.jpg",
+                    "image": "/assets/photos/photo-1514362545857-3bc16c4c7d1b.webp",
                     "title": "Smoked old fashioned",
                     "titleHighlight": "",
                     "description1": "Bourbon and bitters finished with rosemary smoke.",
@@ -3384,12 +3384,12 @@
                   "id": "tomato-bisque",
                   "icon": "Starters",
                   "title": "Roasted tomato bisque",
-                  "image": "/media/photo-1547592166-23ac45744acd.jpg",
+                  "image": "/assets/photos/photo-1547592166-23ac45744acd.webp",
                   "linkText": "$11",
                   "fullDescription": "Slow-roasted tomatoes, basil oil and a spoonful of cream.",
                   "linkUrl": "/menu/tomato-bisque",
                   "detailContent": {
-                    "image": "/media/photo-1547592166-23ac45744acd.jpg",
+                    "image": "/assets/photos/photo-1547592166-23ac45744acd.webp",
                     "title": "Roasted tomato bisque",
                     "titleHighlight": "",
                     "description1": "Slow-roasted tomatoes, basil oil and a spoonful of cream.",
@@ -3402,12 +3402,12 @@
                   "id": "penne-arrabbiata",
                   "icon": "Mains",
                   "title": "Penne arrabbiata",
-                  "image": "/media/photo-1621996346565-e3dbc646d9a9.jpg",
+                  "image": "/assets/photos/photo-1621996346565-e3dbc646d9a9.webp",
                   "linkText": "$19",
                   "fullDescription": "Penne in a spiced tomato sauce with garlic and basil.",
                   "linkUrl": "/menu/penne-arrabbiata",
                   "detailContent": {
-                    "image": "/media/photo-1621996346565-e3dbc646d9a9.jpg",
+                    "image": "/assets/photos/photo-1621996346565-e3dbc646d9a9.webp",
                     "title": "Penne arrabbiata",
                     "titleHighlight": "",
                     "description1": "Penne in a spiced tomato sauce with garlic and basil.",
@@ -3420,12 +3420,12 @@
                   "id": "house-cheeseburger",
                   "icon": "Mains",
                   "title": "House cheeseburger",
-                  "image": "/media/photo-1550317138-10000687a72b.jpg",
+                  "image": "/assets/photos/photo-1550317138-10000687a72b.webp",
                   "linkText": "$21",
                   "fullDescription": "Charcoal-grilled beef, aged cheddar, pickles and a soft bun.",
                   "linkUrl": "/menu/house-cheeseburger",
                   "detailContent": {
-                    "image": "/media/photo-1550317138-10000687a72b.jpg",
+                    "image": "/assets/photos/photo-1550317138-10000687a72b.webp",
                     "title": "House cheeseburger",
                     "titleHighlight": "",
                     "description1": "Charcoal-grilled beef, aged cheddar, pickles and a soft bun.",
@@ -3438,12 +3438,12 @@
                   "id": "tiramisu",
                   "icon": "Desserts",
                   "title": "Tiramisu",
-                  "image": "/media/photo-1571877227200-a0d98ea607e9.jpg",
+                  "image": "/assets/photos/photo-1571877227200-a0d98ea607e9.webp",
                   "linkText": "$11",
                   "fullDescription": "Espresso-soaked sponge, mascarpone and a dusting of cocoa.",
                   "linkUrl": "/menu/tiramisu",
                   "detailContent": {
-                    "image": "/media/photo-1571877227200-a0d98ea607e9.jpg",
+                    "image": "/assets/photos/photo-1571877227200-a0d98ea607e9.webp",
                     "title": "Tiramisu",
                     "titleHighlight": "",
                     "description1": "Espresso-soaked sponge, mascarpone and a dusting of cocoa.",
@@ -3716,7 +3716,7 @@
                   "id": "test-1",
                   "name": "Rahul Sharma",
                   "location": "New Delhi",
-                  "image": "/media/photo-1507003211169-0a1dd7228f2d.jpg",
+                  "image": "/assets/photos/photo-1507003211169-0a1dd7228f2d.webp",
                   "rating": 5,
                   "text": "We came for dinner and stayed for one more glass. The whole evening felt effortless.",
                   "repairedDevice": "Dinner"
@@ -3725,7 +3725,7 @@
                   "id": "test-2",
                   "name": "Neha Verma",
                   "location": "Mumbai",
-                  "image": "/media/photo-1494790108377-be9c29b29330.jpg",
+                  "image": "/assets/photos/photo-1494790108377-be9c29b29330.webp",
                   "rating": 5,
                   "text": "The pesto pasta was a favourite, and the table service was warm from the start.",
                   "repairedDevice": "Lunch"
@@ -3734,7 +3734,7 @@
                   "id": "test-3",
                   "name": "Aman Gupta",
                   "location": "Bangalore",
-                  "image": "/media/photo-1500648767791-00dcc994a43e.jpg",
+                  "image": "/assets/photos/photo-1500648767791-00dcc994a43e.webp",
                   "rating": 5,
                   "text": "A lovely place for a quiet celebration. We are already planning our next visit.",
                   "repairedDevice": "Celebration"
@@ -3743,7 +3743,7 @@
                   "id": "test-4",
                   "name": "Priya Singh",
                   "location": "Pune",
-                  "image": "/media/photo-1438761681033-6461ffad8d80.jpg",
+                  "image": "/assets/photos/photo-1438761681033-6461ffad8d80.webp",
                   "rating": 5,
                   "text": "Coffee and a slice of cake made an excellent end to lunch.",
                   "repairedDevice": "Café"
@@ -3762,107 +3762,107 @@
               "photos": [
                 {
                   "id": "warmRoom",
-                  "src": "/media/photo-1552566626-52f8b828add9.jpg",
+                  "src": "/assets/photos/photo-1552566626-52f8b828add9.webp",
                   "alt": "Dining room"
                 },
                 {
                   "id": "freshPlate",
-                  "src": "/media/photo-1504674900247-0877df9cc836.jpg",
+                  "src": "/assets/photos/photo-1504674900247-0877df9cc836.webp",
                   "alt": "Food"
                 },
                 {
                   "id": "berryCocktail",
-                  "src": "/media/photo-1536935338788-846bb9981813.jpg",
+                  "src": "/assets/photos/photo-1536935338788-846bb9981813.webp",
                   "alt": "Drinks"
                 },
                 {
                   "id": "chefPlating",
-                  "src": "/media/photo-1577219491135-ce391730fb2c.jpg",
+                  "src": "/assets/photos/photo-1577219491135-ce391730fb2c.webp",
                   "alt": "Kitchen"
                 },
                 {
                   "id": "salmonPlate",
-                  "src": "/media/photo-1519708227418-c8fd9a32b7a2.jpg",
+                  "src": "/assets/photos/photo-1519708227418-c8fd9a32b7a2.webp",
                   "alt": "Food"
                 },
                 {
                   "id": "gardenBooth",
-                  "src": "/media/photo-1537047902294-62a40c20a6ae.jpg",
+                  "src": "/assets/photos/photo-1537047902294-62a40c20a6ae.webp",
                   "alt": "Dining room"
                 },
                 {
                   "id": "coffeeCheers",
-                  "src": "/media/photo-1495474472287-4d71bcdd2085.jpg",
+                  "src": "/assets/photos/photo-1495474472287-4d71bcdd2085.webp",
                   "alt": "Drinks"
                 },
                 {
                   "id": "seaTerrace",
-                  "src": "/media/photo-1559339352-11d035aa65de.jpg",
+                  "src": "/assets/photos/photo-1559339352-11d035aa65de.webp",
                   "alt": "Dining room"
                 },
                 {
                   "id": "frenchToast",
-                  "src": "/media/photo-1484723091739-30a097e8f929.jpg",
+                  "src": "/assets/photos/photo-1484723091739-30a097e8f929.webp",
                   "alt": "Food"
                 },
                 {
                   "id": "openKitchen",
-                  "src": "/media/photo-1428515613728-6b4607e44363.jpg",
+                  "src": "/assets/photos/photo-1428515613728-6b4607e44363.webp",
                   "alt": "Kitchen"
                 },
                 {
                   "id": "ribs",
-                  "src": "/media/photo-1544025162-d76694265947.jpg",
+                  "src": "/assets/photos/photo-1544025162-d76694265947.webp",
                   "alt": "Food"
                 },
                 {
                   "id": "nightBar",
-                  "src": "/media/photo-1590846406792-0adc7f938f1d.jpg",
+                  "src": "/assets/photos/photo-1590846406792-0adc7f938f1d.webp",
                   "alt": "Drinks"
                 },
                 {
                   "id": "strawberryCrepe",
-                  "src": "/media/photo-1587314168485-3236d6710814.jpg",
+                  "src": "/assets/photos/photo-1587314168485-3236d6710814.webp",
                   "alt": "Food"
                 },
                 {
                   "id": "greenCafe",
-                  "src": "/media/photo-1521017432531-fbd92d768814.jpg",
+                  "src": "/assets/photos/photo-1521017432531-fbd92d768814.webp",
                   "alt": "Dining room"
                 },
                 {
                   "id": "darkPlatter",
-                  "src": "/media/photo-1478145046317-39f10e56b5e9.jpg",
+                  "src": "/assets/photos/photo-1478145046317-39f10e56b5e9.webp",
                   "alt": "Food"
                 },
                 {
                   "id": "pourCocktail",
-                  "src": "/media/photo-1470337458703-46ad1756a187.jpg",
+                  "src": "/assets/photos/photo-1470337458703-46ad1756a187.webp",
                   "alt": "Drinks"
                 },
                 {
                   "id": "prepBoard",
-                  "src": "/media/photo-1466637574441-749b8f19452f.jpg",
+                  "src": "/assets/photos/photo-1466637574441-749b8f19452f.webp",
                   "alt": "Kitchen"
                 },
                 {
                   "id": "bistroWindow",
-                  "src": "/media/photo-1550966871-3ed3cdb5ed0c.jpg",
+                  "src": "/assets/photos/photo-1550966871-3ed3cdb5ed0c.webp",
                   "alt": "Dining room"
                 },
                 {
                   "id": "caramelSundae",
-                  "src": "/media/photo-1551024506-0bccd828d307.jpg",
+                  "src": "/assets/photos/photo-1551024506-0bccd828d307.webp",
                   "alt": "Food"
                 },
                 {
                   "id": "streetCafe",
-                  "src": "/media/photo-1559925393-8be0ec4767c8.jpg",
+                  "src": "/assets/photos/photo-1559925393-8be0ec4767c8.webp",
                   "alt": "Dining room"
                 },
                 {
                   "id": "redToast",
-                  "src": "/media/photo-1510812431401-41d2bd2722f3.jpg",
+                  "src": "/assets/photos/photo-1510812431401-41d2bd2722f3.webp",
                   "alt": "Drinks"
                 }
               ]
@@ -4161,7 +4161,7 @@
               "introBox": {
                 "title": "Cookie Policy",
                 "text": "Browser settings. Manage stored site data in your browser settings.",
-                "image": "/policies/cookies.webp"
+                "image": "/assets/policies/cookies.webp"
               }
             },
             "FixaroCancellationPolicy": {
@@ -4476,7 +4476,7 @@
               "mapBox": {
                 "mapEmbedUrl": "https://maps.google.com/maps",
                 "directionsUrl": "https://www.google.com/maps/dir/",
-                "bgImage": "/photos/room.jpg",
+                "bgImage": "/assets/photos/room.webp",
                 "title": "Savoric Bistro",
                 "address": "",
                 "buttonText": "Book a Table",
@@ -4490,7 +4490,7 @@
             "5-signs-phone-needs-repair": {
               "blog": {
                 "id": "cooking-with-the-season",
-                "image": "/photos/salad.jpg",
+                "image": "/assets/photos/salad.webp",
                 "author": "Savoric Bistro",
                 "date": "20 May, 2024",
                 "title": "Cooking with the season",
@@ -4512,28 +4512,28 @@
                     "id": "extend-phone-battery-life",
                     "title": "Cooking with the season",
                     "date": "15 May, 2024",
-                    "image": "/photos/salad.jpg",
+                    "image": "/assets/photos/salad.webp",
                     "url": "/blog/cooking-with-the-season"
                   },
                   {
                     "id": "latest-smartphone-launches-2024",
                     "title": "A slower kind of lunch",
                     "date": "10 May, 2024",
-                    "image": "/photos/table.jpg",
+                    "image": "/assets/photos/table.webp",
                     "url": "/blog/a-slower-kind-of-lunch"
                   },
                   {
                     "id": "screen-replacement-original-vs-aftermarket",
                     "title": "Inside the bistro kitchen",
                     "date": "08 May, 2024",
-                    "image": "/photos/kitchen.jpg",
+                    "image": "/assets/photos/kitchen.webp",
                     "url": "/blog/inside-the-bistro-kitchen"
                   },
                   {
                     "id": "keep-phone-clean-dust-free",
                     "title": "The pleasure of sharing plates",
                     "date": "05 May, 2024",
-                    "image": "/photos/pasta.jpg",
+                    "image": "/assets/photos/pasta.webp",
                     "url": "/blog/the-pleasure-of-sharing-plates"
                   }
                 ],
@@ -4549,7 +4549,7 @@
             "extend-phone-battery-life": {
               "blog": {
                 "id": "a-slower-kind-of-lunch",
-                "image": "/photos/table.jpg",
+                "image": "/assets/photos/table.webp",
                 "author": "Savoric Bistro",
                 "date": "15 May, 2024",
                 "title": "A slower kind of lunch",
@@ -4571,28 +4571,28 @@
                     "id": "5-signs-phone-needs-repair",
                     "title": "Cooking with the season",
                     "date": "20 May, 2024",
-                    "image": "/photos/salad.jpg",
+                    "image": "/assets/photos/salad.webp",
                     "url": "/blog/cooking-with-the-season"
                   },
                   {
                     "id": "latest-smartphone-launches-2024",
                     "title": "A slower kind of lunch",
                     "date": "10 May, 2024",
-                    "image": "/photos/table.jpg",
+                    "image": "/assets/photos/table.webp",
                     "url": "/blog/a-slower-kind-of-lunch"
                   },
                   {
                     "id": "screen-replacement-original-vs-aftermarket",
                     "title": "Inside the bistro kitchen",
                     "date": "08 May, 2024",
-                    "image": "/photos/kitchen.jpg",
+                    "image": "/assets/photos/kitchen.webp",
                     "url": "/blog/inside-the-bistro-kitchen"
                   },
                   {
                     "id": "keep-phone-clean-dust-free",
                     "title": "The pleasure of sharing plates",
                     "date": "05 May, 2024",
-                    "image": "/photos/pasta.jpg",
+                    "image": "/assets/photos/pasta.webp",
                     "url": "/blog/the-pleasure-of-sharing-plates"
                   }
                 ],
@@ -4608,7 +4608,7 @@
             "latest-smartphone-launches-2024": {
               "blog": {
                 "id": "inside-the-bistro-kitchen",
-                "image": "/photos/kitchen.jpg",
+                "image": "/assets/photos/kitchen.webp",
                 "author": "Savoric Bistro",
                 "date": "10 May, 2024",
                 "title": "Inside the bistro kitchen",
@@ -4630,28 +4630,28 @@
                     "id": "5-signs-phone-needs-repair",
                     "title": "Cooking with the season",
                     "date": "20 May, 2024",
-                    "image": "/photos/salad.jpg",
+                    "image": "/assets/photos/salad.webp",
                     "url": "/blog/cooking-with-the-season"
                   },
                   {
                     "id": "extend-phone-battery-life",
                     "title": "A slower kind of lunch",
                     "date": "15 May, 2024",
-                    "image": "/photos/table.jpg",
+                    "image": "/assets/photos/table.webp",
                     "url": "/blog/a-slower-kind-of-lunch"
                   },
                   {
                     "id": "screen-replacement-original-vs-aftermarket",
                     "title": "Inside the bistro kitchen",
                     "date": "08 May, 2024",
-                    "image": "/photos/kitchen.jpg",
+                    "image": "/assets/photos/kitchen.webp",
                     "url": "/blog/inside-the-bistro-kitchen"
                   },
                   {
                     "id": "keep-phone-clean-dust-free",
                     "title": "The pleasure of sharing plates",
                     "date": "05 May, 2024",
-                    "image": "/photos/pasta.jpg",
+                    "image": "/assets/photos/pasta.webp",
                     "url": "/blog/the-pleasure-of-sharing-plates"
                   }
                 ],
@@ -4667,7 +4667,7 @@
             "screen-replacement-original-vs-aftermarket": {
               "blog": {
                 "id": "the-pleasure-of-sharing-plates",
-                "image": "/photos/pasta.jpg",
+                "image": "/assets/photos/pasta.webp",
                 "author": "Savoric Bistro",
                 "date": "08 May, 2024",
                 "title": "The pleasure of sharing plates",
@@ -4689,28 +4689,28 @@
                     "id": "5-signs-phone-needs-repair",
                     "title": "Cooking with the season",
                     "date": "20 May, 2024",
-                    "image": "/photos/salad.jpg",
+                    "image": "/assets/photos/salad.webp",
                     "url": "/blog/cooking-with-the-season"
                   },
                   {
                     "id": "extend-phone-battery-life",
                     "title": "A slower kind of lunch",
                     "date": "15 May, 2024",
-                    "image": "/photos/table.jpg",
+                    "image": "/assets/photos/table.webp",
                     "url": "/blog/a-slower-kind-of-lunch"
                   },
                   {
                     "id": "latest-smartphone-launches-2024",
                     "title": "Inside the bistro kitchen",
                     "date": "10 May, 2024",
-                    "image": "/photos/kitchen.jpg",
+                    "image": "/assets/photos/kitchen.webp",
                     "url": "/blog/inside-the-bistro-kitchen"
                   },
                   {
                     "id": "keep-phone-clean-dust-free",
                     "title": "The pleasure of sharing plates",
                     "date": "05 May, 2024",
-                    "image": "/photos/pasta.jpg",
+                    "image": "/assets/photos/pasta.webp",
                     "url": "/blog/the-pleasure-of-sharing-plates"
                   }
                 ],
@@ -4726,7 +4726,7 @@
             "keep-phone-clean-dust-free": {
               "blog": {
                 "id": "a-glass-with-dinner",
-                "image": "/photos/drinks.jpg",
+                "image": "/assets/photos/drinks.webp",
                 "author": "Savoric Bistro",
                 "date": "05 May, 2024",
                 "title": "A glass with dinner",
@@ -4748,28 +4748,28 @@
                     "id": "5-signs-phone-needs-repair",
                     "title": "Cooking with the season",
                     "date": "20 May, 2024",
-                    "image": "/photos/salad.jpg",
+                    "image": "/assets/photos/salad.webp",
                     "url": "/blog/cooking-with-the-season"
                   },
                   {
                     "id": "extend-phone-battery-life",
                     "title": "A slower kind of lunch",
                     "date": "15 May, 2024",
-                    "image": "/photos/table.jpg",
+                    "image": "/assets/photos/table.webp",
                     "url": "/blog/a-slower-kind-of-lunch"
                   },
                   {
                     "id": "latest-smartphone-launches-2024",
                     "title": "Inside the bistro kitchen",
                     "date": "10 May, 2024",
-                    "image": "/photos/kitchen.jpg",
+                    "image": "/assets/photos/kitchen.webp",
                     "url": "/blog/inside-the-bistro-kitchen"
                   },
                   {
                     "id": "screen-replacement-original-vs-aftermarket",
                     "title": "The pleasure of sharing plates",
                     "date": "08 May, 2024",
-                    "image": "/photos/pasta.jpg",
+                    "image": "/assets/photos/pasta.webp",
                     "url": "/blog/the-pleasure-of-sharing-plates"
                   }
                 ],
@@ -4785,7 +4785,7 @@
             "top-5-mobile-repair-tools": {
               "blog": {
                 "id": "always-room-for-dessert",
-                "image": "/photos/dessert.jpg",
+                "image": "/assets/photos/dessert.webp",
                 "author": "Savoric Bistro",
                 "date": "01 May, 2024",
                 "title": "Always room for dessert",
@@ -4807,28 +4807,28 @@
                     "id": "5-signs-phone-needs-repair",
                     "title": "Cooking with the season",
                     "date": "20 May, 2024",
-                    "image": "/photos/salad.jpg",
+                    "image": "/assets/photos/salad.webp",
                     "url": "/blog/cooking-with-the-season"
                   },
                   {
                     "id": "extend-phone-battery-life",
                     "title": "A slower kind of lunch",
                     "date": "15 May, 2024",
-                    "image": "/photos/table.jpg",
+                    "image": "/assets/photos/table.webp",
                     "url": "/blog/a-slower-kind-of-lunch"
                   },
                   {
                     "id": "latest-smartphone-launches-2024",
                     "title": "Inside the bistro kitchen",
                     "date": "10 May, 2024",
-                    "image": "/photos/kitchen.jpg",
+                    "image": "/assets/photos/kitchen.webp",
                     "url": "/blog/inside-the-bistro-kitchen"
                   },
                   {
                     "id": "screen-replacement-original-vs-aftermarket",
                     "title": "The pleasure of sharing plates",
                     "date": "08 May, 2024",
-                    "image": "/photos/pasta.jpg",
+                    "image": "/assets/photos/pasta.webp",
                     "url": "/blog/the-pleasure-of-sharing-plates"
                   }
                 ],
@@ -5917,7 +5917,7 @@
                   "label": "About Us"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "WhyChooseUsBreadcrumb": {
               "title": "Awards & Press",
@@ -5930,7 +5930,7 @@
                   "label": "Awards & Press"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "TeamBreadcrumb": {
               "title": "Our Chefs",
@@ -5943,7 +5943,7 @@
                   "label": "Our Chefs"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "TeamDetailBreadcrumb": {
               "title": "Our Chefs",
@@ -5960,7 +5960,7 @@
                   "label": "Our Chefs"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "ServicesBreadcrumb": {
               "title": "Our Menu",
@@ -5973,7 +5973,7 @@
                   "label": "Our Menu"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "ServiceDetailBreadcrumb": {
               "title": "Signature Dishes",
@@ -5990,7 +5990,7 @@
                   "label": "Signature Dishes"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "BookRepairBreadcrumb": {
               "title": "Table Reservation",
@@ -6003,7 +6003,7 @@
                   "label": "Table Reservation"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "PricingBreadcrumb": {
               "title": "Set Menus",
@@ -6016,7 +6016,7 @@
                   "label": "Set Menus"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "TestimonialsBreadcrumb": {
               "title": "Testimonials",
@@ -6029,7 +6029,7 @@
                   "label": "Testimonials"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "GalleryBreadcrumb": {
               "title": "Gallery",
@@ -6042,7 +6042,7 @@
                   "label": "Gallery"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "FaqBreadcrumb": {
               "title": "FAQ",
@@ -6055,7 +6055,7 @@
                   "label": "FAQ"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "WarrantyPolicyBreadcrumb": {
               "title": "Cookie Policy",
@@ -6068,7 +6068,7 @@
                   "label": "Cookie Policy"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "CancellationPolicyBreadcrumb": {
               "title": "Special Offers",
@@ -6081,7 +6081,7 @@
                   "label": "Special Offers"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "PrivacyPolicyBreadcrumb": {
               "title": "Privacy Policy",
@@ -6094,7 +6094,7 @@
                   "label": "Privacy Policy"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "TermsConditionsBreadcrumb": {
               "title": "Terms & Conditions",
@@ -6107,7 +6107,7 @@
                   "label": "Terms & Conditions"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "ContactBreadcrumb": {
               "title": "Contact Us",
@@ -6120,7 +6120,7 @@
                   "label": "Contact Us"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "BlogBreadcrumb": {
               "title": "Blog",
@@ -6133,7 +6133,7 @@
                   "label": "Blog"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "CareersBreadcrumb": {
               "title": "Catering",
@@ -6146,7 +6146,7 @@
                   "label": "Catering"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "SitemapBreadcrumb": {
               "title": "Seasonal Menu",
@@ -6159,90 +6159,90 @@
                   "label": "Seasonal Menu"
                 }
               ],
-              "bgImage": "/photos/room.jpg"
+              "bgImage": "/assets/photos/room.webp"
             },
             "FixaroAboutPageBanner1": {
-              "hero": "/media/photo-1552566626-52f8b828add9.jpg",
+              "hero": "/assets/photos/photo-1552566626-52f8b828add9.webp",
               "intro": "A neighbourhood café that grew into a dining room, without losing its easy way with people."
             },
             "FixaroMenuPageBanner1": {
-              "hero": "/media/photo-1504674900247-0877df9cc836.jpg",
+              "hero": "/assets/photos/photo-1504674900247-0877df9cc836.webp",
               "intro": "Seasonal plates, fire-cooked mains and desserts made in our own kitchen."
             },
             "FixaroDrinksWinePageBanner1": {
-              "hero": "/media/photo-1590846406792-0adc7f938f1d.jpg",
+              "hero": "/assets/photos/photo-1590846406792-0adc7f938f1d.webp",
               "intro": "Cocktails, wine by the glass and coffee worth staying for."
             },
             "FixaroSignatureDishesPageBanner1": {
-              "hero": "/media/photo-1529692236671-f1f6cf9683ba.jpg",
+              "hero": "/assets/photos/photo-1529692236671-f1f6cf9683ba.webp",
               "intro": "The plates our guests come back for."
             },
             "FixaroSeasonalMenuPageBanner1": {
-              "hero": "/media/photo-1498837167922-ddd27525d352.jpg",
+              "hero": "/assets/photos/photo-1498837167922-ddd27525d352.webp",
               "intro": "What the market gave us this morning."
             },
             "FixaroSetMenusPageBanner1": {
-              "hero": "/media/photo-1481931098730-318b6f776db0.jpg",
+              "hero": "/assets/photos/photo-1481931098730-318b6f776db0.webp",
               "intro": "Several courses, one table and nothing to decide."
             },
             "FixaroCateringPageBanner1": {
-              "hero": "/media/photo-1511795409834-ef04bbd61622.jpg",
+              "hero": "/assets/photos/photo-1511795409834-ef04bbd61622.webp",
               "intro": "The bistro, wherever you happen to be."
             },
             "FixaroPrivateDiningPageBanner1": {
-              "hero": "/media/photo-1555396273-367ea4eb4db5.jpg",
+              "hero": "/assets/photos/photo-1555396273-367ea4eb4db5.webp",
               "intro": "A room of your own for an evening to remember."
             },
             "FixaroCelebrationsPageBanner1": {
-              "hero": "/media/photo-1492684223066-81342ee5ff30.jpg",
+              "hero": "/assets/photos/photo-1492684223066-81342ee5ff30.webp",
               "intro": "Birthdays, anniversaries and reunions long overdue."
             },
             "FixaroOffersPageBanner1": {
-              "hero": "/media/photo-1551024709-8f23befc6f87.jpg",
+              "hero": "/assets/photos/photo-1551024709-8f23befc6f87.webp",
               "intro": "Good reasons to come by more often."
             },
             "FixaroChefPageBanner1": {
-              "hero": "/media/photo-1556910103-1c02745aae4d.jpg",
+              "hero": "/assets/photos/photo-1556910103-1c02745aae4d.webp",
               "intro": "The people behind every plate."
             },
             "FixaroGalleryPageBanner1": {
-              "hero": "/media/photo-1453614512568-c4024d13c247.jpg",
+              "hero": "/assets/photos/photo-1453614512568-c4024d13c247.webp",
               "intro": "The dining room, the kitchen and the plates in between."
             },
             "FixaroAwardsPressPageBanner1": {
-              "hero": "/media/photo-1501339847302-ac426a4a7cbb.jpg",
+              "hero": "/assets/photos/photo-1501339847302-ac426a4a7cbb.webp",
               "intro": "Stories, images and people for the press."
             },
             "FixaroTestimonialsPageBanner1": {
-              "hero": "/media/photo-1592861956120-e524fc739696.jpg",
+              "hero": "/assets/photos/photo-1592861956120-e524fc739696.webp",
               "intro": "A few words from the people around our tables."
             },
             "FixaroReservationPageBanner1": {
-              "hero": "/media/photo-1560053608-13721e0d69e8.jpg",
+              "hero": "/assets/photos/photo-1560053608-13721e0d69e8.webp",
               "intro": "Choose a date, a time and who you are bringing."
             },
             "FixaroBlogPageBanner1": {
-              "hero": "/media/photo-1587314168485-3236d6710814.jpg",
+              "hero": "/assets/photos/photo-1587314168485-3236d6710814.webp",
               "intro": "Stories from our kitchen and dining room."
             },
             "FixaroFaqPageBanner1": {
-              "hero": "/media/photo-1544148103-0773bf10d330.jpg",
+              "hero": "/assets/photos/photo-1544148103-0773bf10d330.webp",
               "intro": "Everything you might like to know before you visit."
             },
             "FixaroContactPageBanner1": {
-              "hero": "/media/photo-1600093463592-8e36ae95ef56.jpg",
+              "hero": "/assets/photos/photo-1600093463592-8e36ae95ef56.webp",
               "intro": "Ask about the menu, the dining room or your next gathering."
             },
             "FixaroPrivacyPolicyPageBanner1": {
-              "hero": "/media/photo-1551632436-cbf8dd35adfa.jpg",
+              "hero": "/assets/photos/photo-1551632436-cbf8dd35adfa.webp",
               "intro": "The details, kept short and clear."
             },
             "FixaroTermsPageBanner1": {
-              "hero": "/media/photo-1525648199074-cee30ba79a4a.jpg",
+              "hero": "/assets/photos/photo-1525648199074-cee30ba79a4a.webp",
               "intro": "The details, kept short and clear."
             },
             "FixaroCookiePolicyPageBanner1": {
-              "hero": "/media/photo-1563729784474-d77dbb933a9e.jpg",
+              "hero": "/assets/photos/photo-1563729784474-d77dbb933a9e.webp",
               "intro": "The details, kept short and clear."
             }
           }
@@ -6258,8 +6258,8 @@
                 "Savoric Bistro brings the ease of a neighbourhood café to the warmth of a proper dining room. Come for a slow lunch, a drink with friends or a dinner worth making time for.",
                 "We cook simply and carefully: good produce, real fire, and sauces that take as long as they take. The rest is making sure you never feel rushed."
               ],
-              "photo": "/media/photo-1550966871-3ed3cdb5ed0c.jpg",
-              "photo2": "/media/photo-1466637574441-749b8f19452f.jpg",
+              "photo": "/assets/photos/photo-1550966871-3ed3cdb5ed0c.webp",
+              "photo2": "/assets/photos/photo-1466637574441-749b8f19452f.webp",
               "points": [
                 "Seasonal produce from local growers",
                 "Open kitchen with a charcoal grill",
@@ -6280,8 +6280,8 @@
                 "Our menu is short on purpose. It lets us buy better, waste less and give every plate the attention it deserves.",
                 "Expect small changes from week to week: a different leaf, a new cheese, the first berries of the year."
               ],
-              "photo": "/media/photo-1478145046317-39f10e56b5e9.jpg",
-              "photo2": "/media/photo-1506368249639-73a05d6f6488.jpg",
+              "photo": "/assets/photos/photo-1478145046317-39f10e56b5e9.webp",
+              "photo2": "/assets/photos/photo-1506368249639-73a05d6f6488.webp",
               "points": [
                 "Vegetarian plates in every course",
                 "Tell us about allergies before ordering",
@@ -6301,8 +6301,8 @@
                 "Our bartenders work with what the kitchen is using: citrus peels, herbs, berries and spice.",
                 "Tell them what you like and they will make something you haven’t tried before."
               ],
-              "photo": "/media/photo-1470337458703-46ad1756a187.jpg",
-              "photo2": "/media/photo-1533777857889-4be7c70b33f7.jpg",
+              "photo": "/assets/photos/photo-1470337458703-46ad1756a187.webp",
+              "photo2": "/assets/photos/photo-1533777857889-4be7c70b33f7.webp",
               "points": [
                 "House bitters and syrups",
                 "Alcohol-free cocktails",
@@ -6322,8 +6322,8 @@
                 "Charcoal burns hotter and drier than gas. It seals a steak in moments and leaves vegetables sweet inside.",
                 "We rest every cut, finish it with a little smoke and carve it to order."
               ],
-              "photo": "/media/photo-1432139555190-58524dae6a55.jpg",
-              "photo2": "/media/photo-1603360946369-dc9bb6258143.jpg",
+              "photo": "/assets/photos/photo-1432139555190-58524dae6a55.webp",
+              "photo2": "/assets/photos/photo-1603360946369-dc9bb6258143.webp",
               "points": [
                 "Rested before carving",
                 "Sauces reduced overnight",
@@ -6339,8 +6339,8 @@
                 "Seasonal food and flexible menus for gatherings away from the bistro, from a lunch for ten to a wedding supper.",
                 "We plan it with you, bring what is needed and leave the kitchen cleaner than we found it."
               ],
-              "photo": "/media/photo-1464366400600-7168b8af9bc3.jpg",
-              "photo2": "/media/photo-1555244162-803834f70033.jpg",
+              "photo": "/assets/photos/photo-1464366400600-7168b8af9bc3.webp",
+              "photo2": "/assets/photos/photo-1555244162-803834f70033.webp",
               "points": [
                 "Menus written for your event",
                 "Platters, buffets or plated service",
@@ -6360,8 +6360,8 @@
                 "An intimate table for dinner with your favourite people, set apart from the main dining room.",
                 "You will have your own menu, your own pace and a team looking after only you."
               ],
-              "photo": "/media/photo-1517248135467-4c7edcad34c4.jpg",
-              "photo2": "/media/photo-1559847844-5315695dadae.jpg",
+              "photo": "/assets/photos/photo-1517248135467-4c7edcad34c4.webp",
+              "photo2": "/assets/photos/photo-1559847844-5315695dadae.webp",
               "points": [
                 "A dedicated team",
                 "A menu written for you",
@@ -6382,8 +6382,8 @@
                 "Tell us a little about the occasion and we will take care of everything else: the table, the menu and the moment the lights go down.",
                 "Bring your own cake or ask our pastry team to make one."
               ],
-              "photo": "/media/photo-1563729784474-d77dbb933a9e.jpg",
-              "photo2": "/media/photo-1547573854-74d2a71d0826.jpg",
+              "photo": "/assets/photos/photo-1563729784474-d77dbb933a9e.webp",
+              "photo2": "/assets/photos/photo-1547573854-74d2a71d0826.webp",
               "points": [
                 "Cakes by our pastry team",
                 "Table styling on request",
@@ -6399,8 +6399,8 @@
                 "Come often enough and we will remember how you take your coffee and which table you like.",
                 "Ask the team about what is on this week when you book."
               ],
-              "photo": "/media/photo-1484723091739-30a097e8f929.jpg",
-              "photo2": "/media/photo-1495474472287-4d71bcdd2085.jpg",
+              "photo": "/assets/photos/photo-1484723091739-30a097e8f929.webp",
+              "photo2": "/assets/photos/photo-1495474472287-4d71bcdd2085.webp",
               "points": [
                 "Ask about midweek lunches",
                 "Gift an evening to a friend",
@@ -6421,8 +6421,8 @@
                 "Our kitchen is calm. Everyone tastes, everyone learns every station and no plate leaves until it is right.",
                 "Most of our team started on prep. Many are now running sections of their own."
               ],
-              "photo": "/media/photo-1556911220-e15b29be8c8f.jpg",
-              "photo2": "/media/photo-1515003197210-e0cd71810b5f.jpg",
+              "photo": "/assets/photos/photo-1556911220-e15b29be8c8f.webp",
+              "photo2": "/assets/photos/photo-1515003197210-e0cd71810b5f.webp",
               "points": [
                 "Everyone learns every station",
                 "Stocks and breads made daily",
@@ -6438,8 +6438,8 @@
                 "We wanted somewhere that felt lived in from the first day: warm wood, worn leather and lamps that make everyone look well.",
                 "Every chair faces something worth looking at: the kitchen, the street or the person you came with."
               ],
-              "photo": "/media/photo-1551632436-cbf8dd35adfa.jpg",
-              "photo2": "/media/photo-1509042239860-f550ce710b93.jpg",
+              "photo": "/assets/photos/photo-1551632436-cbf8dd35adfa.webp",
+              "photo2": "/assets/photos/photo-1509042239860-f550ce710b93.webp",
               "points": [
                 "Tables by the window",
                 "Counter seats by the kitchen",
@@ -6459,8 +6459,8 @@
                 "We are happy to help with features, recipes, photography and interviews with our chefs.",
                 "Tell us what you are working on and when you need it. We will reply as soon as service allows."
               ],
-              "photo": "/media/photo-1484980972926-edee96e0960d.jpg",
-              "photo2": "/media/photo-1414235077428-338989a2e8c0.jpg",
+              "photo": "/assets/photos/photo-1484980972926-edee96e0960d.webp",
+              "photo2": "/assets/photos/photo-1414235077428-338989a2e8c0.webp",
               "points": [
                 "Interviews with the kitchen",
                 "Photography on request",
@@ -6480,8 +6480,8 @@
                 "Good service is noticing: the empty glass, the birthday, the guest who would rather sit by the window.",
                 "We read every note left for us, and many of them have changed how we do things."
               ],
-              "photo": "/media/photo-1424847651672-bf20a4b0982b.jpg",
-              "photo2": "/media/photo-1551024506-0bccd828d307.jpg",
+              "photo": "/assets/photos/photo-1424847651672-bf20a4b0982b.webp",
+              "photo2": "/assets/photos/photo-1551024506-0bccd828d307.webp",
               "points": [
                 "A team that remembers you",
                 "Time between courses",
@@ -6501,8 +6501,8 @@
                 "The people who cook for you write these pages too, usually between lunch and dinner.",
                 "Expect seasonal ideas, honest advice and the occasional confession."
               ],
-              "photo": "/media/photo-1566554273541-37a9ca77b91f.jpg",
-              "photo2": "/media/photo-1571877227200-a0d98ea607e9.jpg",
+              "photo": "/assets/photos/photo-1566554273541-37a9ca77b91f.webp",
+              "photo2": "/assets/photos/photo-1571877227200-a0d98ea607e9.webp",
               "action": {
                 "text": "Meet the chefs",
                 "href": "/chef"
@@ -6517,8 +6517,8 @@
                 "If your question is not here, send us a note. We would rather answer ten questions than have you worry about one.",
                 "For larger parties, a little detail helps: the date, the number of guests and any dietary needs."
               ],
-              "photo": "/media/photo-1442512595331-e89e73853f31.jpg",
-              "photo2": "/media/photo-1488477181946-6428a0291777.jpg",
+              "photo": "/assets/photos/photo-1442512595331-e89e73853f31.webp",
+              "photo2": "/assets/photos/photo-1488477181946-6428a0291777.webp",
               "action": {
                 "text": "Contact us",
                 "href": "/contact"
@@ -6533,8 +6533,8 @@
                 "There is no dress code and no hurry. Drop in for a coffee, settle in for dinner or pull up a stool at the bar.",
                 "If you need step-free access or a quieter table, let us know and we will arrange it."
               ],
-              "photo": "/media/photo-1554118811-1e0d58224f24.jpg",
-              "photo2": "/media/photo-1567620905732-2d1ec7ab7445.jpg",
+              "photo": "/assets/photos/photo-1554118811-1e0d58224f24.webp",
+              "photo2": "/assets/photos/photo-1567620905732-2d1ec7ab7445.webp",
               "points": [
                 "Families welcome",
                 "Accessible seating on request",
@@ -6560,25 +6560,25 @@
                   "mark": "2012",
                   "title": "The corner café",
                   "text": "Six tables, one espresso machine and a cake on the counter every morning.",
-                  "photo": "/media/photo-1559925393-8be0ec4767c8.jpg"
+                  "photo": "/assets/photos/photo-1559925393-8be0ec4767c8.webp"
                 },
                 {
                   "mark": "2015",
                   "title": "The kitchen opens",
                   "text": "We took down a wall, built a kitchen you can see into and began serving dinner.",
-                  "photo": "/media/photo-1428515613728-6b4607e44363.jpg"
+                  "photo": "/assets/photos/photo-1428515613728-6b4607e44363.webp"
                 },
                 {
                   "mark": "2019",
                   "title": "The garden room",
                   "text": "A second room filled with plants and daylight, made for long lunches.",
-                  "photo": "/media/photo-1521017432531-fbd92d768814.jpg"
+                  "photo": "/assets/photos/photo-1521017432531-fbd92d768814.webp"
                 },
                 {
                   "mark": "2024",
                   "title": "The bar and cellar",
                   "text": "A proper bar, a considered wine list and a reason to stay for one more.",
-                  "photo": "/media/photo-1514933651103-005eec06c04b.jpg"
+                  "photo": "/assets/photos/photo-1514933651103-005eec06c04b.webp"
                 }
               ]
             },
@@ -6592,25 +6592,25 @@
                   "mark": "Spring",
                   "title": "Green and bright",
                   "text": "Young leaves, soft herbs and lemon after a long winter.",
-                  "photo": "/media/photo-1505253716362-afaea1d3d1af.jpg"
+                  "photo": "/assets/photos/photo-1505253716362-afaea1d3d1af.webp"
                 },
                 {
                   "mark": "Summer",
                   "title": "Over the coals",
                   "text": "Sweetcorn, tomatoes and anything that loves a little smoke.",
-                  "photo": "/media/photo-1470119693884-47d3a1d1f180.jpg"
+                  "photo": "/assets/photos/photo-1470119693884-47d3a1d1f180.webp"
                 },
                 {
                   "mark": "Autumn",
                   "title": "Slow and golden",
                   "text": "Roasted roots, velvety sauces and warm bread.",
-                  "photo": "/media/photo-1559847844-5315695dadae.jpg"
+                  "photo": "/assets/photos/photo-1559847844-5315695dadae.webp"
                 },
                 {
                   "mark": "Winter",
                   "title": "Deep and spiced",
                   "text": "Long braises, gentle heat and something red to drink.",
-                  "photo": "/media/photo-1455619452474-d2be8b1e70cd.jpg"
+                  "photo": "/assets/photos/photo-1455619452474-d2be8b1e70cd.webp"
                 }
               ]
             }
@@ -6628,22 +6628,22 @@
                 {
                   "title": "Respect the season",
                   "text": "If it is not ready, it is not on the menu.",
-                  "photo": "/media/photo-1488459716781-31db52582fe9.jpg"
+                  "photo": "/assets/photos/photo-1488459716781-31db52582fe9.webp"
                 },
                 {
                   "title": "Cook with care",
                   "text": "Fire, time and tasting. No shortcuts between the market and your plate.",
-                  "photo": "/media/photo-1600565193348-f74bd3c7ccdf.jpg"
+                  "photo": "/assets/photos/photo-1600565193348-f74bd3c7ccdf.webp"
                 },
                 {
                   "title": "Share the table",
                   "text": "Food is better in company, so our plates are made to be passed.",
-                  "photo": "/media/photo-1424847651672-bf20a4b0982b.jpg"
+                  "photo": "/assets/photos/photo-1424847651672-bf20a4b0982b.webp"
                 },
                 {
                   "title": "Waste nothing",
                   "text": "Trimmings become stocks and yesterday’s bread becomes tomorrow’s crumb.",
-                  "photo": "/media/photo-1554118811-1e0d58224f24.jpg"
+                  "photo": "/assets/photos/photo-1554118811-1e0d58224f24.webp"
                 }
               ]
             },
@@ -6656,22 +6656,22 @@
                 {
                   "title": "The cellar",
                   "text": "A short list chosen to sit beside our plates, poured by the glass or bottle.",
-                  "photo": "/media/photo-1506377247377-2a5b3b417ebb.jpg"
+                  "photo": "/assets/photos/photo-1506377247377-2a5b3b417ebb.webp"
                 },
                 {
                   "title": "The bar",
                   "text": "Classic cocktails with house bitters and fresh citrus.",
-                  "photo": "/media/photo-1536935338788-846bb9981813.jpg"
+                  "photo": "/assets/photos/photo-1536935338788-846bb9981813.webp"
                 },
                 {
                   "title": "Rosé hour",
                   "text": "Something chilled for the garden room on long afternoons.",
-                  "photo": "/media/photo-1547595628-c61a29f496f0.jpg"
+                  "photo": "/assets/photos/photo-1547595628-c61a29f496f0.webp"
                 },
                 {
                   "title": "The coffee",
                   "text": "Espresso, flat whites and slow filter from noon until late.",
-                  "photo": "/media/photo-1442512595331-e89e73853f31.jpg"
+                  "photo": "/assets/photos/photo-1442512595331-e89e73853f31.webp"
                 }
               ]
             },
@@ -6684,17 +6684,17 @@
                 {
                   "title": "The tasting",
                   "text": "Small plates arriving one after another, led by the season.",
-                  "photo": "/media/photo-1498654896293-37aacf113fd9.jpg"
+                  "photo": "/assets/photos/photo-1498654896293-37aacf113fd9.webp"
                 },
                 {
                   "title": "The feast",
                   "text": "Generous platters in the middle of the table for everyone.",
-                  "photo": "/media/photo-1541544741938-0af808871cc0.jpg"
+                  "photo": "/assets/photos/photo-1541544741938-0af808871cc0.webp"
                 },
                 {
                   "title": "The catch",
                   "text": "A menu built around the day’s seafood.",
-                  "photo": "/media/photo-1615141982883-c7ad0e69fd62.jpg"
+                  "photo": "/assets/photos/photo-1615141982883-c7ad0e69fd62.webp"
                 }
               ]
             },
@@ -6707,17 +6707,17 @@
                 {
                   "title": "The garden room",
                   "text": "Greenery, daylight and space for a long lunch.",
-                  "photo": "/media/photo-1537047902294-62a40c20a6ae.jpg"
+                  "photo": "/assets/photos/photo-1537047902294-62a40c20a6ae.webp"
                 },
                 {
                   "title": "The cellar table",
                   "text": "Low light, brick walls and wine within reach.",
-                  "photo": "/media/photo-1560053608-13721e0d69e8.jpg"
+                  "photo": "/assets/photos/photo-1560053608-13721e0d69e8.webp"
                 },
                 {
                   "title": "The terrace",
                   "text": "Open air and evening sun when the weather is kind.",
-                  "photo": "/media/photo-1559339352-11d035aa65de.jpg"
+                  "photo": "/assets/photos/photo-1559339352-11d035aa65de.webp"
                 }
               ]
             },
@@ -6731,22 +6731,22 @@
                 {
                   "title": "Birthdays",
                   "text": "Candles, cake and a table that doesn’t need to leave early.",
-                  "photo": "/media/photo-1530103862676-de8c9debad1d.jpg"
+                  "photo": "/assets/photos/photo-1530103862676-de8c9debad1d.webp"
                 },
                 {
                   "title": "Anniversaries",
                   "text": "A quiet corner, a good bottle and dessert for two.",
-                  "photo": "/media/photo-1529543544282-ea669407fca3.jpg"
+                  "photo": "/assets/photos/photo-1529543544282-ea669407fca3.webp"
                 },
                 {
                   "title": "Reunions",
                   "text": "Platters down the middle and plenty of time to catch up.",
-                  "photo": "/media/photo-1527529482837-4698179dc6ce.jpg"
+                  "photo": "/assets/photos/photo-1527529482837-4698179dc6ce.webp"
                 },
                 {
                   "title": "Big nights",
                   "text": "Take over the whole room and turn the music up.",
-                  "photo": "/media/photo-1505236858219-8359eb29e329.jpg"
+                  "photo": "/assets/photos/photo-1505236858219-8359eb29e329.webp"
                 }
               ]
             },
@@ -6759,19 +6759,19 @@
                 {
                   "title": "The dining room",
                   "text": "Linen, low light and the open kitchen.",
-                  "photo": "/media/photo-1560053608-13721e0d69e8.jpg",
+                  "photo": "/assets/photos/photo-1560053608-13721e0d69e8.webp",
                   "href": "/private-dining"
                 },
                 {
                   "title": "The bar",
                   "text": "Stools, good bottles and a friendly face.",
-                  "photo": "/media/photo-1543007630-9710e4a00a20.jpg",
+                  "photo": "/assets/photos/photo-1543007630-9710e4a00a20.webp",
                   "href": "/drinks-wine"
                 },
                 {
                   "title": "The courtyard",
                   "text": "A leafy spot for lunch outdoors.",
-                  "photo": "/media/photo-1600093463592-8e36ae95ef56.jpg",
+                  "photo": "/assets/photos/photo-1600093463592-8e36ae95ef56.webp",
                   "href": "/reservation"
                 }
               ]
@@ -6785,19 +6785,19 @@
                 {
                   "title": "Cooking with fire",
                   "text": "Why charcoal changes everything it touches.",
-                  "photo": "/media/photo-1544025162-d76694265947.jpg",
+                  "photo": "/assets/photos/photo-1544025162-d76694265947.webp",
                   "href": "/signature-dishes"
                 },
                 {
                   "title": "The seasonal table",
                   "text": "How we write a menu around the market.",
-                  "photo": "/media/photo-1540189549336-e6e99c3679fe.jpg",
+                  "photo": "/assets/photos/photo-1540189549336-e6e99c3679fe.webp",
                   "href": "/seasonal-menu"
                 },
                 {
                   "title": "The modern café",
                   "text": "Coffee by day and candlelight by night.",
-                  "photo": "/media/photo-1554118811-1e0d58224f24.jpg",
+                  "photo": "/assets/photos/photo-1554118811-1e0d58224f24.webp",
                   "href": "/about"
                 }
               ]
@@ -6811,17 +6811,17 @@
                 {
                   "title": "Ingredients",
                   "text": "Where they come from and how to choose them.",
-                  "photo": "/media/photo-1506368249639-73a05d6f6488.jpg"
+                  "photo": "/assets/photos/photo-1506368249639-73a05d6f6488.webp"
                 },
                 {
                   "title": "Technique",
                   "text": "Small kitchen lessons you can use at home.",
-                  "photo": "/media/photo-1466637574441-749b8f19452f.jpg"
+                  "photo": "/assets/photos/photo-1466637574441-749b8f19452f.webp"
                 },
                 {
                   "title": "Drinks",
                   "text": "Wine, cocktails and the perfect flat white.",
-                  "photo": "/media/photo-1536935338788-846bb9981813.jpg"
+                  "photo": "/assets/photos/photo-1536935338788-846bb9981813.webp"
                 }
               ]
             }
@@ -6853,55 +6853,55 @@
               "kind": "quote",
               "quote": "We never set out to be grand. We set out to be the place you think of first.",
               "by": "The Savoric kitchen",
-              "photo": "/media/photo-1544148103-0773bf10d330.jpg"
+              "photo": "/assets/photos/photo-1544148103-0773bf10d330.webp"
             },
             "FixaroSignatureDishesQuoteBlock4": {
               "kind": "quote",
               "quote": "A signature dish is simply the one you can never take off the menu.",
               "by": "Head Chef, Savoric",
-              "photo": "/media/photo-1476224203421-9ac39bcb3327.jpg"
+              "photo": "/assets/photos/photo-1476224203421-9ac39bcb3327.webp"
             },
             "FixaroSeasonalMenuQuoteBlock4": {
               "kind": "quote",
               "quote": "The menu is not ours to decide. We just read what the market writes.",
               "by": "The Savoric kitchen",
-              "photo": "/media/photo-1542838132-92c53300491e.jpg"
+              "photo": "/assets/photos/photo-1542838132-92c53300491e.webp"
             },
             "FixaroCateringQuoteBlock5": {
               "kind": "quote",
               "quote": "The best host at any party is the one who isn’t in the kitchen.",
               "by": "Savoric catering",
-              "photo": "/media/photo-1499028344343-cd173ffc68a9.jpg"
+              "photo": "/assets/photos/photo-1499028344343-cd173ffc68a9.webp"
             },
             "FixaroPrivateDiningQuoteBlock5": {
               "kind": "quote",
               "quote": "Close the door, pour the wine and let the evening take its time.",
               "by": "Private dining at Savoric",
-              "photo": "/media/photo-1533777857889-4be7c70b33f7.jpg"
+              "photo": "/assets/photos/photo-1533777857889-4be7c70b33f7.webp"
             },
             "FixaroCelebrationsQuoteBlock5": {
               "kind": "quote",
               "quote": "We came for a birthday and stayed until they were stacking the chairs.",
               "by": "A note from the guest book",
-              "photo": "/media/photo-1528605248644-14dd04022da1.jpg"
+              "photo": "/assets/photos/photo-1528605248644-14dd04022da1.webp"
             },
             "FixaroChefQuoteBlock4": {
               "kind": "quote",
               "quote": "Cooking is mostly listening. The pan tells you when it is ready.",
               "by": "Savoric kitchen",
-              "photo": "/media/photo-1558030006-450675393462.jpg"
+              "photo": "/assets/photos/photo-1558030006-450675393462.webp"
             },
             "FixaroTestimonialsQuoteBlock3": {
               "kind": "quote",
               "quote": "We came for dinner and stayed for one more glass. The whole evening felt effortless.",
               "by": "A guest at dinner",
-              "photo": "/media/photo-1533777857889-4be7c70b33f7.jpg"
+              "photo": "/assets/photos/photo-1533777857889-4be7c70b33f7.webp"
             },
             "FixaroBlogQuoteBlock3": {
               "kind": "quote",
               "quote": "A recipe is only a starting point. The rest is paying attention.",
               "by": "Bistro journal",
-              "photo": "/media/photo-1478145046317-39f10e56b5e9.jpg"
+              "photo": "/assets/photos/photo-1478145046317-39f10e56b5e9.webp"
             }
           }
         },
@@ -6976,7 +6976,7 @@
               "title": "Come and",
               "em": "sit with us.",
               "text": "The best way to know a dining room is to spend an evening in it.",
-              "photo": "/media/photo-1559339352-11d035aa65de.jpg",
+              "photo": "/assets/photos/photo-1559339352-11d035aa65de.webp",
               "href": "/reservation",
               "button": "Book a Table"
             },
@@ -6985,7 +6985,7 @@
               "title": "Hungry",
               "em": "already?",
               "text": "Reserve a table and we will have the grill ready.",
-              "photo": "/photos/dining.jpg",
+              "photo": "/assets/photos/dining.webp",
               "href": "/reservation",
               "button": "Book a Table"
             },
@@ -6994,7 +6994,7 @@
               "title": "Save a seat",
               "em": "at the bar.",
               "text": "Two stools, a good glass and nowhere to be.",
-              "photo": "/media/photo-1543007630-9710e4a00a20.jpg",
+              "photo": "/assets/photos/photo-1543007630-9710e4a00a20.webp",
               "href": "/reservation",
               "button": "Book a Table"
             },
@@ -7003,7 +7003,7 @@
               "title": "Taste them",
               "em": "for yourself.",
               "text": "Tell us what you are hoping to try and we will set it aside.",
-              "photo": "/media/photo-1525648199074-cee30ba79a4a.jpg",
+              "photo": "/assets/photos/photo-1525648199074-cee30ba79a4a.webp",
               "href": "/reservation",
               "button": "Book a Table"
             },
@@ -7012,7 +7012,7 @@
               "title": "Taste",
               "em": "this season.",
               "text": "It will not be the same next month.",
-              "photo": "/media/photo-1512621776951-a57141f2eefd.jpg",
+              "photo": "/assets/photos/photo-1512621776951-a57141f2eefd.webp",
               "href": "/reservation",
               "button": "Book a Table"
             },
@@ -7021,7 +7021,7 @@
               "title": "Gather",
               "em": "everyone.",
               "text": "Choose a date and leave the rest to the kitchen.",
-              "photo": "/media/photo-1528605248644-14dd04022da1.jpg",
+              "photo": "/assets/photos/photo-1528605248644-14dd04022da1.webp",
               "href": "/reservation",
               "button": "Book a Table"
             },
@@ -7030,7 +7030,7 @@
               "title": "Treat",
               "em": "yourself.",
               "text": "Midweek is our favourite time for a long lunch.",
-              "photo": "/media/photo-1592861956120-e524fc739696.jpg",
+              "photo": "/assets/photos/photo-1592861956120-e524fc739696.webp",
               "href": "/reservation",
               "button": "Book a Table"
             },
@@ -7039,7 +7039,7 @@
               "title": "Watch them",
               "em": "at work.",
               "text": "Ask for a table near the open kitchen.",
-              "photo": "/media/photo-1428515613728-6b4607e44363.jpg",
+              "photo": "/assets/photos/photo-1428515613728-6b4607e44363.webp",
               "href": "/reservation",
               "button": "Book a Table"
             },
@@ -7048,7 +7048,7 @@
               "title": "Better",
               "em": "in person.",
               "text": "Pictures only tell you so much.",
-              "photo": "/media/photo-1579027989536-b7b1f875659b.jpg",
+              "photo": "/assets/photos/photo-1579027989536-b7b1f875659b.webp",
               "href": "/reservation",
               "button": "Book a Table"
             },
@@ -7057,7 +7057,7 @@
               "title": "Let’s tell",
               "em": "a good story.",
               "text": "Send your enquiry and the right person will reply.",
-              "photo": "/media/photo-1466978913421-dad2ebd01d17.jpg",
+              "photo": "/assets/photos/photo-1466978913421-dad2ebd01d17.webp",
               "href": "/contact",
               "button": "Contact the Team"
             },
@@ -7066,7 +7066,7 @@
               "title": "Write your",
               "em": "own review.",
               "text": "Book a table and tell us how we did.",
-              "photo": "/media/photo-1552566626-52f8b828add9.jpg",
+              "photo": "/assets/photos/photo-1552566626-52f8b828add9.webp",
               "href": "/reservation",
               "button": "Book a Table"
             },
@@ -7075,7 +7075,7 @@
               "title": "From page",
               "em": "to plate.",
               "text": "Taste what you have been reading about.",
-              "photo": "/media/photo-1537047902294-62a40c20a6ae.jpg",
+              "photo": "/assets/photos/photo-1537047902294-62a40c20a6ae.webp",
               "href": "/reservation",
               "button": "Book a Table"
             },
@@ -7084,7 +7084,7 @@
               "title": "Ready when",
               "em": "you are.",
               "text": "Choose a time and we will see you soon.",
-              "photo": "/media/photo-1600093463592-8e36ae95ef56.jpg",
+              "photo": "/assets/photos/photo-1600093463592-8e36ae95ef56.webp",
               "href": "/reservation",
               "button": "Book a Table"
             },
@@ -7093,7 +7093,7 @@
               "title": "Any",
               "em": "questions?",
               "text": "We are happy to explain anything on this page.",
-              "photo": "/media/photo-1521017432531-fbd92d768814.jpg",
+              "photo": "/assets/photos/photo-1521017432531-fbd92d768814.webp",
               "href": "/contact",
               "button": "Contact Us"
             },
@@ -7102,7 +7102,7 @@
               "title": "Any",
               "em": "questions?",
               "text": "We are happy to explain anything on this page.",
-              "photo": "/media/photo-1521017432531-fbd92d768814.jpg",
+              "photo": "/assets/photos/photo-1521017432531-fbd92d768814.webp",
               "href": "/contact",
               "button": "Contact Us"
             },
@@ -7111,7 +7111,7 @@
               "title": "Any",
               "em": "questions?",
               "text": "We are happy to explain anything on this page.",
-              "photo": "/media/photo-1521017432531-fbd92d768814.jpg",
+              "photo": "/assets/photos/photo-1521017432531-fbd92d768814.webp",
               "href": "/contact",
               "button": "Contact Us"
             }
@@ -7124,7 +7124,7 @@
               "label": "How to order",
               "title": "Build your",
               "em": "evening.",
-              "photo": "/media/photo-1490645935967-10de6ba17061.jpg",
+              "photo": "/assets/photos/photo-1490645935967-10de6ba17061.webp",
               "items": [
                 {
                   "title": "Begin with something small",
@@ -7149,7 +7149,7 @@
               "label": "The method",
               "title": "How a signature",
               "em": "is made.",
-              "photo": "/media/photo-1544025162-d76694265947.jpg",
+              "photo": "/assets/photos/photo-1544025162-d76694265947.webp",
               "items": [
                 {
                   "title": "Source",
@@ -7174,7 +7174,7 @@
               "label": "How it works",
               "title": "Four simple",
               "em": "steps.",
-              "photo": "/media/photo-1511578314322-379afb476865.jpg",
+              "photo": "/assets/photos/photo-1511578314322-379afb476865.webp",
               "items": [
                 {
                   "title": "Tell us the plan",
@@ -7199,7 +7199,7 @@
               "label": "Planning",
               "title": "Easy from",
               "em": "the start.",
-              "photo": "/media/photo-1565958011703-44f9829ba187.jpg",
+              "photo": "/assets/photos/photo-1565958011703-44f9829ba187.webp",
               "items": [
                 {
                   "title": "Choose a date",
@@ -7220,7 +7220,7 @@
               "label": "A day in the kitchen",
               "title": "From dawn",
               "em": "to last orders.",
-              "photo": "/media/photo-1594041680534-e8c8cdebd659.jpg",
+              "photo": "/assets/photos/photo-1594041680534-e8c8cdebd659.webp",
               "items": [
                 {
                   "title": "Morning: market",
@@ -7245,7 +7245,7 @@
               "label": "How it works",
               "title": "Your table in",
               "em": "three steps.",
-              "photo": "/media/photo-1414235077428-338989a2e8c0.jpg",
+              "photo": "/assets/photos/photo-1414235077428-338989a2e8c0.webp",
               "items": [
                 {
                   "title": "Send a request",
@@ -7270,7 +7270,7 @@
               "label": "Good to know",
               "title": "Before",
               "em": "you order.",
-              "photo": "/media/photo-1498654896293-37aacf113fd9.jpg",
+              "photo": "/assets/photos/photo-1498654896293-37aacf113fd9.webp",
               "items": [
                 {
                   "question": "Can you cater for allergies?",
@@ -7291,7 +7291,7 @@
               "label": "Good to know",
               "title": "Set menu",
               "em": "questions.",
-              "photo": "/media/photo-1485963631004-f2f00b1d6606.jpg",
+              "photo": "/assets/photos/photo-1485963631004-f2f00b1d6606.webp",
               "items": [
                 {
                   "question": "Does the whole table need to order it?",
@@ -7312,7 +7312,7 @@
               "label": "Good to know",
               "title": "Offer",
               "em": "questions.",
-              "photo": "/media/photo-1533089860892-a7c6f0a88666.jpg",
+              "photo": "/assets/photos/photo-1533089860892-a7c6f0a88666.webp",
               "items": [
                 {
                   "question": "Do I need to mention the offer?",
@@ -7333,7 +7333,7 @@
               "label": "For journalists",
               "title": "Press",
               "em": "questions.",
-              "photo": "/media/photo-1511578314322-379afb476865.jpg",
+              "photo": "/assets/photos/photo-1511578314322-379afb476865.webp",
               "items": [
                 {
                   "question": "Can I film in the restaurant?",
@@ -7354,7 +7354,7 @@
               "label": "Good to know",
               "title": "Booking",
               "em": "questions.",
-              "photo": "/media/photo-1550966871-3ed3cdb5ed0c.jpg",
+              "photo": "/assets/photos/photo-1550966871-3ed3cdb5ed0c.webp",
               "items": [
                 {
                   "question": "Is my booking confirmed straight away?",
@@ -7375,7 +7375,7 @@
               "label": "Before you write",
               "title": "Common",
               "em": "questions.",
-              "photo": "/media/photo-1579027989536-b7b1f875659b.jpg",
+              "photo": "/assets/photos/photo-1579027989536-b7b1f875659b.webp",
               "items": [
                 {
                   "question": "Can I book by this form?",
@@ -7758,11 +7758,11 @@
               "title": "Evenings",
               "em": "well spent.",
               "photos": [
-                "/media/photo-1527529482837-4698179dc6ce.jpg",
-                "/media/photo-1567620905732-2d1ec7ab7445.jpg",
-                "/media/photo-1510812431401-41d2bd2722f3.jpg",
-                "/media/photo-1547573854-74d2a71d0826.jpg",
-                "/media/photo-1550317138-10000687a72b.jpg"
+                "/assets/photos/photo-1527529482837-4698179dc6ce.webp",
+                "/assets/photos/photo-1567620905732-2d1ec7ab7445.webp",
+                "/assets/photos/photo-1510812431401-41d2bd2722f3.webp",
+                "/assets/photos/photo-1547573854-74d2a71d0826.webp",
+                "/assets/photos/photo-1550317138-10000687a72b.webp"
               ]
             }
           }
@@ -7773,7 +7773,7 @@
               "whyChooseUs": {
                 "kind": "features",
                 "dark": true,
-                "photo": "/media/photo-1467003909585-2f8a72700288.jpg",
+                "photo": "/assets/photos/photo-1467003909585-2f8a72700288.webp",
                 "label": "Why choose us",
                 "title": "Every detail,",
                 "em": "considered.",
@@ -7930,9 +7930,9 @@
           "variants": {
             "FixaroDetail1": {
               "heroes": {
-                "menu": "/media/photo-1476224203421-9ac39bcb3327.jpg",
-                "chef": "/media/photo-1600565193348-f74bd3c7ccdf.jpg",
-                "blog": "/media/photo-1466637574441-749b8f19452f.jpg"
+                "menu": "/assets/photos/photo-1476224203421-9ac39bcb3327.webp",
+                "chef": "/assets/photos/photo-1600565193348-f74bd3c7ccdf.webp",
+                "blog": "/assets/photos/photo-1466637574441-749b8f19452f.webp"
               },
               "extras": {
                 "menu": [
@@ -7990,7 +7990,7 @@
                     "kind": "quote",
                     "quote": "Keep it simple, keep it seasonal and taste everything twice.",
                     "by": "From the Savoric kitchen",
-                    "photo": "/media/photo-1594041680534-e8c8cdebd659.jpg"
+                    "photo": "/assets/photos/photo-1594041680534-e8c8cdebd659.webp"
                   }
                 ],
                 "blog": []
@@ -8020,7 +8020,7 @@
                 "title": "Your table",
                 "em": "is waiting.",
                 "text": "Make a little time for good food and people you enjoy.",
-                "photo": "/media/photo-1517248135467-4c7edcad34c4.jpg",
+                "photo": "/assets/photos/photo-1517248135467-4c7edcad34c4.webp",
                 "href": "/reservation",
                 "button": "Book a Table"
               }
@@ -8031,7 +8031,7 @@
           "variants": {
             "FixaroPageContent1": {
               "about": {
-                "hero": "/media/photo-1552566626-52f8b828add9.jpg",
+                "hero": "/assets/photos/photo-1552566626-52f8b828add9.webp",
                 "intro": "A neighbourhood café that grew into a dining room, without losing its easy way with people.",
                 "blocks": [
                   {
@@ -8043,8 +8043,8 @@
                       "Savoric Bistro brings the ease of a neighbourhood café to the warmth of a proper dining room. Come for a slow lunch, a drink with friends or a dinner worth making time for.",
                       "We cook simply and carefully: good produce, real fire, and sauces that take as long as they take. The rest is making sure you never feel rushed."
                     ],
-                    "photo": "/media/photo-1550966871-3ed3cdb5ed0c.jpg",
-                    "photo2": "/media/photo-1466637574441-749b8f19452f.jpg",
+                    "photo": "/assets/photos/photo-1550966871-3ed3cdb5ed0c.webp",
+                    "photo2": "/assets/photos/photo-1466637574441-749b8f19452f.webp",
                     "points": [
                       "Seasonal produce from local growers",
                       "Open kitchen with a charcoal grill",
@@ -8066,25 +8066,25 @@
                         "mark": "2012",
                         "title": "The corner café",
                         "text": "Six tables, one espresso machine and a cake on the counter every morning.",
-                        "photo": "/media/photo-1559925393-8be0ec4767c8.jpg"
+                        "photo": "/assets/photos/photo-1559925393-8be0ec4767c8.webp"
                       },
                       {
                         "mark": "2015",
                         "title": "The kitchen opens",
                         "text": "We took down a wall, built a kitchen you can see into and began serving dinner.",
-                        "photo": "/media/photo-1428515613728-6b4607e44363.jpg"
+                        "photo": "/assets/photos/photo-1428515613728-6b4607e44363.webp"
                       },
                       {
                         "mark": "2019",
                         "title": "The garden room",
                         "text": "A second room filled with plants and daylight, made for long lunches.",
-                        "photo": "/media/photo-1521017432531-fbd92d768814.jpg"
+                        "photo": "/assets/photos/photo-1521017432531-fbd92d768814.webp"
                       },
                       {
                         "mark": "2024",
                         "title": "The bar and cellar",
                         "text": "A proper bar, a considered wine list and a reason to stay for one more.",
-                        "photo": "/media/photo-1514933651103-005eec06c04b.jpg"
+                        "photo": "/assets/photos/photo-1514933651103-005eec06c04b.webp"
                       }
                     ]
                   },
@@ -8098,22 +8098,22 @@
                       {
                         "title": "Respect the season",
                         "text": "If it is not ready, it is not on the menu.",
-                        "photo": "/media/photo-1488459716781-31db52582fe9.jpg"
+                        "photo": "/assets/photos/photo-1488459716781-31db52582fe9.webp"
                       },
                       {
                         "title": "Cook with care",
                         "text": "Fire, time and tasting. No shortcuts between the market and your plate.",
-                        "photo": "/media/photo-1600565193348-f74bd3c7ccdf.jpg"
+                        "photo": "/assets/photos/photo-1600565193348-f74bd3c7ccdf.webp"
                       },
                       {
                         "title": "Share the table",
                         "text": "Food is better in company, so our plates are made to be passed.",
-                        "photo": "/media/photo-1424847651672-bf20a4b0982b.jpg"
+                        "photo": "/assets/photos/photo-1424847651672-bf20a4b0982b.webp"
                       },
                       {
                         "title": "Waste nothing",
                         "text": "Trimmings become stocks and yesterday’s bread becomes tomorrow’s crumb.",
-                        "photo": "/media/photo-1554118811-1e0d58224f24.jpg"
+                        "photo": "/assets/photos/photo-1554118811-1e0d58224f24.webp"
                       }
                     ]
                   },
@@ -8129,7 +8129,7 @@
                     "kind": "quote",
                     "quote": "We never set out to be grand. We set out to be the place you think of first.",
                     "by": "The Savoric kitchen",
-                    "photo": "/media/photo-1544148103-0773bf10d330.jpg"
+                    "photo": "/assets/photos/photo-1544148103-0773bf10d330.webp"
                   },
                   {
                     "kind": "slot"
@@ -8139,14 +8139,14 @@
                     "title": "Come and",
                     "em": "sit with us.",
                     "text": "The best way to know a dining room is to spend an evening in it.",
-                    "photo": "/media/photo-1559339352-11d035aa65de.jpg",
+                    "photo": "/assets/photos/photo-1559339352-11d035aa65de.webp",
                     "href": "/reservation",
                     "button": "Book a Table"
                   }
                 ]
               },
               "menu": {
-                "hero": "/media/photo-1504674900247-0877df9cc836.jpg",
+                "hero": "/assets/photos/photo-1504674900247-0877df9cc836.webp",
                 "intro": "Seasonal plates, fire-cooked mains and desserts made in our own kitchen.",
                 "blocks": [
                   {
@@ -8162,8 +8162,8 @@
                       "Our menu is short on purpose. It lets us buy better, waste less and give every plate the attention it deserves.",
                       "Expect small changes from week to week: a different leaf, a new cheese, the first berries of the year."
                     ],
-                    "photo": "/media/photo-1478145046317-39f10e56b5e9.jpg",
-                    "photo2": "/media/photo-1506368249639-73a05d6f6488.jpg",
+                    "photo": "/assets/photos/photo-1478145046317-39f10e56b5e9.webp",
+                    "photo2": "/assets/photos/photo-1506368249639-73a05d6f6488.webp",
                     "points": [
                       "Vegetarian plates in every course",
                       "Tell us about allergies before ordering",
@@ -8179,7 +8179,7 @@
                     "label": "How to order",
                     "title": "Build your",
                     "em": "evening.",
-                    "photo": "/media/photo-1490645935967-10de6ba17061.jpg",
+                    "photo": "/assets/photos/photo-1490645935967-10de6ba17061.webp",
                     "items": [
                       {
                         "title": "Begin with something small",
@@ -8204,7 +8204,7 @@
                     "label": "Good to know",
                     "title": "Before",
                     "em": "you order.",
-                    "photo": "/media/photo-1498654896293-37aacf113fd9.jpg",
+                    "photo": "/assets/photos/photo-1498654896293-37aacf113fd9.webp",
                     "items": [
                       {
                         "question": "Can you cater for allergies?",
@@ -8225,14 +8225,14 @@
                     "title": "Hungry",
                     "em": "already?",
                     "text": "Reserve a table and we will have the grill ready.",
-                    "photo": "/photos/dining.jpg",
+                    "photo": "/assets/photos/dining.webp",
                     "href": "/reservation",
                     "button": "Book a Table"
                   }
                 ]
               },
               "drinks-wine": {
-                "hero": "/media/photo-1590846406792-0adc7f938f1d.jpg",
+                "hero": "/assets/photos/photo-1590846406792-0adc7f938f1d.webp",
                 "intro": "Cocktails, wine by the glass and coffee worth staying for.",
                 "blocks": [
                   {
@@ -8247,22 +8247,22 @@
                       {
                         "title": "The cellar",
                         "text": "A short list chosen to sit beside our plates, poured by the glass or bottle.",
-                        "photo": "/media/photo-1506377247377-2a5b3b417ebb.jpg"
+                        "photo": "/assets/photos/photo-1506377247377-2a5b3b417ebb.webp"
                       },
                       {
                         "title": "The bar",
                         "text": "Classic cocktails with house bitters and fresh citrus.",
-                        "photo": "/media/photo-1536935338788-846bb9981813.jpg"
+                        "photo": "/assets/photos/photo-1536935338788-846bb9981813.webp"
                       },
                       {
                         "title": "Rosé hour",
                         "text": "Something chilled for the garden room on long afternoons.",
-                        "photo": "/media/photo-1547595628-c61a29f496f0.jpg"
+                        "photo": "/assets/photos/photo-1547595628-c61a29f496f0.webp"
                       },
                       {
                         "title": "The coffee",
                         "text": "Espresso, flat whites and slow filter from noon until late.",
-                        "photo": "/media/photo-1442512595331-e89e73853f31.jpg"
+                        "photo": "/assets/photos/photo-1442512595331-e89e73853f31.webp"
                       }
                     ]
                   },
@@ -8275,8 +8275,8 @@
                       "Our bartenders work with what the kitchen is using: citrus peels, herbs, berries and spice.",
                       "Tell them what you like and they will make something you haven’t tried before."
                     ],
-                    "photo": "/media/photo-1470337458703-46ad1756a187.jpg",
-                    "photo2": "/media/photo-1533777857889-4be7c70b33f7.jpg",
+                    "photo": "/assets/photos/photo-1470337458703-46ad1756a187.webp",
+                    "photo2": "/assets/photos/photo-1533777857889-4be7c70b33f7.webp",
                     "points": [
                       "House bitters and syrups",
                       "Alcohol-free cocktails",
@@ -8316,14 +8316,14 @@
                     "title": "Save a seat",
                     "em": "at the bar.",
                     "text": "Two stools, a good glass and nowhere to be.",
-                    "photo": "/media/photo-1543007630-9710e4a00a20.jpg",
+                    "photo": "/assets/photos/photo-1543007630-9710e4a00a20.webp",
                     "href": "/reservation",
                     "button": "Book a Table"
                   }
                 ]
               },
               "signature-dishes": {
-                "hero": "/media/photo-1529692236671-f1f6cf9683ba.jpg",
+                "hero": "/assets/photos/photo-1529692236671-f1f6cf9683ba.webp",
                 "intro": "The plates our guests come back for.",
                 "blocks": [
                   {
@@ -8338,8 +8338,8 @@
                       "Charcoal burns hotter and drier than gas. It seals a steak in moments and leaves vegetables sweet inside.",
                       "We rest every cut, finish it with a little smoke and carve it to order."
                     ],
-                    "photo": "/media/photo-1432139555190-58524dae6a55.jpg",
-                    "photo2": "/media/photo-1603360946369-dc9bb6258143.jpg",
+                    "photo": "/assets/photos/photo-1432139555190-58524dae6a55.webp",
+                    "photo2": "/assets/photos/photo-1603360946369-dc9bb6258143.webp",
                     "points": [
                       "Rested before carving",
                       "Sauces reduced overnight",
@@ -8351,7 +8351,7 @@
                     "label": "The method",
                     "title": "How a signature",
                     "em": "is made.",
-                    "photo": "/media/photo-1544025162-d76694265947.jpg",
+                    "photo": "/assets/photos/photo-1544025162-d76694265947.webp",
                     "items": [
                       {
                         "title": "Source",
@@ -8375,21 +8375,21 @@
                     "kind": "quote",
                     "quote": "A signature dish is simply the one you can never take off the menu.",
                     "by": "Head Chef, Savoric",
-                    "photo": "/media/photo-1476224203421-9ac39bcb3327.jpg"
+                    "photo": "/assets/photos/photo-1476224203421-9ac39bcb3327.webp"
                   },
                   {
                     "kind": "cta",
                     "title": "Taste them",
                     "em": "for yourself.",
                     "text": "Tell us what you are hoping to try and we will set it aside.",
-                    "photo": "/media/photo-1525648199074-cee30ba79a4a.jpg",
+                    "photo": "/assets/photos/photo-1525648199074-cee30ba79a4a.webp",
                     "href": "/reservation",
                     "button": "Book a Table"
                   }
                 ]
               },
               "seasonal-menu": {
-                "hero": "/media/photo-1498837167922-ddd27525d352.jpg",
+                "hero": "/assets/photos/photo-1498837167922-ddd27525d352.webp",
                 "intro": "What the market gave us this morning.",
                 "blocks": [
                   {
@@ -8405,25 +8405,25 @@
                         "mark": "Spring",
                         "title": "Green and bright",
                         "text": "Young leaves, soft herbs and lemon after a long winter.",
-                        "photo": "/media/photo-1505253716362-afaea1d3d1af.jpg"
+                        "photo": "/assets/photos/photo-1505253716362-afaea1d3d1af.webp"
                       },
                       {
                         "mark": "Summer",
                         "title": "Over the coals",
                         "text": "Sweetcorn, tomatoes and anything that loves a little smoke.",
-                        "photo": "/media/photo-1470119693884-47d3a1d1f180.jpg"
+                        "photo": "/assets/photos/photo-1470119693884-47d3a1d1f180.webp"
                       },
                       {
                         "mark": "Autumn",
                         "title": "Slow and golden",
                         "text": "Roasted roots, velvety sauces and warm bread.",
-                        "photo": "/media/photo-1559847844-5315695dadae.jpg"
+                        "photo": "/assets/photos/photo-1559847844-5315695dadae.webp"
                       },
                       {
                         "mark": "Winter",
                         "title": "Deep and spiced",
                         "text": "Long braises, gentle heat and something red to drink.",
-                        "photo": "/media/photo-1455619452474-d2be8b1e70cd.jpg"
+                        "photo": "/assets/photos/photo-1455619452474-d2be8b1e70cd.webp"
                       }
                     ]
                   },
@@ -8455,21 +8455,21 @@
                     "kind": "quote",
                     "quote": "The menu is not ours to decide. We just read what the market writes.",
                     "by": "The Savoric kitchen",
-                    "photo": "/media/photo-1542838132-92c53300491e.jpg"
+                    "photo": "/assets/photos/photo-1542838132-92c53300491e.webp"
                   },
                   {
                     "kind": "cta",
                     "title": "Taste",
                     "em": "this season.",
                     "text": "It will not be the same next month.",
-                    "photo": "/media/photo-1512621776951-a57141f2eefd.jpg",
+                    "photo": "/assets/photos/photo-1512621776951-a57141f2eefd.webp",
                     "href": "/reservation",
                     "button": "Book a Table"
                   }
                 ]
               },
               "set-menus": {
-                "hero": "/media/photo-1481931098730-318b6f776db0.jpg",
+                "hero": "/assets/photos/photo-1481931098730-318b6f776db0.webp",
                 "intro": "Several courses, one table and nothing to decide.",
                 "blocks": [
                   {
@@ -8484,17 +8484,17 @@
                       {
                         "title": "The tasting",
                         "text": "Small plates arriving one after another, led by the season.",
-                        "photo": "/media/photo-1498654896293-37aacf113fd9.jpg"
+                        "photo": "/assets/photos/photo-1498654896293-37aacf113fd9.webp"
                       },
                       {
                         "title": "The feast",
                         "text": "Generous platters in the middle of the table for everyone.",
-                        "photo": "/media/photo-1541544741938-0af808871cc0.jpg"
+                        "photo": "/assets/photos/photo-1541544741938-0af808871cc0.webp"
                       },
                       {
                         "title": "The catch",
                         "text": "A menu built around the day’s seafood.",
-                        "photo": "/media/photo-1615141982883-c7ad0e69fd62.jpg"
+                        "photo": "/assets/photos/photo-1615141982883-c7ad0e69fd62.webp"
                       }
                     ]
                   },
@@ -8526,7 +8526,7 @@
                     "label": "Good to know",
                     "title": "Set menu",
                     "em": "questions.",
-                    "photo": "/media/photo-1485963631004-f2f00b1d6606.jpg",
+                    "photo": "/assets/photos/photo-1485963631004-f2f00b1d6606.webp",
                     "items": [
                       {
                         "question": "Does the whole table need to order it?",
@@ -8547,14 +8547,14 @@
                     "title": "Gather",
                     "em": "everyone.",
                     "text": "Choose a date and leave the rest to the kitchen.",
-                    "photo": "/media/photo-1528605248644-14dd04022da1.jpg",
+                    "photo": "/assets/photos/photo-1528605248644-14dd04022da1.webp",
                     "href": "/reservation",
                     "button": "Book a Table"
                   }
                 ]
               },
               "catering": {
-                "hero": "/media/photo-1511795409834-ef04bbd61622.jpg",
+                "hero": "/assets/photos/photo-1511795409834-ef04bbd61622.webp",
                 "intro": "The bistro, wherever you happen to be.",
                 "blocks": [
                   {
@@ -8566,8 +8566,8 @@
                       "Seasonal food and flexible menus for gatherings away from the bistro, from a lunch for ten to a wedding supper.",
                       "We plan it with you, bring what is needed and leave the kitchen cleaner than we found it."
                     ],
-                    "photo": "/media/photo-1464366400600-7168b8af9bc3.jpg",
-                    "photo2": "/media/photo-1555244162-803834f70033.jpg",
+                    "photo": "/assets/photos/photo-1464366400600-7168b8af9bc3.webp",
+                    "photo2": "/assets/photos/photo-1555244162-803834f70033.webp",
                     "points": [
                       "Menus written for your event",
                       "Platters, buffets or plated service",
@@ -8607,7 +8607,7 @@
                     "label": "How it works",
                     "title": "Four simple",
                     "em": "steps.",
-                    "photo": "/media/photo-1511578314322-379afb476865.jpg",
+                    "photo": "/assets/photos/photo-1511578314322-379afb476865.webp",
                     "items": [
                       {
                         "title": "Tell us the plan",
@@ -8634,12 +8634,12 @@
                     "kind": "quote",
                     "quote": "The best host at any party is the one who isn’t in the kitchen.",
                     "by": "Savoric catering",
-                    "photo": "/media/photo-1499028344343-cd173ffc68a9.jpg"
+                    "photo": "/assets/photos/photo-1499028344343-cd173ffc68a9.webp"
                   }
                 ]
               },
               "private-dining": {
-                "hero": "/media/photo-1555396273-367ea4eb4db5.jpg",
+                "hero": "/assets/photos/photo-1555396273-367ea4eb4db5.webp",
                 "intro": "A room of your own for an evening to remember.",
                 "blocks": [
                   {
@@ -8651,8 +8651,8 @@
                       "An intimate table for dinner with your favourite people, set apart from the main dining room.",
                       "You will have your own menu, your own pace and a team looking after only you."
                     ],
-                    "photo": "/media/photo-1517248135467-4c7edcad34c4.jpg",
-                    "photo2": "/media/photo-1559847844-5315695dadae.jpg",
+                    "photo": "/assets/photos/photo-1517248135467-4c7edcad34c4.webp",
+                    "photo2": "/assets/photos/photo-1559847844-5315695dadae.webp",
                     "points": [
                       "A dedicated team",
                       "A menu written for you",
@@ -8672,17 +8672,17 @@
                       {
                         "title": "The garden room",
                         "text": "Greenery, daylight and space for a long lunch.",
-                        "photo": "/media/photo-1537047902294-62a40c20a6ae.jpg"
+                        "photo": "/assets/photos/photo-1537047902294-62a40c20a6ae.webp"
                       },
                       {
                         "title": "The cellar table",
                         "text": "Low light, brick walls and wine within reach.",
-                        "photo": "/media/photo-1560053608-13721e0d69e8.jpg"
+                        "photo": "/assets/photos/photo-1560053608-13721e0d69e8.webp"
                       },
                       {
                         "title": "The terrace",
                         "text": "Open air and evening sun when the weather is kind.",
-                        "photo": "/media/photo-1559339352-11d035aa65de.jpg"
+                        "photo": "/assets/photos/photo-1559339352-11d035aa65de.webp"
                       }
                     ]
                   },
@@ -8717,12 +8717,12 @@
                     "kind": "quote",
                     "quote": "Close the door, pour the wine and let the evening take its time.",
                     "by": "Private dining at Savoric",
-                    "photo": "/media/photo-1533777857889-4be7c70b33f7.jpg"
+                    "photo": "/assets/photos/photo-1533777857889-4be7c70b33f7.webp"
                   }
                 ]
               },
               "celebrations": {
-                "hero": "/media/photo-1492684223066-81342ee5ff30.jpg",
+                "hero": "/assets/photos/photo-1492684223066-81342ee5ff30.webp",
                 "intro": "Birthdays, anniversaries and reunions long overdue.",
                 "blocks": [
                   {
@@ -8735,22 +8735,22 @@
                       {
                         "title": "Birthdays",
                         "text": "Candles, cake and a table that doesn’t need to leave early.",
-                        "photo": "/media/photo-1530103862676-de8c9debad1d.jpg"
+                        "photo": "/assets/photos/photo-1530103862676-de8c9debad1d.webp"
                       },
                       {
                         "title": "Anniversaries",
                         "text": "A quiet corner, a good bottle and dessert for two.",
-                        "photo": "/media/photo-1529543544282-ea669407fca3.jpg"
+                        "photo": "/assets/photos/photo-1529543544282-ea669407fca3.webp"
                       },
                       {
                         "title": "Reunions",
                         "text": "Platters down the middle and plenty of time to catch up.",
-                        "photo": "/media/photo-1527529482837-4698179dc6ce.jpg"
+                        "photo": "/assets/photos/photo-1527529482837-4698179dc6ce.webp"
                       },
                       {
                         "title": "Big nights",
                         "text": "Take over the whole room and turn the music up.",
-                        "photo": "/media/photo-1505236858219-8359eb29e329.jpg"
+                        "photo": "/assets/photos/photo-1505236858219-8359eb29e329.webp"
                       }
                     ]
                   },
@@ -8764,8 +8764,8 @@
                       "Tell us a little about the occasion and we will take care of everything else: the table, the menu and the moment the lights go down.",
                       "Bring your own cake or ask our pastry team to make one."
                     ],
-                    "photo": "/media/photo-1563729784474-d77dbb933a9e.jpg",
-                    "photo2": "/media/photo-1547573854-74d2a71d0826.jpg",
+                    "photo": "/assets/photos/photo-1563729784474-d77dbb933a9e.webp",
+                    "photo2": "/assets/photos/photo-1547573854-74d2a71d0826.webp",
                     "points": [
                       "Cakes by our pastry team",
                       "Table styling on request",
@@ -8777,7 +8777,7 @@
                     "label": "Planning",
                     "title": "Easy from",
                     "em": "the start.",
-                    "photo": "/media/photo-1565958011703-44f9829ba187.jpg",
+                    "photo": "/assets/photos/photo-1565958011703-44f9829ba187.webp",
                     "items": [
                       {
                         "title": "Choose a date",
@@ -8800,12 +8800,12 @@
                     "kind": "quote",
                     "quote": "We came for a birthday and stayed until they were stacking the chairs.",
                     "by": "A note from the guest book",
-                    "photo": "/media/photo-1528605248644-14dd04022da1.jpg"
+                    "photo": "/assets/photos/photo-1528605248644-14dd04022da1.webp"
                   }
                 ]
               },
               "offers": {
-                "hero": "/media/photo-1551024709-8f23befc6f87.jpg",
+                "hero": "/assets/photos/photo-1551024709-8f23befc6f87.webp",
                 "intro": "Good reasons to come by more often.",
                 "blocks": [
                   {
@@ -8844,8 +8844,8 @@
                       "Come often enough and we will remember how you take your coffee and which table you like.",
                       "Ask the team about what is on this week when you book."
                     ],
-                    "photo": "/media/photo-1484723091739-30a097e8f929.jpg",
-                    "photo2": "/media/photo-1495474472287-4d71bcdd2085.jpg",
+                    "photo": "/assets/photos/photo-1484723091739-30a097e8f929.webp",
+                    "photo2": "/assets/photos/photo-1495474472287-4d71bcdd2085.webp",
                     "points": [
                       "Ask about midweek lunches",
                       "Gift an evening to a friend",
@@ -8861,7 +8861,7 @@
                     "label": "Good to know",
                     "title": "Offer",
                     "em": "questions.",
-                    "photo": "/media/photo-1533089860892-a7c6f0a88666.jpg",
+                    "photo": "/assets/photos/photo-1533089860892-a7c6f0a88666.webp",
                     "items": [
                       {
                         "question": "Do I need to mention the offer?",
@@ -8882,14 +8882,14 @@
                     "title": "Treat",
                     "em": "yourself.",
                     "text": "Midweek is our favourite time for a long lunch.",
-                    "photo": "/media/photo-1592861956120-e524fc739696.jpg",
+                    "photo": "/assets/photos/photo-1592861956120-e524fc739696.webp",
                     "href": "/reservation",
                     "button": "Book a Table"
                   }
                 ]
               },
               "chef": {
-                "hero": "/media/photo-1556910103-1c02745aae4d.jpg",
+                "hero": "/assets/photos/photo-1556910103-1c02745aae4d.webp",
                 "intro": "The people behind every plate.",
                 "blocks": [
                   {
@@ -8905,8 +8905,8 @@
                       "Our kitchen is calm. Everyone tastes, everyone learns every station and no plate leaves until it is right.",
                       "Most of our team started on prep. Many are now running sections of their own."
                     ],
-                    "photo": "/media/photo-1556911220-e15b29be8c8f.jpg",
-                    "photo2": "/media/photo-1515003197210-e0cd71810b5f.jpg",
+                    "photo": "/assets/photos/photo-1556911220-e15b29be8c8f.webp",
+                    "photo2": "/assets/photos/photo-1515003197210-e0cd71810b5f.webp",
                     "points": [
                       "Everyone learns every station",
                       "Stocks and breads made daily",
@@ -8918,7 +8918,7 @@
                     "label": "A day in the kitchen",
                     "title": "From dawn",
                     "em": "to last orders.",
-                    "photo": "/media/photo-1594041680534-e8c8cdebd659.jpg",
+                    "photo": "/assets/photos/photo-1594041680534-e8c8cdebd659.webp",
                     "items": [
                       {
                         "title": "Morning: market",
@@ -8942,21 +8942,21 @@
                     "kind": "quote",
                     "quote": "Cooking is mostly listening. The pan tells you when it is ready.",
                     "by": "Savoric kitchen",
-                    "photo": "/media/photo-1558030006-450675393462.jpg"
+                    "photo": "/assets/photos/photo-1558030006-450675393462.webp"
                   },
                   {
                     "kind": "cta",
                     "title": "Watch them",
                     "em": "at work.",
                     "text": "Ask for a table near the open kitchen.",
-                    "photo": "/media/photo-1428515613728-6b4607e44363.jpg",
+                    "photo": "/assets/photos/photo-1428515613728-6b4607e44363.webp",
                     "href": "/reservation",
                     "button": "Book a Table"
                   }
                 ]
               },
               "gallery": {
-                "hero": "/media/photo-1453614512568-c4024d13c247.jpg",
+                "hero": "/assets/photos/photo-1453614512568-c4024d13c247.webp",
                 "intro": "The dining room, the kitchen and the plates in between.",
                 "blocks": [
                   {
@@ -8971,19 +8971,19 @@
                       {
                         "title": "The dining room",
                         "text": "Linen, low light and the open kitchen.",
-                        "photo": "/media/photo-1560053608-13721e0d69e8.jpg",
+                        "photo": "/assets/photos/photo-1560053608-13721e0d69e8.webp",
                         "href": "/private-dining"
                       },
                       {
                         "title": "The bar",
                         "text": "Stools, good bottles and a friendly face.",
-                        "photo": "/media/photo-1543007630-9710e4a00a20.jpg",
+                        "photo": "/assets/photos/photo-1543007630-9710e4a00a20.webp",
                         "href": "/drinks-wine"
                       },
                       {
                         "title": "The courtyard",
                         "text": "A leafy spot for lunch outdoors.",
-                        "photo": "/media/photo-1600093463592-8e36ae95ef56.jpg",
+                        "photo": "/assets/photos/photo-1600093463592-8e36ae95ef56.webp",
                         "href": "/reservation"
                       }
                     ]
@@ -8997,8 +8997,8 @@
                       "We wanted somewhere that felt lived in from the first day: warm wood, worn leather and lamps that make everyone look well.",
                       "Every chair faces something worth looking at: the kitchen, the street or the person you came with."
                     ],
-                    "photo": "/media/photo-1551632436-cbf8dd35adfa.jpg",
-                    "photo2": "/media/photo-1509042239860-f550ce710b93.jpg",
+                    "photo": "/assets/photos/photo-1551632436-cbf8dd35adfa.webp",
+                    "photo2": "/assets/photos/photo-1509042239860-f550ce710b93.webp",
                     "points": [
                       "Tables by the window",
                       "Counter seats by the kitchen",
@@ -9018,14 +9018,14 @@
                     "title": "Better",
                     "em": "in person.",
                     "text": "Pictures only tell you so much.",
-                    "photo": "/media/photo-1579027989536-b7b1f875659b.jpg",
+                    "photo": "/assets/photos/photo-1579027989536-b7b1f875659b.webp",
                     "href": "/reservation",
                     "button": "Book a Table"
                   }
                 ]
               },
               "awards-press": {
-                "hero": "/media/photo-1501339847302-ac426a4a7cbb.jpg",
+                "hero": "/assets/photos/photo-1501339847302-ac426a4a7cbb.webp",
                 "intro": "Stories, images and people for the press.",
                 "blocks": [
                   {
@@ -9075,8 +9075,8 @@
                       "We are happy to help with features, recipes, photography and interviews with our chefs.",
                       "Tell us what you are working on and when you need it. We will reply as soon as service allows."
                     ],
-                    "photo": "/media/photo-1484980972926-edee96e0960d.jpg",
-                    "photo2": "/media/photo-1414235077428-338989a2e8c0.jpg",
+                    "photo": "/assets/photos/photo-1484980972926-edee96e0960d.webp",
+                    "photo2": "/assets/photos/photo-1414235077428-338989a2e8c0.webp",
                     "points": [
                       "Interviews with the kitchen",
                       "Photography on request",
@@ -9120,19 +9120,19 @@
                       {
                         "title": "Cooking with fire",
                         "text": "Why charcoal changes everything it touches.",
-                        "photo": "/media/photo-1544025162-d76694265947.jpg",
+                        "photo": "/assets/photos/photo-1544025162-d76694265947.webp",
                         "href": "/signature-dishes"
                       },
                       {
                         "title": "The seasonal table",
                         "text": "How we write a menu around the market.",
-                        "photo": "/media/photo-1540189549336-e6e99c3679fe.jpg",
+                        "photo": "/assets/photos/photo-1540189549336-e6e99c3679fe.webp",
                         "href": "/seasonal-menu"
                       },
                       {
                         "title": "The modern café",
                         "text": "Coffee by day and candlelight by night.",
-                        "photo": "/media/photo-1554118811-1e0d58224f24.jpg",
+                        "photo": "/assets/photos/photo-1554118811-1e0d58224f24.webp",
                         "href": "/about"
                       }
                     ]
@@ -9142,7 +9142,7 @@
                     "label": "For journalists",
                     "title": "Press",
                     "em": "questions.",
-                    "photo": "/media/photo-1511578314322-379afb476865.jpg",
+                    "photo": "/assets/photos/photo-1511578314322-379afb476865.webp",
                     "items": [
                       {
                         "question": "Can I film in the restaurant?",
@@ -9163,14 +9163,14 @@
                     "title": "Let’s tell",
                     "em": "a good story.",
                     "text": "Send your enquiry and the right person will reply.",
-                    "photo": "/media/photo-1466978913421-dad2ebd01d17.jpg",
+                    "photo": "/assets/photos/photo-1466978913421-dad2ebd01d17.webp",
                     "href": "/contact",
                     "button": "Contact the Team"
                   }
                 ]
               },
               "testimonials": {
-                "hero": "/media/photo-1592861956120-e524fc739696.jpg",
+                "hero": "/assets/photos/photo-1592861956120-e524fc739696.webp",
                 "intro": "A few words from the people around our tables.",
                 "blocks": [
                   {
@@ -9184,7 +9184,7 @@
                     "kind": "quote",
                     "quote": "We came for dinner and stayed for one more glass. The whole evening felt effortless.",
                     "by": "A guest at dinner",
-                    "photo": "/media/photo-1533777857889-4be7c70b33f7.jpg"
+                    "photo": "/assets/photos/photo-1533777857889-4be7c70b33f7.webp"
                   },
                   {
                     "kind": "story",
@@ -9195,8 +9195,8 @@
                       "Good service is noticing: the empty glass, the birthday, the guest who would rather sit by the window.",
                       "We read every note left for us, and many of them have changed how we do things."
                     ],
-                    "photo": "/media/photo-1424847651672-bf20a4b0982b.jpg",
-                    "photo2": "/media/photo-1551024506-0bccd828d307.jpg",
+                    "photo": "/assets/photos/photo-1424847651672-bf20a4b0982b.webp",
+                    "photo2": "/assets/photos/photo-1551024506-0bccd828d307.webp",
                     "points": [
                       "A team that remembers you",
                       "Time between courses",
@@ -9213,11 +9213,11 @@
                     "title": "Evenings",
                     "em": "well spent.",
                     "photos": [
-                      "/media/photo-1527529482837-4698179dc6ce.jpg",
-                      "/media/photo-1567620905732-2d1ec7ab7445.jpg",
-                      "/media/photo-1510812431401-41d2bd2722f3.jpg",
-                      "/media/photo-1547573854-74d2a71d0826.jpg",
-                      "/media/photo-1550317138-10000687a72b.jpg"
+                      "/assets/photos/photo-1527529482837-4698179dc6ce.webp",
+                      "/assets/photos/photo-1567620905732-2d1ec7ab7445.webp",
+                      "/assets/photos/photo-1510812431401-41d2bd2722f3.webp",
+                      "/assets/photos/photo-1547573854-74d2a71d0826.webp",
+                      "/assets/photos/photo-1550317138-10000687a72b.webp"
                     ]
                   },
                   {
@@ -9225,14 +9225,14 @@
                     "title": "Write your",
                     "em": "own review.",
                     "text": "Book a table and tell us how we did.",
-                    "photo": "/media/photo-1552566626-52f8b828add9.jpg",
+                    "photo": "/assets/photos/photo-1552566626-52f8b828add9.webp",
                     "href": "/reservation",
                     "button": "Book a Table"
                   }
                 ]
               },
               "reservation": {
-                "hero": "/media/photo-1560053608-13721e0d69e8.jpg",
+                "hero": "/assets/photos/photo-1560053608-13721e0d69e8.webp",
                 "intro": "Choose a date, a time and who you are bringing.",
                 "blocks": [
                   {
@@ -9243,7 +9243,7 @@
                     "label": "How it works",
                     "title": "Your table in",
                     "em": "three steps.",
-                    "photo": "/media/photo-1414235077428-338989a2e8c0.jpg",
+                    "photo": "/assets/photos/photo-1414235077428-338989a2e8c0.webp",
                     "items": [
                       {
                         "title": "Send a request",
@@ -9288,7 +9288,7 @@
                     "label": "Good to know",
                     "title": "Booking",
                     "em": "questions.",
-                    "photo": "/media/photo-1550966871-3ed3cdb5ed0c.jpg",
+                    "photo": "/assets/photos/photo-1550966871-3ed3cdb5ed0c.webp",
                     "items": [
                       {
                         "question": "Is my booking confirmed straight away?",
@@ -9307,7 +9307,7 @@
                 ]
               },
               "blog": {
-                "hero": "/media/photo-1587314168485-3236d6710814.jpg",
+                "hero": "/assets/photos/photo-1587314168485-3236d6710814.webp",
                 "intro": "Stories from our kitchen and dining room.",
                 "blocks": [
                   {
@@ -9322,17 +9322,17 @@
                       {
                         "title": "Ingredients",
                         "text": "Where they come from and how to choose them.",
-                        "photo": "/media/photo-1506368249639-73a05d6f6488.jpg"
+                        "photo": "/assets/photos/photo-1506368249639-73a05d6f6488.webp"
                       },
                       {
                         "title": "Technique",
                         "text": "Small kitchen lessons you can use at home.",
-                        "photo": "/media/photo-1466637574441-749b8f19452f.jpg"
+                        "photo": "/assets/photos/photo-1466637574441-749b8f19452f.webp"
                       },
                       {
                         "title": "Drinks",
                         "text": "Wine, cocktails and the perfect flat white.",
-                        "photo": "/media/photo-1536935338788-846bb9981813.jpg"
+                        "photo": "/assets/photos/photo-1536935338788-846bb9981813.webp"
                       }
                     ]
                   },
@@ -9340,7 +9340,7 @@
                     "kind": "quote",
                     "quote": "A recipe is only a starting point. The rest is paying attention.",
                     "by": "Bistro journal",
-                    "photo": "/media/photo-1478145046317-39f10e56b5e9.jpg"
+                    "photo": "/assets/photos/photo-1478145046317-39f10e56b5e9.webp"
                   },
                   {
                     "kind": "story",
@@ -9351,8 +9351,8 @@
                       "The people who cook for you write these pages too, usually between lunch and dinner.",
                       "Expect seasonal ideas, honest advice and the occasional confession."
                     ],
-                    "photo": "/media/photo-1566554273541-37a9ca77b91f.jpg",
-                    "photo2": "/media/photo-1571877227200-a0d98ea607e9.jpg",
+                    "photo": "/assets/photos/photo-1566554273541-37a9ca77b91f.webp",
+                    "photo2": "/assets/photos/photo-1571877227200-a0d98ea607e9.webp",
                     "action": {
                       "text": "Meet the chefs",
                       "href": "/chef"
@@ -9363,14 +9363,14 @@
                     "title": "From page",
                     "em": "to plate.",
                     "text": "Taste what you have been reading about.",
-                    "photo": "/media/photo-1537047902294-62a40c20a6ae.jpg",
+                    "photo": "/assets/photos/photo-1537047902294-62a40c20a6ae.webp",
                     "href": "/reservation",
                     "button": "Book a Table"
                   }
                 ]
               },
               "faq": {
-                "hero": "/media/photo-1544148103-0773bf10d330.jpg",
+                "hero": "/assets/photos/photo-1544148103-0773bf10d330.webp",
                 "intro": "Everything you might like to know before you visit.",
                 "blocks": [
                   {
@@ -9409,8 +9409,8 @@
                       "If your question is not here, send us a note. We would rather answer ten questions than have you worry about one.",
                       "For larger parties, a little detail helps: the date, the number of guests and any dietary needs."
                     ],
-                    "photo": "/media/photo-1442512595331-e89e73853f31.jpg",
-                    "photo2": "/media/photo-1488477181946-6428a0291777.jpg",
+                    "photo": "/assets/photos/photo-1442512595331-e89e73853f31.webp",
+                    "photo2": "/assets/photos/photo-1488477181946-6428a0291777.webp",
                     "action": {
                       "text": "Contact us",
                       "href": "/contact"
@@ -9421,14 +9421,14 @@
                     "title": "Ready when",
                     "em": "you are.",
                     "text": "Choose a time and we will see you soon.",
-                    "photo": "/media/photo-1600093463592-8e36ae95ef56.jpg",
+                    "photo": "/assets/photos/photo-1600093463592-8e36ae95ef56.webp",
                     "href": "/reservation",
                     "button": "Book a Table"
                   }
                 ]
               },
               "contact": {
-                "hero": "/media/photo-1600093463592-8e36ae95ef56.jpg",
+                "hero": "/assets/photos/photo-1600093463592-8e36ae95ef56.webp",
                 "intro": "Ask about the menu, the dining room or your next gathering.",
                 "blocks": [
                   {
@@ -9467,8 +9467,8 @@
                       "There is no dress code and no hurry. Drop in for a coffee, settle in for dinner or pull up a stool at the bar.",
                       "If you need step-free access or a quieter table, let us know and we will arrange it."
                     ],
-                    "photo": "/media/photo-1554118811-1e0d58224f24.jpg",
-                    "photo2": "/media/photo-1567620905732-2d1ec7ab7445.jpg",
+                    "photo": "/assets/photos/photo-1554118811-1e0d58224f24.webp",
+                    "photo2": "/assets/photos/photo-1567620905732-2d1ec7ab7445.webp",
                     "points": [
                       "Families welcome",
                       "Accessible seating on request",
@@ -9484,7 +9484,7 @@
                     "label": "Before you write",
                     "title": "Common",
                     "em": "questions.",
-                    "photo": "/media/photo-1579027989536-b7b1f875659b.jpg",
+                    "photo": "/assets/photos/photo-1579027989536-b7b1f875659b.webp",
                     "items": [
                       {
                         "question": "Can I book by this form?",
@@ -9503,7 +9503,7 @@
                 ]
               },
               "privacy-policy": {
-                "hero": "/media/photo-1551632436-cbf8dd35adfa.jpg",
+                "hero": "/assets/photos/photo-1551632436-cbf8dd35adfa.webp",
                 "intro": "The details, kept short and clear.",
                 "blocks": [
                   {
@@ -9538,14 +9538,14 @@
                     "title": "Any",
                     "em": "questions?",
                     "text": "We are happy to explain anything on this page.",
-                    "photo": "/media/photo-1521017432531-fbd92d768814.jpg",
+                    "photo": "/assets/photos/photo-1521017432531-fbd92d768814.webp",
                     "href": "/contact",
                     "button": "Contact Us"
                   }
                 ]
               },
               "terms": {
-                "hero": "/media/photo-1525648199074-cee30ba79a4a.jpg",
+                "hero": "/assets/photos/photo-1525648199074-cee30ba79a4a.webp",
                 "intro": "The details, kept short and clear.",
                 "blocks": [
                   {
@@ -9580,14 +9580,14 @@
                     "title": "Any",
                     "em": "questions?",
                     "text": "We are happy to explain anything on this page.",
-                    "photo": "/media/photo-1521017432531-fbd92d768814.jpg",
+                    "photo": "/assets/photos/photo-1521017432531-fbd92d768814.webp",
                     "href": "/contact",
                     "button": "Contact Us"
                   }
                 ]
               },
               "cookie-policy": {
-                "hero": "/media/photo-1563729784474-d77dbb933a9e.jpg",
+                "hero": "/assets/photos/photo-1563729784474-d77dbb933a9e.webp",
                 "intro": "The details, kept short and clear.",
                 "blocks": [
                   {
@@ -9622,7 +9622,7 @@
                     "title": "Any",
                     "em": "questions?",
                     "text": "We are happy to explain anything on this page.",
-                    "photo": "/media/photo-1521017432531-fbd92d768814.jpg",
+                    "photo": "/assets/photos/photo-1521017432531-fbd92d768814.webp",
                     "href": "/contact",
                     "button": "Contact Us"
                   }
@@ -9634,7 +9634,7 @@
         "DetailPage": {
           "variants": {
             "FixaroMenuDetailPage1": {
-              "hero": "/media/photo-1476224203421-9ac39bcb3327.jpg",
+              "hero": "/assets/photos/photo-1476224203421-9ac39bcb3327.webp",
               "extras": [
                 {
                   "kind": "features",
@@ -9667,7 +9667,7 @@
               }
             },
             "FixaroChefDetailPage1": {
-              "hero": "/media/photo-1600565193348-f74bd3c7ccdf.jpg",
+              "hero": "/assets/photos/photo-1600565193348-f74bd3c7ccdf.webp",
               "extras": [
                 {
                   "kind": "features",
@@ -9697,7 +9697,7 @@
                   "kind": "quote",
                   "quote": "Keep it simple, keep it seasonal and taste everything twice.",
                   "by": "From the Savoric kitchen",
-                  "photo": "/media/photo-1594041680534-e8c8cdebd659.jpg"
+                  "photo": "/assets/photos/photo-1594041680534-e8c8cdebd659.webp"
                 }
               ],
               "related": {
@@ -9706,7 +9706,7 @@
               }
             },
             "FixaroBlogDetailPage1": {
-              "hero": "/media/photo-1466637574441-749b8f19452f.jpg",
+              "hero": "/assets/photos/photo-1466637574441-749b8f19452f.webp",
               "extras": [],
               "related": {
                 "title": "Keep",

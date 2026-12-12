@@ -4,9 +4,6 @@ const nextConfig: NextConfig = {
   images: {
     qualities: [88],
   },
-  outputFileTracingIncludes: {
-    "/media/*": ["./assets/photos/*.jpg"],
-  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
